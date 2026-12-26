@@ -1,0 +1,374 @@
+{
+ "aggiornato": 1798289776886,
+ "totale": {
+  "shorts": 163,
+  "lunghi": 32,
+  "iscritti": 1
+ },
+ "canali": [
+  {
+   "sigla": "IT",
+   "nome": "Italiano",
+   "shorts": 45,
+   "lunghi": 3,
+   "iscritti": 0
+  },
+  {
+   "sigla": "EN",
+   "nome": "Inglese",
+   "shorts": 4,
+   "lunghi": 8,
+   "iscritti": 0
+  },
+  {
+   "sigla": "US",
+   "nome": "Romance",
+   "shorts": 65,
+   "lunghi": 0,
+   "iscritti": 0
+  },
+  {
+   "sigla": "ES",
+   "nome": "Spagnolo",
+   "shorts": 5,
+   "lunghi": 1,
+   "iscritti": 0
+  },
+  {
+   "sigla": "DE",
+   "nome": "Tedesco",
+   "shorts": 0,
+   "lunghi": 12,
+   "iscritti": 0
+  },
+  {
+   "sigla": "FR",
+   "nome": "Francese",
+   "shorts": 38,
+   "lunghi": 8,
+   "iscritti": 1
+  },
+  {
+   "sigla": "BR",
+   "nome": "Brasiliano",
+   "shorts": 3,
+   "lunghi": 0,
+   "iscritti": 0
+  },
+  {
+   "sigla": "HI",
+   "nome": "Hindi",
+   "shorts": 3,
+   "lunghi": 0,
+   "iscritti": 0
+  }
+ ],
+ "giorni": [
+  {
+   "giorno": "2026-12-26",
+   "shorts": 163,
+   "lunghi": 32,
+   "iscritti": 1,
+   "canali": {
+    "IT": [
+     45,
+     3
+    ],
+    "EN": [
+     4,
+     8
+    ],
+    "US": [
+     65,
+     0
+    ],
+    "ES": [
+     5,
+     1
+    ],
+    "DE": [
+     0,
+     12
+    ],
+    "FR": [
+     38,
+     8
+    ],
+    "BR": [
+     3,
+     0
+    ],
+    "HI": [
+     3,
+     0
+    ]
+   }
+  }
+ ],
+ "video": [
+  {
+   "id": "WBUkets2qB4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 43,
+   "titolo": "He Called It Physics. She Called It Seasoning.",
+   "uscito": "2026-12-24T00:30:01Z"
+  },
+  {
+   "id": "ETyKZP1whhY",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 34,
+   "titolo": "Il Battito Sotto il Pavimento",
+   "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
+   "id": "042Y_A9hC14",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 33,
+   "titolo": "Le Pouls sous le plancher",
+   "uscito": "2026-12-24T18:30:35Z"
+  },
+  {
+   "id": "cnxXxXY-DX4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "When the Engineer Meets His Match on a Rotting Pier",
+   "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "UiOYeGdpJJ4",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "titolo": "Gli Alberi Che Cantano da Soli",
+   "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 9,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "bUuymeCeAb4",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 8,
+   "titolo": "The Indigo Coat | Full Mystery Audiobook",
+   "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "Xp65nqv25RQ",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
+   "uscito": "2026-12-25T00:30:27Z"
+  },
+  {
+   "id": "oU7ecGC5yFw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "tUCNJ0dG6y0",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 5,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "b0cK-jOGUS0",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "Los Árboles Que Cantan Solos",
+   "uscito": "2026-12-23T18:30:23Z"
+  },
+  {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 3,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
+   "id": "rJmjS4hv61I",
+   "canale": "HI",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "वे पेड़ जो खुद गाते हैं",
+   "uscito": "2026-12-23T14:00:38Z"
+  },
+  {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 3,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
+   "id": "9FadeWDzFmg",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "The Pulse Beneath the Floor",
+   "uscito": "2026-12-25T00:30:02Z"
+  },
+  {
+   "id": "lpruzg-mgWc",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "El Pulso Bajo el Suelo",
+   "uscito": "2026-12-24T18:30:02Z"
+  },
+  {
+   "id": "lz5B3tWvKQY",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "The Trees That Sing on Their Own",
+   "uscito": "2026-12-24T00:30:04Z"
+  },
+  {
+   "id": "mYddnahxh14",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "As Árvores Que Cantam Sozinhas",
+   "uscito": "2026-12-23T22:30:08Z"
+  },
+  {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 2,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 1,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "cXuIpUgS18o",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 1,
+   "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-22T19:00:12Z"
+  },
+  {
+   "id": "w2yo0Mj5e0o",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "O Pulso Sob o Assoalho",
+   "uscito": "2026-12-24T22:30:11Z"
+  },
+  {
+   "id": "-MMeXpChfJY",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
+   "uscito": "2026-12-22T01:00:29Z"
+  },
+  {
+   "id": "5R6XZB2Qf_w",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-22T14:30:04Z"
+  },
+  {
+   "id": "Ar3j21OZV7o",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-25T19:00:31Z"
+  },
+  {
+   "id": "B05hX0dUYLY",
+   "canale": "HI",
+   "tipo": "shorts",
+   "viste": 0,
+   "titolo": "फर्श के नीचे की नब्ज",
+   "uscito": "2026-12-24T14:00:08Z"
+  },
+  {
+   "id": "Fv_MCAUmjys",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "The Marrow Timber | Full Mystery Audiobook",
+   "uscito": "2026-12-23T01:00:02Z"
+  },
+  {
+   "id": "Ig3ZUEMRt_8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 0,
+   "titolo": "Der Puls unter dem Boden",
+   "uscito": "2026-12-24T18:30:27Z"
+  },
+  {
+   "id": "Yd_5GKsAIY4",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "When the Gale Breaks | The Keepers of Heron Key Ep. 3 | Slow-Burn Romance Audiobook",
+   "uscito": "2026-12-26T01:00:35Z"
+  },
+  {
+   "id": "_d5UcMN49Is",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "Trapped by a Storm With the Rival Engineer | The Keepers of Heron Key Ep. 2",
+   "uscito": "2026-12-24T01:00:22Z"
+  },
+  {
+   "id": "npkHhxS3vqE",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "इंडिगो कोट | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-25T14:30:09Z"
+  },
+  {
+   "id": "p0_kbRHC6bU",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 0,
+   "titolo": "Die Bäume, die von Selbst Singen",
+   "uscito": "2026-12-23T18:30:02Z"
+  }
+ ]
+}

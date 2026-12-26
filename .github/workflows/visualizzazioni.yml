@@ -1,0 +1,30 @@
+name: Visualizzazioni
+
+on:
+  schedule:
+    # ogni ora; ogni 15 minuti ('7,22,37,52 * * * *') solo se il repository e' pubblico (minuti gratis)
+    - cron: '22 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visualizzazioni
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Legge le visualizzazioni
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 leggi_visualizzazioni.py
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add visualizzazioni.json
+          git diff --cached --quiet || (git commit -m "Aggiorna visualizzazioni" && git push)
