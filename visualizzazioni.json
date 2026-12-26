@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798297656625,
+ "aggiornato": 1798303741957,
  "totale": {
-  "shorts": 167,
-  "lunghi": 36,
+  "shorts": 169,
+  "lunghi": 40,
   "iscritti": 1
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 45,
-   "lunghi": 3,
+   "lunghi": 4,
    "iscritti": 0
   },
   {
@@ -38,14 +38,14 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 0,
-   "lunghi": 15,
+   "lunghi": 16,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 41,
-   "lunghi": 8,
+   "shorts": 43,
+   "lunghi": 10,
    "iscritti": 1
   },
   {
@@ -66,13 +66,13 @@
  "giorni": [
   {
    "giorno": "2026-12-26",
-   "shorts": 167,
-   "lunghi": 36,
+   "shorts": 169,
+   "lunghi": 40,
    "iscritti": 1,
    "canali": {
     "IT": [
      45,
-     3
+     4
     ],
     "EN": [
      4,
@@ -88,11 +88,11 @@
     ],
     "DE": [
      0,
-     15
+     16
     ],
     "FR": [
-     41,
-     8
+     43,
+     10
     ],
     "BR": [
      3,
@@ -118,7 +118,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 36,
+   "viste": 38,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
@@ -142,7 +142,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 12,
+   "viste": 13,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -169,6 +169,14 @@
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
+  },
+  {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 5,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -203,14 +211,6 @@
    "uscito": "2026-12-23T18:30:23Z"
   },
   {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
-  },
-  {
    "id": "rJmjS4hv61I",
    "canale": "HI",
    "tipo": "shorts",
@@ -225,6 +225,14 @@
    "viste": 3,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 3,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "9FadeWDzFmg",
@@ -257,14 +265,6 @@
    "viste": 2,
    "titolo": "As Árvores Que Cantam Sozinhas",
    "uscito": "2026-12-23T22:30:08Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 2,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "LiUXIvj3Ydk",
