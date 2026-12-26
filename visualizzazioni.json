@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798291047421,
+ "aggiornato": 1798291361691,
  "totale": {
-  "shorts": 167,
-  "lunghi": 33,
+  "shorts": 168,
+  "lunghi": 35,
   "iscritti": 1
  },
  "canali": [
@@ -17,7 +17,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 4,
-   "lunghi": 6,
+   "lunghi": 8,
    "iscritti": 0
   },
   {
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 41,
+   "shorts": 42,
    "lunghi": 8,
    "iscritti": 1
   },
@@ -66,8 +66,8 @@
  "giorni": [
   {
    "giorno": "2026-12-26",
-   "shorts": 167,
-   "lunghi": 33,
+   "shorts": 168,
+   "lunghi": 35,
    "iscritti": 1,
    "canali": {
     "IT": [
@@ -76,7 +76,7 @@
     ],
     "EN": [
      4,
-     6
+     8
     ],
     "US": [
      66,
@@ -91,7 +91,7 @@
      15
     ],
     "FR": [
-     41,
+     42,
      8
     ],
     "BR": [
@@ -118,7 +118,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 36,
+   "viste": 37,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
@@ -158,7 +158,7 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 6,
+   "viste": 8,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
