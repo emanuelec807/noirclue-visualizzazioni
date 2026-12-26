@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798309097781,
+ "aggiornato": 1798322499303,
  "totale": {
-  "shorts": 169,
-  "lunghi": 40,
+  "shorts": 187,
+  "lunghi": 45,
   "iscritti": 1
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 45,
-   "lunghi": 4,
+   "shorts": 53,
+   "lunghi": 5,
    "iscritti": 0
   },
   {
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 0,
-   "lunghi": 16,
+   "shorts": 5,
+   "lunghi": 20,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 43,
+   "shorts": 48,
    "lunghi": 10,
    "iscritti": 1
   },
@@ -66,13 +66,13 @@
  "giorni": [
   {
    "giorno": "2026-12-26",
-   "shorts": 169,
-   "lunghi": 40,
+   "shorts": 187,
+   "lunghi": 45,
    "iscritti": 1,
    "canali": {
     "IT": [
-     45,
-     4
+     53,
+     5
     ],
     "EN": [
      4,
@@ -87,11 +87,11 @@
      1
     ],
     "DE": [
-     0,
-     16
+     5,
+     20
     ],
     "FR": [
-     43,
+     48,
      10
     ],
     "BR": [
@@ -118,7 +118,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 38,
+   "viste": 40,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
@@ -131,20 +131,20 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 17,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 14,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 13,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -163,6 +163,22 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "rC4YbxVwXek",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
+   "uscito": "2026-12-26T18:30:27Z"
+  },
+  {
+   "id": "oU7ecGC5yFw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 6,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -179,20 +195,20 @@
    "uscito": "2026-12-25T19:00:11Z"
   },
   {
-   "id": "oU7ecGC5yFw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Les Arbres qui chantent tous seuls",
-   "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
    "viste": 5,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "9Ap0BUH-6DQ",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
+   "uscito": "2026-12-26T18:30:18Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -243,6 +259,22 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "LXV6jY0CZtA",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
+   "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 2,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
    "id": "lpruzg-mgWc",
    "canale": "ES",
    "tipo": "shorts",
@@ -267,12 +299,12 @@
    "uscito": "2026-12-23T22:30:08Z"
   },
   {
-   "id": "LiUXIvj3Ydk",
-   "canale": "IT",
-   "tipo": "lunghi",
+   "id": "Ig3ZUEMRt_8",
+   "canale": "DE",
+   "tipo": "shorts",
    "viste": 1,
-   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
-   "uscito": "2026-12-22T19:00:38Z"
+   "titolo": "Der Puls unter dem Boden",
+   "uscito": "2026-12-24T18:30:27Z"
   },
   {
    "id": "cXuIpUgS18o",
@@ -331,14 +363,6 @@
    "uscito": "2026-12-23T01:00:02Z"
   },
   {
-   "id": "Ig3ZUEMRt_8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 0,
-   "titolo": "Der Puls unter dem Boden",
-   "uscito": "2026-12-24T18:30:27Z"
-  },
-  {
    "id": "Yd_5GKsAIY4",
    "canale": "US",
    "tipo": "lunghi",
@@ -369,6 +393,14 @@
    "viste": 0,
    "titolo": "Die Bäume, die von Selbst Singen",
    "uscito": "2026-12-23T18:30:02Z"
+  },
+  {
+   "id": "pbKOPglUD9k",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 0,
+   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
+   "uscito": "2026-12-26T18:30:04Z"
   },
   {
    "id": "r9fzIFRQGtc",
