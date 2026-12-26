@@ -2,8 +2,7 @@ name: Visualizzazioni
 
 on:
   schedule:
-    # ogni ora; ogni 15 minuti ('7,22,37,52 * * * *') solo se il repository e' pubblico (minuti gratis)
-    - cron: '22 * * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
