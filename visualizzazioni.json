@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798334489298,
+ "aggiornato": 1798356320958,
  "totale": {
-  "shorts": 235,
-  "lunghi": 49,
-  "iscritti": 1
+  "shorts": 272,
+  "lunghi": 57,
+  "iscritti": 2
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 63,
-   "lunghi": 7,
+   "shorts": 73,
+   "lunghi": 9,
    "iscritti": 0
   },
   {
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 70,
+   "shorts": 73,
    "lunghi": 0,
    "iscritti": 0
   },
@@ -37,23 +37,23 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 28,
+   "shorts": 35,
    "lunghi": 21,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 57,
-   "lunghi": 10,
+   "shorts": 66,
+   "lunghi": 14,
    "iscritti": 1
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 5,
-   "lunghi": 0,
-   "iscritti": 0
+   "shorts": 13,
+   "lunghi": 2,
+   "iscritti": 1
   },
   {
    "sigla": "HI",
@@ -106,20 +106,20 @@
   },
   {
    "giorno": "2026-12-27",
-   "shorts": 235,
-   "lunghi": 49,
-   "iscritti": 1,
+   "shorts": 272,
+   "lunghi": 57,
+   "iscritti": 2,
    "canali": {
     "IT": [
-     63,
-     7
+     73,
+     9
     ],
     "EN": [
      4,
      10
     ],
     "US": [
-     70,
+     73,
      0
     ],
     "ES": [
@@ -127,16 +127,16 @@
      1
     ],
     "DE": [
-     28,
+     35,
      21
     ],
     "FR": [
-     57,
-     10
+     66,
+     14
     ],
     "BR": [
-     5,
-     0
+     13,
+     2
     ],
     "HI": [
      3,
@@ -163,6 +163,14 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "9Ap0BUH-6DQ",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 34,
+   "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
+   "uscito": "2026-12-26T18:30:18Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
@@ -171,18 +179,10 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
-   "id": "9Ap0BUH-6DQ",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 27,
-   "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
-   "uscito": "2026-12-26T18:30:18Z"
-  },
-  {
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 18,
+   "viste": 28,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -201,6 +201,14 @@
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "LXV6jY0CZtA",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
+   "uscito": "2026-12-26T18:30:07Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -222,9 +230,25 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 7,
+   "viste": 10,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
+   "id": "GlG5ssPBQbc",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
+   "uscito": "2026-12-26T22:30:10Z"
+  },
+  {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 8,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -235,12 +259,12 @@
    "uscito": "2026-12-23T18:30:15Z"
   },
   {
-   "id": "LXV6jY0CZtA",
+   "id": "tUCNJ0dG6y0",
    "canale": "FR",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
-   "uscito": "2026-12-26T18:30:07Z"
+   "tipo": "lunghi",
+   "viste": 6,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
   },
   {
    "id": "Xp65nqv25RQ",
@@ -251,20 +275,20 @@
    "uscito": "2026-12-25T00:30:27Z"
   },
   {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
    "tipo": "lunghi",
    "viste": 5,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
   },
   {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
    "tipo": "lunghi",
-   "viste": 5,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
+   "viste": 4,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -273,22 +297,6 @@
    "viste": 4,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 4,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "LiUXIvj3Ydk",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
-   "uscito": "2026-12-22T19:00:38Z"
   },
   {
    "id": "b0cK-jOGUS0",
@@ -321,6 +329,14 @@
    "viste": 2,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
+  },
+  {
+   "id": "PD5AcHhHeV0",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 2,
+   "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-26T23:00:02Z"
   },
   {
    "id": "lpruzg-mgWc",
@@ -401,22 +417,6 @@
    "viste": 0,
    "titolo": "The Marrow Timber | Full Mystery Audiobook",
    "uscito": "2026-12-23T01:00:02Z"
-  },
-  {
-   "id": "GlG5ssPBQbc",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 0,
-   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
-   "uscito": "2026-12-26T22:30:10Z"
-  },
-  {
-   "id": "PD5AcHhHeV0",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 0,
-   "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-26T23:00:02Z"
   },
   {
    "id": "YPRj-c3GTV8",
