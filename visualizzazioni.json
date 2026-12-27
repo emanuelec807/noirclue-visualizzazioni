@@ -1,29 +1,29 @@
 {
- "aggiornato": 1798322499303,
+ "aggiornato": 1798334489298,
  "totale": {
-  "shorts": 187,
-  "lunghi": 45,
+  "shorts": 235,
+  "lunghi": 49,
   "iscritti": 1
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 53,
-   "lunghi": 5,
+   "shorts": 63,
+   "lunghi": 7,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 4,
-   "lunghi": 9,
+   "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 66,
+   "shorts": 70,
    "lunghi": 0,
    "iscritti": 0
   },
@@ -37,21 +37,21 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 5,
-   "lunghi": 20,
+   "shorts": 28,
+   "lunghi": 21,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 48,
+   "shorts": 57,
    "lunghi": 10,
    "iscritti": 1
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 3,
+   "shorts": 5,
    "lunghi": 0,
    "iscritti": 0
   },
@@ -103,9 +103,57 @@
      0
     ]
    }
+  },
+  {
+   "giorno": "2026-12-27",
+   "shorts": 235,
+   "lunghi": 49,
+   "iscritti": 1,
+   "canali": {
+    "IT": [
+     63,
+     7
+    ],
+    "EN": [
+     4,
+     10
+    ],
+    "US": [
+     70,
+     0
+    ],
+    "ES": [
+     5,
+     1
+    ],
+    "DE": [
+     28,
+     21
+    ],
+    "FR": [
+     57,
+     10
+    ],
+    "BR": [
+     5,
+     0
+    ],
+    "HI": [
+     3,
+     0
+    ]
+   }
   }
  ],
  "video": [
+  {
+   "id": "042Y_A9hC14",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 46,
+   "titolo": "Le Pouls sous le plancher",
+   "uscito": "2026-12-24T18:30:35Z"
+  },
   {
    "id": "WBUkets2qB4",
    "canale": "US",
@@ -115,20 +163,28 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "042Y_A9hC14",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 40,
-   "titolo": "Le Pouls sous le plancher",
-   "uscito": "2026-12-24T18:30:35Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 34,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
+   "id": "9Ap0BUH-6DQ",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 27,
+   "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
+   "uscito": "2026-12-26T18:30:18Z"
+  },
+  {
+   "id": "rC4YbxVwXek",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
+   "uscito": "2026-12-26T18:30:27Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -142,7 +198,7 @@
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
   },
@@ -158,17 +214,17 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 9,
+   "viste": 10,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "rC4YbxVwXek",
-   "canale": "IT",
+   "id": "rd8sySez2DU",
+   "canale": "US",
    "tipo": "shorts",
-   "viste": 8,
-   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
-   "uscito": "2026-12-26T18:30:27Z"
+   "viste": 7,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -177,6 +233,14 @@
    "viste": 6,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "LXV6jY0CZtA",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
+   "uscito": "2026-12-26T18:30:07Z"
   },
   {
    "id": "Xp65nqv25RQ",
@@ -203,20 +267,28 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "9Ap0BUH-6DQ",
+   "id": "s_sB6XuwSoY",
    "canale": "DE",
-   "tipo": "shorts",
+   "tipo": "lunghi",
    "viste": 4,
-   "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
-   "uscito": "2026-12-26T18:30:18Z"
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
   },
   {
-   "id": "rd8sySez2DU",
-   "canale": "US",
-   "tipo": "shorts",
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
    "viste": 4,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 3,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
   },
   {
    "id": "b0cK-jOGUS0",
@@ -227,6 +299,14 @@
    "uscito": "2026-12-23T18:30:23Z"
   },
   {
+   "id": "mYddnahxh14",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "As Árvores Que Cantam Sozinhas",
+   "uscito": "2026-12-23T22:30:08Z"
+  },
+  {
    "id": "rJmjS4hv61I",
    "canale": "HI",
    "tipo": "shorts",
@@ -235,44 +315,12 @@
    "uscito": "2026-12-23T14:00:38Z"
   },
   {
-   "id": "s_sB6XuwSoY",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "9FadeWDzFmg",
    "canale": "EN",
    "tipo": "shorts",
    "viste": 2,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
-  },
-  {
-   "id": "LXV6jY0CZtA",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
-   "uscito": "2026-12-26T18:30:07Z"
-  },
-  {
-   "id": "LiUXIvj3Ydk",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 2,
-   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
-   "uscito": "2026-12-22T19:00:38Z"
   },
   {
    "id": "lpruzg-mgWc",
@@ -291,12 +339,12 @@
    "uscito": "2026-12-24T00:30:04Z"
   },
   {
-   "id": "mYddnahxh14",
+   "id": "w2yo0Mj5e0o",
    "canale": "BR",
    "tipo": "shorts",
    "viste": 2,
-   "titolo": "As Árvores Que Cantam Sozinhas",
-   "uscito": "2026-12-23T22:30:08Z"
+   "titolo": "O Pulso Sob o Assoalho",
+   "uscito": "2026-12-24T22:30:11Z"
   },
   {
    "id": "Ig3ZUEMRt_8",
@@ -313,14 +361,6 @@
    "viste": 1,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
-  },
-  {
-   "id": "w2yo0Mj5e0o",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "O Pulso Sob o Assoalho",
-   "uscito": "2026-12-24T22:30:11Z"
   },
   {
    "id": "-MMeXpChfJY",
@@ -363,6 +403,30 @@
    "uscito": "2026-12-23T01:00:02Z"
   },
   {
+   "id": "GlG5ssPBQbc",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 0,
+   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
+   "uscito": "2026-12-26T22:30:10Z"
+  },
+  {
+   "id": "PD5AcHhHeV0",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-26T23:00:02Z"
+  },
+  {
+   "id": "YPRj-c3GTV8",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 0,
+   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
+   "uscito": "2026-12-27T00:30:38Z"
+  },
+  {
    "id": "Yd_5GKsAIY4",
    "canale": "US",
    "tipo": "lunghi",
@@ -379,6 +443,14 @@
    "uscito": "2026-12-24T01:00:22Z"
   },
   {
+   "id": "lCti3SisgLo",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 0,
+   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
+   "uscito": "2026-12-27T00:30:16Z"
+  },
+  {
    "id": "npkHhxS3vqE",
    "canale": "HI",
    "tipo": "lunghi",
@@ -393,22 +465,6 @@
    "viste": 0,
    "titolo": "Die Bäume, die von Selbst Singen",
    "uscito": "2026-12-23T18:30:02Z"
-  },
-  {
-   "id": "pbKOPglUD9k",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 0,
-   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
-   "uscito": "2026-12-26T18:30:04Z"
-  },
-  {
-   "id": "r9fzIFRQGtc",
-   "canale": "HI",
-   "tipo": "shorts",
-   "viste": 0,
-   "titolo": "वो नशे में नहीं था। पर्दे के पीछे देखो | इंडिगो कोट",
-   "uscito": "2026-12-26T14:00:22Z"
   }
  ]
 }
