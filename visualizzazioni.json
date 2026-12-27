@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798411662666,
+ "aggiornato": 1798412202432,
  "totale": {
   "shorts": 383,
-  "lunghi": 85,
+  "lunghi": 84,
   "iscritti": 2
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 94,
+   "shorts": 100,
    "lunghi": 9,
    "iscritti": 0
   },
@@ -30,15 +30,15 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 6,
+   "shorts": 8,
    "lunghi": 1,
    "iscritti": 0
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 92,
-   "lunghi": 21,
+   "shorts": 84,
+   "lunghi": 20,
    "iscritti": 0
   },
   {
@@ -107,11 +107,11 @@
   {
    "giorno": "2026-12-27",
    "shorts": 383,
-   "lunghi": 85,
+   "lunghi": 84,
    "iscritti": 2,
    "canali": {
     "IT": [
-     94,
+     100,
      9
     ],
     "EN": [
@@ -123,12 +123,12 @@
      1
     ],
     "ES": [
-     6,
+     8,
      1
     ],
     "DE": [
-     92,
-     21
+     84,
+     20
     ],
     "FR": [
      84,
@@ -150,7 +150,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 86,
+   "viste": 81,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -163,20 +163,20 @@
    "uscito": "2026-12-24T18:30:35Z"
   },
   {
+   "id": "rC4YbxVwXek",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 45,
+   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
+   "uscito": "2026-12-26T18:30:27Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 44,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
-  },
-  {
-   "id": "rC4YbxVwXek",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 43,
-   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
-   "uscito": "2026-12-26T18:30:27Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -251,6 +251,14 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 9,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -267,28 +275,12 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
-  },
-  {
-   "id": "s_sB6XuwSoY",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 5,
-   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-22T19:00:21Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -315,20 +307,20 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
    "viste": 4,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
+  },
+  {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
   },
   {
    "id": "PD5AcHhHeV0",
@@ -369,6 +361,14 @@
    "viste": 2,
    "titolo": "Der Puls unter dem Boden",
    "uscito": "2026-12-24T18:30:27Z"
+  },
+  {
+   "id": "XiPy0eua6q8",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
+   "uscito": "2026-12-27T18:30:17Z"
   },
   {
    "id": "YPRj-c3GTV8",
@@ -419,6 +419,14 @@
    "uscito": "2026-12-27T18:30:08Z"
   },
   {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
    "id": "_d5UcMN49Is",
    "canale": "US",
    "tipo": "lunghi",
@@ -457,14 +465,6 @@
    "viste": 0,
    "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-22T14:30:04Z"
-  },
-  {
-   "id": "Ar3j21OZV7o",
-   "canale": "ES",
-   "tipo": "lunghi",
-   "viste": 0,
-   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
-   "uscito": "2026-12-25T19:00:31Z"
   }
  ]
 }
