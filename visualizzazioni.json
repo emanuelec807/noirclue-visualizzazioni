@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798382753181,
+ "aggiornato": 1798385010520,
  "totale": {
-  "shorts": 324,
-  "lunghi": 76,
+  "shorts": 321,
+  "lunghi": 77,
   "iscritti": 2
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 81,
+   "shorts": 76,
    "lunghi": 9,
    "iscritti": 0
   },
@@ -37,15 +37,15 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 66,
-   "lunghi": 21,
+   "shorts": 68,
+   "lunghi": 20,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 73,
-   "lunghi": 24,
+   "lunghi": 26,
    "iscritti": 1
   },
   {
@@ -106,12 +106,12 @@
   },
   {
    "giorno": "2026-12-27",
-   "shorts": 324,
-   "lunghi": 76,
+   "shorts": 321,
+   "lunghi": 77,
    "iscritti": 2,
    "canali": {
     "IT": [
-     81,
+     76,
      9
     ],
     "EN": [
@@ -127,12 +127,12 @@
      1
     ],
     "DE": [
-     66,
-     21
+     68,
+     20
     ],
     "FR": [
      73,
-     24
+     26
     ],
     "BR": [
      15,
@@ -150,7 +150,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 65,
+   "viste": 66,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -182,7 +182,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 35,
+   "viste": 30,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -198,17 +198,9 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 18,
+   "viste": 20,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
-  },
-  {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 17,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -217,6 +209,14 @@
    "viste": 17,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 16,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -339,6 +339,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "Ig3ZUEMRt_8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "Der Puls unter dem Boden",
+   "uscito": "2026-12-24T18:30:27Z"
+  },
+  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
@@ -369,14 +377,6 @@
    "viste": 2,
    "titolo": "O Pulso Sob o Assoalho",
    "uscito": "2026-12-24T22:30:11Z"
-  },
-  {
-   "id": "Ig3ZUEMRt_8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Der Puls unter dem Boden",
-   "uscito": "2026-12-24T18:30:27Z"
   },
   {
    "id": "YPRj-c3GTV8",
