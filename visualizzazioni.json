@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798495398987,
+ "aggiornato": 1798496326259,
  "totale": {
-  "shorts": 951,
+  "shorts": 970,
   "lunghi": 146,
   "iscritti": 5
  },
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 396,
+   "shorts": 409,
    "lunghi": 1,
    "iscritti": 2
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 142,
+   "shorts": 148,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 951,
+   "shorts": 970,
    "lunghi": 146,
    "iscritti": 5,
    "canali": {
@@ -163,11 +163,11 @@
      1
     ],
     "ES": [
-     396,
+     409,
      1
     ],
     "DE": [
-     142,
+     148,
      25
     ],
     "FR": [
@@ -190,7 +190,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 267,
+   "viste": 280,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -206,7 +206,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 111,
+   "viste": 112,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -267,20 +267,20 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 33,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 30,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 29,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "bUuymeCeAb4",
