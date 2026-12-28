@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798449704619,
+ "aggiornato": 1798450660497,
  "totale": {
-  "shorts": 474,
-  "lunghi": 122,
+  "shorts": 476,
+  "lunghi": 124,
   "iscritti": 3
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 10,
+   "shorts": 9,
    "lunghi": 20,
    "iscritti": 0
   },
@@ -37,15 +37,15 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 120,
+   "shorts": 124,
    "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 99,
-   "lunghi": 57,
+   "shorts": 98,
+   "lunghi": 59,
    "iscritti": 2
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 474,
-   "lunghi": 122,
+   "shorts": 476,
+   "lunghi": 124,
    "iscritti": 3,
    "canali": {
     "IT": [
@@ -155,7 +155,7 @@
      10
     ],
     "EN": [
-     10,
+     9,
      20
     ],
     "US": [
@@ -167,12 +167,12 @@
      1
     ],
     "DE": [
-     120,
+     124,
      23
     ],
     "FR": [
-     99,
-     57
+     98,
+     59
     ],
     "BR": [
      19,
@@ -206,7 +206,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 51,
+   "viste": 52,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -267,20 +267,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -310,7 +310,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 10,
+   "viste": 9,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -321,6 +321,14 @@
    "viste": 7,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
+   "id": "tUCNJ0dG6y0",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 7,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -337,14 +345,6 @@
    "viste": 6,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 6,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -443,14 +443,6 @@
    "uscito": "2026-12-27T00:30:38Z"
   },
   {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
    "id": "lpruzg-mgWc",
    "canale": "ES",
    "tipo": "shorts",
@@ -505,6 +497,14 @@
    "viste": 1,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   }
  ]
 }
