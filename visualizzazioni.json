@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798491643190,
+ "aggiornato": 1798491867484,
  "totale": {
-  "shorts": 942,
-  "lunghi": 145,
+  "shorts": 945,
+  "lunghi": 146,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 150,
+   "shorts": 151,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -17,13 +17,13 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 14,
-   "lunghi": 21,
+   "lunghi": 22,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 88,
+   "shorts": 89,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 29,
+   "shorts": 30,
    "lunghi": 19,
    "iscritti": 1
   },
@@ -146,20 +146,20 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 942,
-   "lunghi": 145,
+   "shorts": 945,
+   "lunghi": 146,
    "iscritti": 5,
    "canali": {
     "IT": [
-     150,
+     151,
      10
     ],
     "EN": [
      14,
-     21
+     22
     ],
     "US": [
-     88,
+     89,
      1
     ],
     "ES": [
@@ -175,7 +175,7 @@
      68
     ],
     "BR": [
-     29,
+     30,
      19
     ],
     "HI": [
@@ -286,7 +286,7 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 22,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -331,20 +331,20 @@
    "uscito": "2026-12-26T22:30:10Z"
   },
   {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 11,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 11,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 10,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -379,6 +379,14 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -409,14 +417,6 @@
    "viste": 5,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "9FadeWDzFmg",
@@ -499,12 +499,12 @@
    "uscito": "2026-12-24T00:30:04Z"
   },
   {
-   "id": "w2yo0Mj5e0o",
-   "canale": "BR",
+   "id": "m4RomctgVUk",
+   "canale": "US",
    "tipo": "shorts",
    "viste": 2,
-   "titolo": "O Pulso Sob o Assoalho",
-   "uscito": "2026-12-24T22:30:11Z"
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
   }
  ]
 }
