@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: visualizzazioni
@@ -27,3 +28,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add visualizzazioni.json
           git diff --cached --quiet || (git commit -m "Aggiorna visualizzazioni" && git push)
+      # Prenota la lettura successiva, se non ce n'e' gia' una in attesa
+      - name: Prenota la prossima
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          n=0
+          for stato in waiting queued pending requested; do
+            n=$((n + $(gh api "repos/$GH_REPO/actions/workflows/attesa.yml/runs?status=$stato" --jq .total_count)))
+          done
+          echo "gia' in attesa: $n"
+          if [ "$n" -eq 0 ]; then gh workflow run attesa.yml --ref main; fi

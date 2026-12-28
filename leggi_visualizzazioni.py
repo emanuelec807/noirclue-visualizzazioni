@@ -112,6 +112,11 @@ if __name__ == '__main__':
     except FileNotFoundError:
         vecchio = {}
     nuovo = aggiorna(*leggi(), vecchio)
+    # niente salvataggio se i numeri sono gli stessi e l'ultimo ha meno di 30 minuti
+    uguali = all(nuovo[k] == vecchio.get(k) for k in ('totale', 'canali', 'giorni'))
+    if uguali and nuovo['aggiornato'] - vecchio['aggiornato'] < 30 * 60 * 1000:
+        print('Numeri invariati', nuovo['totale'])
+        sys.exit(0)
     with open(FILE, 'w', encoding='utf-8') as f:
         json.dump(nuovo, f, ensure_ascii=False, indent=1)
     print(nuovo['totale'])

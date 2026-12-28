@@ -1,0 +1,27 @@
+name: Attesa
+
+# Aspetta i minuti del "Wait timer" dell'ambiente "attesa" (Settings > Environments),
+# senza occupare una macchina, poi avvia la lettura successiva.
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  avvia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    environment: attesa
+    steps:
+      - name: Avvia la lettura
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          creata=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          passati=$(( $(date +%s) - $(date -d "$creata" +%s) ))
+          echo "attesa: $passati secondi"
+          # Senza attesa impostata si ferma qui: niente giro continuo
+          if [ "$passati" -lt 240 ]; then echo "::warning::Manca il Wait timer dell'ambiente attesa"; exit 0; fi
+          gh workflow run visualizzazioni.yml --ref main
