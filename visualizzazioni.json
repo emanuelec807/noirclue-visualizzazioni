@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798427320342,
+ "aggiornato": 1798428258729,
  "totale": {
-  "shorts": 426,
+  "shorts": 427,
   "lunghi": 106,
   "iscritti": 2
  },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 82,
+   "shorts": 83,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 426,
+   "shorts": 427,
    "lunghi": 106,
    "iscritti": 2,
    "canali": {
@@ -159,7 +159,7 @@
      18
     ],
     "US": [
-     82,
+     83,
      1
     ],
     "ES": [
@@ -278,7 +278,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
