@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798431073809,
+ "aggiornato": 1798431998465,
  "totale": {
-  "shorts": 440,
-  "lunghi": 102,
+  "shorts": 449,
+  "lunghi": 104,
   "iscritti": 2
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 111,
+   "shorts": 119,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -51,8 +51,8 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 16,
-   "lunghi": 3,
+   "shorts": 17,
+   "lunghi": 5,
    "iscritti": 1
   },
   {
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 440,
-   "lunghi": 102,
+   "shorts": 449,
+   "lunghi": 104,
    "iscritti": 2,
    "canali": {
     "IT": [
-     111,
+     119,
      10
     ],
     "EN": [
@@ -175,8 +175,8 @@
      46
     ],
     "BR": [
-     16,
-     3
+     17,
+     5
     ],
     "HI": [
      4,
@@ -195,20 +195,20 @@
    "uscito": "2026-12-26T18:30:18Z"
   },
   {
+   "id": "rC4YbxVwXek",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 52,
+   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
+   "uscito": "2026-12-26T18:30:27Z"
+  },
+  {
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 48,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
-  },
-  {
-   "id": "rC4YbxVwXek",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 48,
-   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
-   "uscito": "2026-12-26T18:30:27Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -230,7 +230,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 35,
+   "viste": 36,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
   },
@@ -241,6 +241,14 @@
    "viste": 31,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 20,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -257,14 +265,6 @@
    "viste": 18,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 17,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -435,6 +435,14 @@
    "uscito": "2026-12-27T00:30:38Z"
   },
   {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 2,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
    "id": "lpruzg-mgWc",
    "canale": "ES",
    "tipo": "shorts",
@@ -467,6 +475,14 @@
    "uscito": "2026-12-27T14:00:00Z"
   },
   {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
    "id": "_d5UcMN49Is",
    "canale": "US",
    "tipo": "lunghi",
@@ -489,22 +505,6 @@
    "viste": 1,
    "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
    "uscito": "2026-12-28T00:30:14Z"
-  },
-  {
-   "id": "pbKOPglUD9k",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
-   "uscito": "2026-12-26T18:30:04Z"
-  },
-  {
-   "id": "-MMeXpChfJY",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 0,
-   "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
-   "uscito": "2026-12-22T01:00:29Z"
   }
  ]
 }
