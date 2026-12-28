@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798465587504,
+ "aggiornato": 1798466514148,
  "totale": {
-  "shorts": 510,
-  "lunghi": 127,
+  "shorts": 509,
+  "lunghi": 126,
   "iscritti": 3
  },
  "canali": [
@@ -16,14 +16,14 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 11,
+   "shorts": 13,
    "lunghi": 20,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 87,
+   "shorts": 88,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 111,
+   "shorts": 107,
    "lunghi": 60,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 19,
-   "lunghi": 12,
+   "lunghi": 11,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 510,
-   "lunghi": 127,
+   "shorts": 509,
+   "lunghi": 126,
    "iscritti": 3,
    "canali": {
     "IT": [
@@ -155,11 +155,11 @@
      10
     ],
     "EN": [
-     11,
+     13,
      20
     ],
     "US": [
-     87,
+     88,
      1
     ],
     "ES": [
@@ -171,12 +171,12 @@
      23
     ],
     "FR": [
-     111,
+     107,
      60
     ],
     "BR": [
      19,
-     12
+     11
     ],
     "HI": [
      4,
@@ -267,14 +267,6 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 18,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -286,7 +278,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 16,
+   "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -297,6 +289,14 @@
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -318,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 9,
+   "viste": 8,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -361,6 +361,14 @@
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -409,14 +417,6 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "mYddnahxh14",
