@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798458085666,
+ "aggiornato": 1798459030414,
  "totale": {
-  "shorts": 499,
-  "lunghi": 125,
+  "shorts": 494,
+  "lunghi": 126,
   "iscritti": 3
  },
  "canali": [
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 87,
+   "shorts": 86,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 135,
+   "shorts": 133,
    "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 103,
+   "shorts": 101,
    "lunghi": 59,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 19,
-   "lunghi": 11,
+   "lunghi": 12,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 499,
-   "lunghi": 125,
+   "shorts": 494,
+   "lunghi": 126,
    "iscritti": 3,
    "canali": {
     "IT": [
@@ -159,7 +159,7 @@
      20
     ],
     "US": [
-     87,
+     86,
      1
     ],
     "ES": [
@@ -167,16 +167,16 @@
      1
     ],
     "DE": [
-     135,
+     133,
      23
     ],
     "FR": [
-     103,
+     101,
      59
     ],
     "BR": [
      19,
-     11
+     12
     ],
     "HI": [
      4,
@@ -254,7 +254,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 20,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -275,20 +275,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "rd8sySez2DU",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 16,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 15,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -318,17 +318,9 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 8,
+   "viste": 9,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
-   "id": "oU7ecGC5yFw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 8,
-   "titolo": "Les Arbres qui chantent tous seuls",
-   "uscito": "2026-12-23T18:30:15Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -345,6 +337,14 @@
    "viste": 6,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
+  },
+  {
+   "id": "oU7ecGC5yFw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 6,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
   },
   {
    "id": "vOOlZzV-iXQ",
