@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798455309437,
+ "aggiornato": 1798456235456,
  "totale": {
-  "shorts": 497,
+  "shorts": 495,
   "lunghi": 125,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 131,
+   "shorts": 128,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 86,
+   "shorts": 87,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 497,
+   "shorts": 495,
    "lunghi": 125,
    "iscritti": 3,
    "canali": {
     "IT": [
-     131,
+     128,
      10
     ],
     "EN": [
@@ -159,7 +159,7 @@
      20
     ],
     "US": [
-     86,
+     87,
      1
     ],
     "ES": [
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 56,
+   "viste": 54,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 28,
+   "viste": 27,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -275,20 +275,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "rd8sySez2DU",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 15,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
   },
   {
    "id": "GlG5ssPBQbc",
