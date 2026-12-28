@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798422651386,
+ "aggiornato": 1798423595962,
  "totale": {
   "shorts": 423,
-  "lunghi": 101,
+  "lunghi": 99,
   "iscritti": 2
  },
  "canali": [
@@ -23,14 +23,14 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 81,
+   "shorts": 82,
    "lunghi": 1,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 8,
+   "shorts": 9,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 92,
-   "lunghi": 46,
+   "shorts": 90,
+   "lunghi": 44,
    "iscritti": 1
   },
   {
@@ -147,7 +147,7 @@
   {
    "giorno": "2026-12-28",
    "shorts": 423,
-   "lunghi": 101,
+   "lunghi": 99,
    "iscritti": 2,
    "canali": {
     "IT": [
@@ -159,11 +159,11 @@
      18
     ],
     "US": [
-     81,
+     82,
      1
     ],
     "ES": [
-     8,
+     9,
      1
     ],
     "DE": [
@@ -171,8 +171,8 @@
      22
     ],
     "FR": [
-     92,
-     46
+     90,
+     44
     ],
     "BR": [
      16,
@@ -222,7 +222,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 40,
+   "viste": 38,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -278,7 +278,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -307,14 +307,6 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -337,6 +329,14 @@
    "viste": 6,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "Xp65nqv25RQ",
@@ -387,6 +387,14 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "XiPy0eua6q8",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
+   "uscito": "2026-12-27T18:30:17Z"
+  },
+  {
    "id": "b0cK-jOGUS0",
    "canale": "ES",
    "tipo": "shorts",
@@ -417,14 +425,6 @@
    "viste": 2,
    "titolo": "Der Puls unter dem Boden",
    "uscito": "2026-12-24T18:30:27Z"
-  },
-  {
-   "id": "XiPy0eua6q8",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
-   "uscito": "2026-12-27T18:30:17Z"
   },
   {
    "id": "YPRj-c3GTV8",
