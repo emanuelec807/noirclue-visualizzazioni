@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798466514148,
+ "aggiornato": 1798467442369,
  "totale": {
   "shorts": 509,
-  "lunghi": 126,
+  "lunghi": 128,
   "iscritti": 3
  },
  "canali": [
@@ -38,7 +38,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 135,
-   "lunghi": 23,
+   "lunghi": 24,
    "iscritti": 0
   },
   {
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 19,
-   "lunghi": 11,
+   "lunghi": 12,
    "iscritti": 1
   },
   {
@@ -147,7 +147,7 @@
   {
    "giorno": "2026-12-28",
    "shorts": 509,
-   "lunghi": 126,
+   "lunghi": 128,
    "iscritti": 3,
    "canali": {
     "IT": [
@@ -168,7 +168,7 @@
     ],
     "DE": [
      135,
-     23
+     24
     ],
     "FR": [
      107,
@@ -176,7 +176,7 @@
     ],
     "BR": [
      19,
-     11
+     12
     ],
     "HI": [
      4,
@@ -270,7 +270,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 18,
+   "viste": 19,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -318,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 8,
+   "viste": 9,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
