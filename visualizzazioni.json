@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798440385553,
+ "aggiornato": 1798441314751,
  "totale": {
-  "shorts": 458,
-  "lunghi": 117,
+  "shorts": 465,
+  "lunghi": 116,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 122,
+   "shorts": 123,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -37,21 +37,21 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 115,
+   "shorts": 120,
    "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 98,
-   "lunghi": 57,
+   "shorts": 97,
+   "lunghi": 56,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 17,
+   "shorts": 19,
    "lunghi": 5,
    "iscritti": 1
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 458,
-   "lunghi": 117,
+   "shorts": 465,
+   "lunghi": 116,
    "iscritti": 3,
    "canali": {
     "IT": [
-     122,
+     123,
      10
     ],
     "EN": [
@@ -167,15 +167,15 @@
      1
     ],
     "DE": [
-     115,
+     120,
      23
     ],
     "FR": [
-     98,
-     57
+     97,
+     56
     ],
     "BR": [
-     17,
+     19,
      5
     ],
     "HI": [
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 98,
+   "viste": 104,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -206,7 +206,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 51,
+   "viste": 50,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -230,7 +230,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 35,
+   "viste": 36,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
   },
@@ -238,7 +238,7 @@
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 35,
+   "viste": 34,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -267,20 +267,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 15,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -294,7 +294,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
