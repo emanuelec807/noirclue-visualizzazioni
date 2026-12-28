@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798480480134,
+ "aggiornato": 1798481408760,
  "totale": {
-  "shorts": 571,
+  "shorts": 578,
   "lunghi": 135,
   "iscritti": 4
  },
@@ -30,28 +30,28 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 41,
+   "shorts": 54,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 136,
+   "shorts": 135,
    "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 119,
+   "shorts": 113,
    "lunghi": 62,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 27,
+   "shorts": 28,
    "lunghi": 16,
    "iscritti": 1
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 571,
+   "shorts": 578,
    "lunghi": 135,
    "iscritti": 4,
    "canali": {
@@ -163,19 +163,19 @@
      1
     ],
     "ES": [
-     41,
+     54,
      1
     ],
     "DE": [
-     136,
+     135,
      24
     ],
     "FR": [
-     119,
+     113,
      62
     ],
     "BR": [
-     27,
+     28,
      16
     ],
     "HI": [
@@ -214,9 +214,17 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 49,
+   "viste": 48,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
+  },
+  {
+   "id": "XiPy0eua6q8",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 45,
+   "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
+   "uscito": "2026-12-27T18:30:17Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -251,28 +259,20 @@
    "uscito": "2026-12-26T18:30:07Z"
   },
   {
-   "id": "XiPy0eua6q8",
-   "canale": "ES",
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
    "tipo": "shorts",
-   "viste": 35,
-   "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
-   "uscito": "2026-12-27T18:30:17Z"
+   "viste": 23,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 26,
+   "viste": 21,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 24,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -310,7 +310,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -411,6 +411,14 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "pbKOPglUD9k",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
+   "uscito": "2026-12-26T18:30:04Z"
+  },
+  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -497,14 +505,6 @@
    "viste": 1,
    "titolo": "Trapped by a Storm With the Rival Engineer | The Keepers of Heron Key Ep. 2",
    "uscito": "2026-12-24T01:00:22Z"
-  },
-  {
-   "id": "cXuIpUgS18o",
-   "canale": "ES",
-   "tipo": "lunghi",
-   "viste": 1,
-   "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
-   "uscito": "2026-12-22T19:00:12Z"
   }
  ]
 }
