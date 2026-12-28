@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798429186058,
+ "aggiornato": 1798430138784,
  "totale": {
-  "shorts": 428,
-  "lunghi": 106,
+  "shorts": 439,
+  "lunghi": 102,
   "iscritti": 2
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 9,
+   "shorts": 8,
    "lunghi": 18,
    "iscritti": 0
   },
@@ -37,15 +37,15 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 103,
-   "lunghi": 22,
+   "shorts": 116,
+   "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 93,
-   "lunghi": 51,
+   "shorts": 92,
+   "lunghi": 46,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 428,
-   "lunghi": 106,
+   "shorts": 439,
+   "lunghi": 102,
    "iscritti": 2,
    "canali": {
     "IT": [
@@ -155,7 +155,7 @@
      10
     ],
     "EN": [
-     9,
+     8,
      18
     ],
     "US": [
@@ -167,12 +167,12 @@
      1
     ],
     "DE": [
-     103,
-     22
+     116,
+     23
     ],
     "FR": [
-     93,
-     51
+     92,
+     46
     ],
     "BR": [
      16,
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 93,
+   "viste": 100,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -211,20 +211,20 @@
    "uscito": "2026-12-26T18:30:27Z"
   },
   {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 45,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
-  },
-  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 44,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
+  },
+  {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 40,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -243,6 +243,14 @@
    "uscito": "2026-12-26T18:30:07Z"
   },
   {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 18,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -259,20 +267,20 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 17,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -302,17 +310,9 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 8,
+   "viste": 7,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 8,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -483,14 +483,6 @@
    "uscito": "2026-12-22T19:00:12Z"
   },
   {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
    "id": "m4RomctgVUk",
    "canale": "US",
    "tipo": "shorts",
@@ -505,6 +497,14 @@
    "viste": 1,
    "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
    "uscito": "2026-12-26T18:30:04Z"
+  },
+  {
+   "id": "-MMeXpChfJY",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
+   "uscito": "2026-12-22T01:00:29Z"
   }
  ]
 }
