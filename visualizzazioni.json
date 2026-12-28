@@ -1,9 +1,9 @@
 {
- "aggiornato": 1798479549769,
+ "aggiornato": 1798480480134,
  "totale": {
-  "shorts": 537,
-  "lunghi": 134,
-  "iscritti": 3
+  "shorts": 571,
+  "lunghi": 135,
+  "iscritti": 4
  },
  "canali": [
   {
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 9,
+   "shorts": 41,
    "lunghi": 1,
-   "iscritti": 0
+   "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 135,
+   "shorts": 136,
    "lunghi": 24,
    "iscritti": 0
   },
@@ -51,8 +51,8 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 26,
-   "lunghi": 15,
+   "shorts": 27,
+   "lunghi": 16,
    "iscritti": 1
   },
   {
@@ -146,9 +146,9 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 537,
-   "lunghi": 134,
-   "iscritti": 3,
+   "shorts": 571,
+   "lunghi": 135,
+   "iscritti": 4,
    "canali": {
     "IT": [
      142,
@@ -163,11 +163,11 @@
      1
     ],
     "ES": [
-     9,
+     41,
      1
     ],
     "DE": [
-     135,
+     136,
      24
     ],
     "FR": [
@@ -175,8 +175,8 @@
      62
     ],
     "BR": [
-     26,
-     15
+     27,
+     16
     ],
     "HI": [
      4,
@@ -251,6 +251,14 @@
    "uscito": "2026-12-26T18:30:07Z"
   },
   {
+   "id": "XiPy0eua6q8",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 35,
+   "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
+   "uscito": "2026-12-27T18:30:17Z"
+  },
+  {
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
@@ -262,7 +270,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 24,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -302,7 +310,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -310,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 12,
+   "viste": 13,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -323,20 +331,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 9,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -409,14 +417,6 @@
    "viste": 3,
    "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
    "uscito": "2026-12-26T23:00:02Z"
-  },
-  {
-   "id": "XiPy0eua6q8",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
-   "uscito": "2026-12-27T18:30:17Z"
   },
   {
    "id": "YPRj-c3GTV8",
