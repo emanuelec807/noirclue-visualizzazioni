@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798462801548,
+ "aggiornato": 1798463734435,
  "totale": {
-  "shorts": 501,
+  "shorts": 507,
   "lunghi": 127,
   "iscritti": 3
  },
@@ -9,21 +9,21 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 131,
+   "shorts": 134,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 11,
+   "shorts": 13,
    "lunghi": 20,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 87,
+   "shorts": 86,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 133,
+   "shorts": 135,
    "lunghi": 23,
    "iscritti": 0
   },
@@ -146,20 +146,20 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 501,
+   "shorts": 507,
    "lunghi": 127,
    "iscritti": 3,
    "canali": {
     "IT": [
-     131,
+     134,
      10
     ],
     "EN": [
-     11,
+     13,
      20
     ],
     "US": [
-     87,
+     86,
      1
     ],
     "ES": [
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     133,
+     135,
      23
     ],
     "FR": [
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 56,
+   "viste": 58,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 28,
+   "viste": 29,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -254,7 +254,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 20,
+   "viste": 22,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -275,20 +275,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "rd8sySez2DU",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 16,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 15,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
   },
   {
    "id": "QhhHdfDIorI",
@@ -363,6 +363,14 @@
    "uscito": "2026-12-25T00:30:27Z"
   },
   {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -409,14 +417,6 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "mYddnahxh14",
