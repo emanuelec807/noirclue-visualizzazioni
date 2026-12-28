@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798470225478,
+ "aggiornato": 1798471152516,
  "totale": {
-  "shorts": 522,
+  "shorts": 513,
   "lunghi": 129,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 137,
+   "shorts": 134,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -17,7 +17,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 14,
-   "lunghi": 21,
+   "lunghi": 20,
    "iscritti": 0
   },
   {
@@ -45,14 +45,14 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 111,
-   "lunghi": 60,
+   "lunghi": 62,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 25,
-   "lunghi": 13,
+   "shorts": 19,
+   "lunghi": 12,
    "iscritti": 1
   },
   {
@@ -146,17 +146,17 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 522,
+   "shorts": 513,
    "lunghi": 129,
    "iscritti": 3,
    "canali": {
     "IT": [
-     137,
+     134,
      10
     ],
     "EN": [
      14,
-     21
+     20
     ],
     "US": [
      87,
@@ -172,11 +172,11 @@
     ],
     "FR": [
      111,
-     60
+     62
     ],
     "BR": [
-     25,
-     13
+     19,
+     12
     ],
     "HI": [
      4,
@@ -206,7 +206,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 53,
+   "viste": 55,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 32,
+   "viste": 29,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -262,7 +262,7 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 20,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -318,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 9,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -329,14 +329,6 @@
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -489,6 +481,14 @@
    "viste": 1,
    "titolo": "कोई लोहे के फाटक के पार इंतज़ार कर रहा था | 1851 नॉयर थ्रिलर",
    "uscito": "2026-12-27T14:00:00Z"
+  },
+  {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "_d5UcMN49Is",
