@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798478621635,
+ "aggiornato": 1798479549769,
  "totale": {
-  "shorts": 530,
-  "lunghi": 132,
+  "shorts": 537,
+  "lunghi": 134,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 143,
+   "shorts": 142,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -37,22 +37,22 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 134,
+   "shorts": 135,
    "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 118,
+   "shorts": 119,
    "lunghi": 62,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 20,
-   "lunghi": 13,
+   "shorts": 26,
+   "lunghi": 15,
    "iscritti": 1
   },
   {
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 530,
-   "lunghi": 132,
+   "shorts": 537,
+   "lunghi": 134,
    "iscritti": 3,
    "canali": {
     "IT": [
-     143,
+     142,
      10
     ],
     "EN": [
@@ -167,16 +167,16 @@
      1
     ],
     "DE": [
-     134,
+     135,
      24
     ],
     "FR": [
-     118,
+     119,
      62
     ],
     "BR": [
-     20,
-     13
+     26,
+     15
     ],
     "HI": [
      4,
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 60,
+   "viste": 59,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -214,7 +214,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 48,
+   "viste": 49,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
@@ -262,7 +262,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 23,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -307,6 +307,14 @@
    "uscito": "2026-12-26T22:30:10Z"
   },
   {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 12,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
@@ -315,20 +323,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 10,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -481,14 +489,6 @@
    "viste": 1,
    "titolo": "कोई लोहे के फाटक के पार इंतज़ार कर रहा था | 1851 नॉयर थ्रिलर",
    "uscito": "2026-12-27T14:00:00Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "_d5UcMN49Is",
