@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798447825516,
+ "aggiornato": 1798449704619,
  "totale": {
-  "shorts": 477,
+  "shorts": 474,
   "lunghi": 122,
   "iscritti": 3
  },
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 9,
+   "shorts": 10,
    "lunghi": 20,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 124,
+   "shorts": 120,
    "lunghi": 23,
    "iscritti": 0
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 477,
+   "shorts": 474,
    "lunghi": 122,
    "iscritti": 3,
    "canali": {
@@ -155,7 +155,7 @@
      10
     ],
     "EN": [
-     9,
+     10,
      20
     ],
     "US": [
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     124,
+     120,
      23
     ],
     "FR": [
@@ -267,20 +267,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 18,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -443,6 +443,14 @@
    "uscito": "2026-12-27T00:30:38Z"
   },
   {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
    "id": "lpruzg-mgWc",
    "canale": "ES",
    "tipo": "shorts",
@@ -497,14 +505,6 @@
    "viste": 1,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   }
  ]
 }
