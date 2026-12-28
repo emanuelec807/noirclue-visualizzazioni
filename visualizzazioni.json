@@ -1,9 +1,9 @@
 {
- "aggiornato": 1798431998465,
+ "aggiornato": 1798432926323,
  "totale": {
-  "shorts": 449,
-  "lunghi": 104,
-  "iscritti": 2
+  "shorts": 451,
+  "lunghi": 111,
+  "iscritti": 3
  },
  "canali": [
   {
@@ -45,13 +45,13 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 93,
-   "lunghi": 46,
-   "iscritti": 1
+   "lunghi": 53,
+   "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 17,
+   "shorts": 19,
    "lunghi": 5,
    "iscritti": 1
   },
@@ -146,9 +146,9 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 449,
-   "lunghi": 104,
-   "iscritti": 2,
+   "shorts": 451,
+   "lunghi": 111,
+   "iscritti": 3,
    "canali": {
     "IT": [
      119,
@@ -172,10 +172,10 @@
     ],
     "FR": [
      93,
-     46
+     53
     ],
     "BR": [
-     17,
+     19,
      5
     ],
     "HI": [
@@ -211,20 +211,20 @@
    "uscito": "2026-12-24T18:30:35Z"
   },
   {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 47,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 44,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
-  },
-  {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 40,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -294,7 +294,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
