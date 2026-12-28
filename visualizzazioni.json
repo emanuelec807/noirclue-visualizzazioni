@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798435715671,
+ "aggiornato": 1798436653621,
  "totale": {
-  "shorts": 458,
+  "shorts": 450,
   "lunghi": 114,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 123,
+   "shorts": 119,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -37,22 +37,22 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 114,
-   "lunghi": 22,
+   "shorts": 116,
+   "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 97,
+   "shorts": 93,
    "lunghi": 56,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 19,
-   "lunghi": 6,
+   "shorts": 17,
+   "lunghi": 5,
    "iscritti": 1
   },
   {
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 458,
+   "shorts": 450,
    "lunghi": 114,
    "iscritti": 3,
    "canali": {
     "IT": [
-     123,
+     119,
      10
     ],
     "EN": [
@@ -167,16 +167,16 @@
      1
     ],
     "DE": [
-     114,
-     22
+     116,
+     23
     ],
     "FR": [
-     97,
+     93,
      56
     ],
     "BR": [
-     19,
-     6
+     17,
+     5
     ],
     "HI": [
      4,
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 98,
+   "viste": 100,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -238,7 +238,7 @@
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 34,
+   "viste": 31,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -246,9 +246,17 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 24,
+   "viste": 20,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 18,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -257,14 +265,6 @@
    "viste": 18,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 17,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -294,7 +294,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 11,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -310,7 +310,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 9,
+   "viste": 8,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -403,14 +403,6 @@
    "uscito": "2026-12-23T18:30:23Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "mYddnahxh14",
    "canale": "BR",
    "tipo": "shorts",
@@ -441,6 +433,14 @@
    "viste": 2,
    "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
    "uscito": "2026-12-27T00:30:38Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 2,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "lpruzg-mgWc",
