@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798446877916,
+ "aggiornato": 1798447825516,
  "totale": {
-  "shorts": 476,
+  "shorts": 477,
   "lunghi": 122,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 127,
+   "shorts": 128,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 476,
+   "shorts": 477,
    "lunghi": 122,
    "iscritti": 3,
    "canali": {
     "IT": [
-     127,
+     128,
      10
     ],
     "EN": [
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 52,
+   "viste": 54,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 28,
+   "viste": 27,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
