@@ -1,22 +1,22 @@
 {
- "aggiornato": 1798477020454,
+ "aggiornato": 1798477691710,
  "totale": {
-  "shorts": 521,
-  "lunghi": 130,
+  "shorts": 516,
+  "lunghi": 132,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 135,
+   "shorts": 134,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 13,
+   "shorts": 14,
    "lunghi": 21,
    "iscritti": 0
   },
@@ -37,22 +37,22 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 135,
-   "lunghi": 23,
+   "shorts": 134,
+   "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 118,
+   "shorts": 113,
    "lunghi": 62,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 19,
-   "lunghi": 12,
+   "shorts": 20,
+   "lunghi": 13,
    "iscritti": 1
   },
   {
@@ -146,16 +146,16 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 521,
-   "lunghi": 130,
+   "shorts": 516,
+   "lunghi": 132,
    "iscritti": 3,
    "canali": {
     "IT": [
-     135,
+     134,
      10
     ],
     "EN": [
-     13,
+     14,
      21
     ],
     "US": [
@@ -167,16 +167,16 @@
      1
     ],
     "DE": [
-     135,
-     23
+     134,
+     24
     ],
     "FR": [
-     118,
+     113,
      62
     ],
     "BR": [
-     19,
-     12
+     20,
+     13
     ],
     "HI": [
      4,
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 59,
+   "viste": 58,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -251,20 +251,20 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 26,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 22,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 21,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -278,7 +278,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 18,
+   "viste": 19,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -302,7 +302,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -318,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 9,
+   "viste": 10,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -411,6 +411,14 @@
    "uscito": "2026-12-27T18:30:17Z"
   },
   {
+   "id": "YPRj-c3GTV8",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
+   "uscito": "2026-12-27T00:30:38Z"
+  },
+  {
    "id": "b0cK-jOGUS0",
    "canale": "ES",
    "tipo": "shorts",
@@ -441,14 +449,6 @@
    "viste": 2,
    "titolo": "Der Puls unter dem Boden",
    "uscito": "2026-12-24T18:30:27Z"
-  },
-  {
-   "id": "YPRj-c3GTV8",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
-   "uscito": "2026-12-27T00:30:38Z"
   },
   {
    "id": "lpruzg-mgWc",
