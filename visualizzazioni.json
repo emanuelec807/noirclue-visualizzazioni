@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798485129373,
+ "aggiornato": 1798486054225,
  "totale": {
-  "shorts": 647,
+  "shorts": 656,
   "lunghi": 142,
   "iscritti": 5
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 146,
+   "shorts": 147,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -17,7 +17,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 14,
-   "lunghi": 22,
+   "lunghi": 21,
    "iscritti": 0
   },
   {
@@ -30,15 +30,15 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 106,
+   "shorts": 110,
    "lunghi": 1,
    "iscritti": 2
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 136,
-   "lunghi": 24,
+   "shorts": 140,
+   "lunghi": 25,
    "iscritti": 0
   },
   {
@@ -146,29 +146,29 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 647,
+   "shorts": 656,
    "lunghi": 142,
    "iscritti": 5,
    "canali": {
     "IT": [
-     146,
+     147,
      10
     ],
     "EN": [
      14,
-     22
+     21
     ],
     "US": [
      88,
      1
     ],
     "ES": [
-     106,
+     110,
      1
     ],
     "DE": [
-     136,
-     24
+     140,
+     25
     ],
     "FR": [
      124,
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 110,
+   "viste": 111,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -198,7 +198,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 95,
+   "viste": 100,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -270,7 +270,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 24,
+   "viste": 27,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -278,7 +278,7 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 22,
+   "viste": 21,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -286,7 +286,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 19,
+   "viste": 20,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -387,14 +387,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "sUY7rx6BnNs",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
-   "uscito": "2026-12-28T18:30:08Z"
-  },
-  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -417,6 +409,14 @@
    "viste": 4,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "sUY7rx6BnNs",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
+   "uscito": "2026-12-28T18:30:08Z"
   },
   {
    "id": "PD5AcHhHeV0",
@@ -459,6 +459,14 @@
    "uscito": "2026-12-23T14:00:38Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "Ig3ZUEMRt_8",
    "canale": "DE",
    "tipo": "shorts",
@@ -489,14 +497,6 @@
    "viste": 2,
    "titolo": "O Pulso Sob o Assoalho",
    "uscito": "2026-12-24T22:30:11Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "LCRAmdsyyMg",
