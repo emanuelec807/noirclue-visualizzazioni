@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798439446010,
+ "aggiornato": 1798440385553,
  "totale": {
-  "shorts": 462,
-  "lunghi": 116,
+  "shorts": 458,
+  "lunghi": 117,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 119,
+   "shorts": 122,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 83,
+   "shorts": 84,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 121,
+   "shorts": 115,
    "lunghi": 23,
    "iscritti": 0
   },
@@ -45,13 +45,13 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 98,
-   "lunghi": 56,
+   "lunghi": 57,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 19,
+   "shorts": 17,
    "lunghi": 5,
    "iscritti": 1
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 462,
-   "lunghi": 116,
+   "shorts": 458,
+   "lunghi": 117,
    "iscritti": 3,
    "canali": {
     "IT": [
-     119,
+     122,
      10
     ],
     "EN": [
@@ -159,7 +159,7 @@
      20
     ],
     "US": [
-     83,
+     84,
      1
     ],
     "ES": [
@@ -167,15 +167,15 @@
      1
     ],
     "DE": [
-     121,
+     115,
      23
     ],
     "FR": [
      98,
-     56
+     57
     ],
     "BR": [
-     19,
+     17,
      5
     ],
     "HI": [
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 104,
+   "viste": 98,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -206,7 +206,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 50,
+   "viste": 51,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -230,7 +230,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 36,
+   "viste": 35,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 20,
+   "viste": 24,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -294,7 +294,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 11,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -347,6 +347,14 @@
    "uscito": "2026-12-25T00:30:27Z"
   },
   {
+   "id": "lCti3SisgLo",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
+   "uscito": "2026-12-27T00:30:16Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -369,14 +377,6 @@
    "viste": 4,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "lCti3SisgLo",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
-   "uscito": "2026-12-27T00:30:16Z"
   },
   {
    "id": "PD5AcHhHeV0",
