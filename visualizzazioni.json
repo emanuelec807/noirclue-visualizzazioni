@@ -1,29 +1,29 @@
 {
- "aggiornato": 1798476764001,
+ "aggiornato": 1798477020454,
  "totale": {
-  "shorts": 513,
-  "lunghi": 132,
+  "shorts": 521,
+  "lunghi": 130,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 134,
+   "shorts": 135,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 14,
+   "shorts": 13,
    "lunghi": 21,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 87,
+   "shorts": 88,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,22 +37,22 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 134,
-   "lunghi": 24,
+   "shorts": 135,
+   "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 111,
+   "shorts": 118,
    "lunghi": 62,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 20,
-   "lunghi": 13,
+   "shorts": 19,
+   "lunghi": 12,
    "iscritti": 1
   },
   {
@@ -146,20 +146,20 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 513,
-   "lunghi": 132,
+   "shorts": 521,
+   "lunghi": 130,
    "iscritti": 3,
    "canali": {
     "IT": [
-     134,
+     135,
      10
     ],
     "EN": [
-     14,
+     13,
      21
     ],
     "US": [
-     87,
+     88,
      1
     ],
     "ES": [
@@ -167,16 +167,16 @@
      1
     ],
     "DE": [
-     134,
-     24
+     135,
+     23
     ],
     "FR": [
-     111,
+     118,
      62
     ],
     "BR": [
-     20,
-     13
+     19,
+     12
     ],
     "HI": [
      4,
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 58,
+   "viste": 59,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -227,20 +227,20 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "LXV6jY0CZtA",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 37,
-   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
-   "uscito": "2026-12-26T18:30:07Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 36,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
+   "id": "LXV6jY0CZtA",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 36,
+   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
+   "uscito": "2026-12-26T18:30:07Z"
   },
   {
    "id": "GYaGBRgLRJs",
@@ -251,10 +251,18 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 26,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 23,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -270,23 +278,15 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 19,
+   "viste": 18,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 18,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 16,
+   "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -302,7 +302,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -318,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 9,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -411,14 +411,6 @@
    "uscito": "2026-12-27T18:30:17Z"
   },
   {
-   "id": "YPRj-c3GTV8",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
-   "uscito": "2026-12-27T00:30:38Z"
-  },
-  {
    "id": "b0cK-jOGUS0",
    "canale": "ES",
    "tipo": "shorts",
@@ -449,6 +441,14 @@
    "viste": 2,
    "titolo": "Der Puls unter dem Boden",
    "uscito": "2026-12-24T18:30:27Z"
+  },
+  {
+   "id": "YPRj-c3GTV8",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
+   "uscito": "2026-12-27T00:30:38Z"
   },
   {
    "id": "lpruzg-mgWc",
