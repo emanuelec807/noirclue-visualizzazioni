@@ -1,23 +1,23 @@
 {
- "aggiornato": 1798469297490,
+ "aggiornato": 1798470225478,
  "totale": {
-  "shorts": 512,
-  "lunghi": 127,
+  "shorts": 522,
+  "lunghi": 129,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 134,
+   "shorts": 137,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 13,
-   "lunghi": 20,
+   "shorts": 14,
+   "lunghi": 21,
    "iscritti": 0
   },
   {
@@ -51,8 +51,8 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 19,
-   "lunghi": 12,
+   "shorts": 25,
+   "lunghi": 13,
    "iscritti": 1
   },
   {
@@ -146,17 +146,17 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 512,
-   "lunghi": 127,
+   "shorts": 522,
+   "lunghi": 129,
    "iscritti": 3,
    "canali": {
     "IT": [
-     134,
+     137,
      10
     ],
     "EN": [
-     13,
-     20
+     14,
+     21
     ],
     "US": [
      87,
@@ -175,8 +175,8 @@
      60
     ],
     "BR": [
-     19,
-     12
+     25,
+     13
     ],
     "HI": [
      4,
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 29,
+   "viste": 32,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -262,7 +262,7 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 20,
+   "viste": 21,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -318,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 9,
+   "viste": 10,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -329,6 +329,14 @@
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -411,6 +419,14 @@
    "uscito": "2026-12-27T18:30:17Z"
   },
   {
+   "id": "YPRj-c3GTV8",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
+   "uscito": "2026-12-27T00:30:38Z"
+  },
+  {
    "id": "b0cK-jOGUS0",
    "canale": "ES",
    "tipo": "shorts",
@@ -443,14 +459,6 @@
    "uscito": "2026-12-24T18:30:27Z"
   },
   {
-   "id": "YPRj-c3GTV8",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
-   "uscito": "2026-12-27T00:30:38Z"
-  },
-  {
    "id": "lpruzg-mgWc",
    "canale": "ES",
    "tipo": "shorts",
@@ -481,14 +489,6 @@
    "viste": 1,
    "titolo": "कोई लोहे के फाटक के पार इंतज़ार कर रहा था | 1851 नॉयर थ्रिलर",
    "uscito": "2026-12-27T14:00:00Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "_d5UcMN49Is",
