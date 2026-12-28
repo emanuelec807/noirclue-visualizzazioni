@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798473982342,
+ "aggiornato": 1798474912321,
  "totale": {
-  "shorts": 522,
+  "shorts": 516,
   "lunghi": 132,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 135,
+   "shorts": 134,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 87,
+   "shorts": 88,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 135,
+   "shorts": 134,
    "lunghi": 24,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 25,
+   "shorts": 20,
    "lunghi": 13,
    "iscritti": 1
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 522,
+   "shorts": 516,
    "lunghi": 132,
    "iscritti": 3,
    "canali": {
     "IT": [
-     135,
+     134,
      10
     ],
     "EN": [
@@ -159,7 +159,7 @@
      21
     ],
     "US": [
-     87,
+     88,
      1
     ],
     "ES": [
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     135,
+     134,
      24
     ],
     "FR": [
@@ -175,7 +175,7 @@
      62
     ],
     "BR": [
-     25,
+     20,
      13
     ],
     "HI": [
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 59,
+   "viste": 58,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -254,7 +254,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 22,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -286,7 +286,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 16,
+   "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -302,7 +302,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -329,14 +329,6 @@
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -489,6 +481,14 @@
    "viste": 1,
    "titolo": "कोई लोहे के फाटक के पार इंतज़ार कर रहा था | 1851 नॉयर थ्रिलर",
    "uscito": "2026-12-27T14:00:00Z"
+  },
+  {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "_d5UcMN49Is",
