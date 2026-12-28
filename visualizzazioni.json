@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798493525426,
+ "aggiornato": 1798494453893,
  "totale": {
-  "shorts": 944,
-  "lunghi": 146,
+  "shorts": 956,
+  "lunghi": 149,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 151,
+   "shorts": 157,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -30,22 +30,22 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 390,
+   "shorts": 391,
    "lunghi": 1,
    "iscritti": 2
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 142,
-   "lunghi": 25,
+   "shorts": 137,
+   "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 125,
-   "lunghi": 68,
+   "shorts": 135,
+   "lunghi": 72,
    "iscritti": 2
   },
   {
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 944,
-   "lunghi": 146,
+   "shorts": 956,
+   "lunghi": 149,
    "iscritti": 5,
    "canali": {
     "IT": [
-     151,
+     157,
      10
     ],
     "EN": [
@@ -163,16 +163,16 @@
      1
     ],
     "ES": [
-     390,
+     391,
      1
     ],
     "DE": [
-     142,
-     25
+     137,
+     24
     ],
     "FR": [
-     125,
-     68
+     135,
+     72
     ],
     "BR": [
      29,
@@ -198,7 +198,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 119,
+   "viste": 120,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -206,31 +206,31 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 111,
+   "viste": 110,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
-  },
-  {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 61,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 61,
+   "viste": 67,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
+  },
+  {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 64,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 49,
+   "viste": 50,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
@@ -243,20 +243,20 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 38,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 37,
+   "viste": 40,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 39,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -270,7 +270,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 30,
+   "viste": 34,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -278,7 +278,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 29,
+   "viste": 24,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -294,7 +294,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 20,
+   "viste": 19,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -358,7 +358,7 @@
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 7,
+   "viste": 8,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
   },
@@ -377,14 +377,6 @@
    "viste": 6,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "Xp65nqv25RQ",
@@ -417,6 +409,14 @@
    "viste": 5,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "9FadeWDzFmg",
@@ -475,6 +475,14 @@
    "uscito": "2026-12-23T14:00:38Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "Ig3ZUEMRt_8",
    "canale": "DE",
    "tipo": "shorts",
@@ -497,14 +505,6 @@
    "viste": 2,
    "titolo": "The Trees That Sing on Their Own",
    "uscito": "2026-12-24T00:30:04Z"
-  },
-  {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
   }
  ]
 }
