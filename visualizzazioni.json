@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798460922695,
+ "aggiornato": 1798461864910,
  "totale": {
-  "shorts": 500,
+  "shorts": 504,
   "lunghi": 127,
   "iscritti": 3
  },
@@ -16,14 +16,14 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 10,
+   "shorts": 13,
    "lunghi": 20,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 87,
+   "shorts": 86,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 103,
+   "shorts": 105,
    "lunghi": 60,
    "iscritti": 2
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 500,
+   "shorts": 504,
    "lunghi": 127,
    "iscritti": 3,
    "canali": {
@@ -155,11 +155,11 @@
      10
     ],
     "EN": [
-     10,
+     13,
      20
     ],
     "US": [
-     87,
+     86,
      1
     ],
     "ES": [
@@ -171,7 +171,7 @@
      23
     ],
     "FR": [
-     103,
+     105,
      60
     ],
     "BR": [
@@ -227,20 +227,20 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "LXV6jY0CZtA",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 37,
+   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
+   "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 36,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
-  },
-  {
-   "id": "LXV6jY0CZtA",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 35,
-   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
-   "uscito": "2026-12-26T18:30:07Z"
   },
   {
    "id": "GYaGBRgLRJs",
@@ -275,20 +275,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "rd8sySez2DU",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 16,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 15,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -361,6 +361,14 @@
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -441,14 +449,6 @@
    "viste": 2,
    "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
    "uscito": "2026-12-27T00:30:38Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "lpruzg-mgWc",
