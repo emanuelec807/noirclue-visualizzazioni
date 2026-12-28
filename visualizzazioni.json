@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798486984639,
+ "aggiornato": 1798487408702,
  "totale": {
-  "shorts": 691,
-  "lunghi": 140,
+  "shorts": 755,
+  "lunghi": 141,
   "iscritti": 5
  },
  "canali": [
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 157,
+   "shorts": 217,
    "lunghi": 1,
    "iscritti": 2
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 136,
+   "shorts": 141,
    "lunghi": 24,
    "iscritti": 0
   },
@@ -51,8 +51,8 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 29,
-   "lunghi": 15,
+   "shorts": 28,
+   "lunghi": 16,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 691,
-   "lunghi": 140,
+   "shorts": 755,
+   "lunghi": 141,
    "iscritti": 5,
    "canali": {
     "IT": [
@@ -163,11 +163,11 @@
      1
     ],
     "ES": [
-     157,
+     217,
      1
     ],
     "DE": [
-     136,
+     141,
      24
     ],
     "FR": [
@@ -175,8 +175,8 @@
      68
     ],
     "BR": [
-     29,
-     15
+     28,
+     16
     ],
     "HI": [
      4,
@@ -198,9 +198,17 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 103,
+   "viste": 106,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
+  },
+  {
+   "id": "sUY7rx6BnNs",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 102,
+   "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
+   "uscito": "2026-12-28T18:30:08Z"
   },
   {
    "id": "jqECQdhR6mQ",
@@ -235,14 +243,6 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "sUY7rx6BnNs",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 44,
-   "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
-   "uscito": "2026-12-28T18:30:08Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
@@ -267,20 +267,20 @@
    "uscito": "2026-12-26T18:30:07Z"
   },
   {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 29,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 26,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 24,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -326,7 +326,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 12,
+   "viste": 13,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -342,7 +342,7 @@
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 10,
+   "viste": 9,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
   },
@@ -395,14 +395,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "pbKOPglUD9k",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
-   "uscito": "2026-12-26T18:30:04Z"
-  },
-  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -425,6 +417,14 @@
    "viste": 4,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "pbKOPglUD9k",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
+   "uscito": "2026-12-26T18:30:04Z"
   },
   {
    "id": "PD5AcHhHeV0",
