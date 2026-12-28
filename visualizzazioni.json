@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798468370645,
+ "aggiornato": 1798469297490,
  "totale": {
-  "shorts": 511,
-  "lunghi": 130,
+  "shorts": 512,
+  "lunghi": 127,
   "iscritti": 3
  },
  "canali": [
@@ -16,14 +16,14 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 14,
-   "lunghi": 21,
+   "shorts": 13,
+   "lunghi": 20,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 88,
+   "shorts": 87,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -38,21 +38,21 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 135,
-   "lunghi": 24,
+   "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 107,
+   "shorts": 111,
    "lunghi": 60,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 20,
-   "lunghi": 13,
+   "shorts": 19,
+   "lunghi": 12,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 511,
-   "lunghi": 130,
+   "shorts": 512,
+   "lunghi": 127,
    "iscritti": 3,
    "canali": {
     "IT": [
@@ -155,11 +155,11 @@
      10
     ],
     "EN": [
-     14,
-     21
+     13,
+     20
     ],
     "US": [
-     88,
+     87,
      1
     ],
     "ES": [
@@ -168,15 +168,15 @@
     ],
     "DE": [
      135,
-     24
+     23
     ],
     "FR": [
-     107,
+     111,
      60
     ],
     "BR": [
-     20,
-     13
+     19,
+     12
     ],
     "HI": [
      4,
@@ -262,15 +262,23 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 20,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 19,
+   "viste": 18,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -278,7 +286,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 17,
+   "viste": 16,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -294,17 +302,9 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -318,7 +318,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 9,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -411,14 +411,6 @@
    "uscito": "2026-12-27T18:30:17Z"
   },
   {
-   "id": "YPRj-c3GTV8",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
-   "uscito": "2026-12-27T00:30:38Z"
-  },
-  {
    "id": "b0cK-jOGUS0",
    "canale": "ES",
    "tipo": "shorts",
@@ -449,6 +441,14 @@
    "viste": 2,
    "titolo": "Der Puls unter dem Boden",
    "uscito": "2026-12-24T18:30:27Z"
+  },
+  {
+   "id": "YPRj-c3GTV8",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
+   "uscito": "2026-12-27T00:30:38Z"
   },
   {
    "id": "lpruzg-mgWc",
