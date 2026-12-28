@@ -1,23 +1,23 @@
 {
- "aggiornato": 1798433860242,
+ "aggiornato": 1798434786894,
  "totale": {
   "shorts": 451,
-  "lunghi": 116,
+  "lunghi": 115,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 122,
+   "shorts": 119,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 9,
-   "lunghi": 20,
+   "shorts": 8,
+   "lunghi": 18,
    "iscritti": 0
   },
   {
@@ -44,15 +44,15 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 94,
+   "shorts": 97,
    "lunghi": 56,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 16,
-   "lunghi": 5,
+   "shorts": 17,
+   "lunghi": 6,
    "iscritti": 1
   },
   {
@@ -147,16 +147,16 @@
   {
    "giorno": "2026-12-28",
    "shorts": 451,
-   "lunghi": 116,
+   "lunghi": 115,
    "iscritti": 3,
    "canali": {
     "IT": [
-     122,
+     119,
      10
     ],
     "EN": [
-     9,
-     20
+     8,
+     18
     ],
     "US": [
      83,
@@ -171,12 +171,12 @@
      23
     ],
     "FR": [
-     94,
+     97,
      56
     ],
     "BR": [
-     16,
-     5
+     17,
+     6
     ],
     "HI": [
      4,
@@ -230,7 +230,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 35,
+   "viste": 36,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
   },
@@ -238,7 +238,7 @@
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 31,
+   "viste": 34,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -246,17 +246,9 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 24,
+   "viste": 20,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
-   "id": "bUuymeCeAb4",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 20,
-   "titolo": "The Indigo Coat | Full Mystery Audiobook",
-   "uscito": "2026-12-26T01:00:34Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -265,6 +257,14 @@
    "viste": 18,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "bUuymeCeAb4",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 18,
+   "titolo": "The Indigo Coat | Full Mystery Audiobook",
+   "uscito": "2026-12-26T01:00:34Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -403,6 +403,14 @@
    "uscito": "2026-12-23T18:30:23Z"
   },
   {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 3,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
    "id": "mYddnahxh14",
    "canale": "BR",
    "tipo": "shorts",
@@ -433,14 +441,6 @@
    "viste": 2,
    "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
    "uscito": "2026-12-27T00:30:38Z"
-  },
-  {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 2,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "lpruzg-mgWc",
@@ -475,6 +475,14 @@
    "uscito": "2026-12-27T14:00:00Z"
   },
   {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
    "id": "_d5UcMN49Is",
    "canale": "US",
    "tipo": "lunghi",
@@ -489,14 +497,6 @@
    "viste": 1,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "m4RomctgVUk",
