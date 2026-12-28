@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798491867484,
+ "aggiornato": 1798492569401,
  "totale": {
-  "shorts": 945,
+  "shorts": 943,
   "lunghi": 146,
   "iscritti": 5
  },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 89,
+   "shorts": 88,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 142,
+   "shorts": 143,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 30,
+   "shorts": 28,
    "lunghi": 19,
    "iscritti": 1
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 945,
+   "shorts": 943,
    "lunghi": 146,
    "iscritti": 5,
    "canali": {
@@ -159,7 +159,7 @@
      22
     ],
     "US": [
-     89,
+     88,
      1
     ],
     "ES": [
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     142,
+     143,
      25
     ],
     "FR": [
@@ -175,7 +175,7 @@
      68
     ],
     "BR": [
-     30,
+     28,
      19
     ],
     "HI": [
@@ -222,7 +222,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 61,
+   "viste": 60,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -331,20 +331,20 @@
    "uscito": "2026-12-26T22:30:10Z"
   },
   {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 11,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 9,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -363,6 +363,14 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 6,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
@@ -377,14 +385,6 @@
    "viste": 6,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "Xp65nqv25RQ",
@@ -499,12 +499,12 @@
    "uscito": "2026-12-24T00:30:04Z"
   },
   {
-   "id": "m4RomctgVUk",
-   "canale": "US",
+   "id": "w2yo0Mj5e0o",
+   "canale": "BR",
    "tipo": "shorts",
    "viste": 2,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
+   "titolo": "O Pulso Sob o Assoalho",
+   "uscito": "2026-12-24T22:30:11Z"
   }
  ]
 }
