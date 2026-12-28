@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798456235456,
+ "aggiornato": 1798457158979,
  "totale": {
-  "shorts": 495,
+  "shorts": 489,
   "lunghi": 125,
   "iscritti": 3
  },
@@ -9,21 +9,21 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 128,
+   "shorts": 131,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 10,
+   "shorts": 11,
    "lunghi": 20,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 87,
+   "shorts": 86,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 135,
+   "shorts": 126,
    "lunghi": 23,
    "iscritti": 0
   },
@@ -146,20 +146,20 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 495,
+   "shorts": 489,
    "lunghi": 125,
    "iscritti": 3,
    "canali": {
     "IT": [
-     128,
+     131,
      10
     ],
     "EN": [
-     10,
+     11,
      20
     ],
     "US": [
-     87,
+     86,
      1
     ],
     "ES": [
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     135,
+     126,
      23
     ],
     "FR": [
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 111,
+   "viste": 106,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 54,
+   "viste": 56,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -246,17 +246,9 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 28,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 22,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -275,12 +267,12 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "rd8sySez2DU",
-   "canale": "US",
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
    "tipo": "shorts",
-   "viste": 16,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
+   "viste": 18,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -289,6 +281,14 @@
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 15,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -411,6 +411,14 @@
    "uscito": "2026-12-23T18:30:23Z"
   },
   {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
    "id": "mYddnahxh14",
    "canale": "BR",
    "tipo": "shorts",
@@ -441,14 +449,6 @@
    "viste": 2,
    "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
    "uscito": "2026-12-27T00:30:38Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "lpruzg-mgWc",
