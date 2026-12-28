@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798419829806,
+ "aggiornato": 1798420783649,
  "totale": {
-  "shorts": 413,
-  "lunghi": 85,
+  "shorts": 423,
+  "lunghi": 87,
   "iscritti": 2
  },
  "canali": [
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 82,
+   "shorts": 81,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,15 +37,15 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 92,
-   "lunghi": 21,
+   "shorts": 103,
+   "lunghi": 22,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 92,
-   "lunghi": 31,
+   "lunghi": 32,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 413,
-   "lunghi": 85,
+   "shorts": 423,
+   "lunghi": 87,
    "iscritti": 2,
    "canali": {
     "IT": [
@@ -159,7 +159,7 @@
      18
     ],
     "US": [
-     82,
+     81,
      1
     ],
     "ES": [
@@ -167,12 +167,12 @@
      1
     ],
     "DE": [
-     92,
-     21
+     103,
+     22
     ],
     "FR": [
      92,
-     31
+     32
     ],
     "BR": [
      16,
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 86,
+   "viste": 93,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -238,7 +238,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 25,
+   "viste": 26,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -262,7 +262,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 16,
+   "viste": 17,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -278,7 +278,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -297,6 +297,14 @@
    "viste": 11,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "QhhHdfDIorI",
@@ -361,14 +369,6 @@
    "viste": 4,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "lCti3SisgLo",
