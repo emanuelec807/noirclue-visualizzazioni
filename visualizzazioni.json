@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798477691710,
+ "aggiornato": 1798478621635,
  "totale": {
-  "shorts": 516,
+  "shorts": 530,
   "lunghi": 132,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 134,
+   "shorts": 143,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 113,
+   "shorts": 118,
    "lunghi": 62,
    "iscritti": 2
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 516,
+   "shorts": 530,
    "lunghi": 132,
    "iscritti": 3,
    "canali": {
     "IT": [
-     134,
+     143,
      10
     ],
     "EN": [
@@ -171,7 +171,7 @@
      24
     ],
     "FR": [
-     113,
+     118,
      62
     ],
     "BR": [
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 58,
+   "viste": 60,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -235,6 +235,14 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 36,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
@@ -243,12 +251,12 @@
    "uscito": "2026-12-26T18:30:07Z"
   },
   {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
    "tipo": "shorts",
-   "viste": 29,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
+   "viste": 26,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "XGK1OXXwYp8",
@@ -257,14 +265,6 @@
    "viste": 22,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 21,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "bUuymeCeAb4",
