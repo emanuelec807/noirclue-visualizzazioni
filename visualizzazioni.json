@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798453618660,
+ "aggiornato": 1798454280532,
  "totale": {
-  "shorts": 484,
+  "shorts": 493,
   "lunghi": 122,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 128,
+   "shorts": 131,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 86,
+   "shorts": 87,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 130,
+   "shorts": 135,
    "lunghi": 23,
    "iscritti": 0
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 484,
+   "shorts": 493,
    "lunghi": 122,
    "iscritti": 3,
    "canali": {
     "IT": [
-     128,
+     131,
      10
     ],
     "EN": [
@@ -159,7 +159,7 @@
      20
     ],
     "US": [
-     86,
+     87,
      1
     ],
     "ES": [
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     130,
+     135,
      23
     ],
     "FR": [
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 106,
+   "viste": 111,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 54,
+   "viste": 56,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 28,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -275,20 +275,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "rd8sySez2DU",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 15,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
   },
   {
    "id": "GlG5ssPBQbc",
