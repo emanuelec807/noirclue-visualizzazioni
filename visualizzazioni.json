@@ -1,23 +1,23 @@
 {
- "aggiornato": 1798432926323,
+ "aggiornato": 1798433860242,
  "totale": {
   "shorts": 451,
-  "lunghi": 111,
+  "lunghi": 116,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 119,
+   "shorts": 122,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 8,
-   "lunghi": 18,
+   "shorts": 9,
+   "lunghi": 20,
    "iscritti": 0
   },
   {
@@ -37,21 +37,21 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 116,
+   "shorts": 114,
    "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 93,
-   "lunghi": 53,
+   "shorts": 94,
+   "lunghi": 56,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 19,
+   "shorts": 16,
    "lunghi": 5,
    "iscritti": 1
   },
@@ -147,16 +147,16 @@
   {
    "giorno": "2026-12-28",
    "shorts": 451,
-   "lunghi": 111,
+   "lunghi": 116,
    "iscritti": 3,
    "canali": {
     "IT": [
-     119,
+     122,
      10
     ],
     "EN": [
-     8,
-     18
+     9,
+     20
     ],
     "US": [
      83,
@@ -167,15 +167,15 @@
      1
     ],
     "DE": [
-     116,
+     114,
      23
     ],
     "FR": [
-     93,
-     53
+     94,
+     56
     ],
     "BR": [
-     19,
+     16,
      5
     ],
     "HI": [
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 100,
+   "viste": 98,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -203,20 +203,20 @@
    "uscito": "2026-12-26T18:30:27Z"
   },
   {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 50,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 48,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
-  },
-  {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 47,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -230,7 +230,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 36,
+   "viste": 35,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
   },
@@ -246,9 +246,17 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 20,
+   "viste": 24,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
+   "id": "bUuymeCeAb4",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 20,
+   "titolo": "The Indigo Coat | Full Mystery Audiobook",
+   "uscito": "2026-12-26T01:00:34Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -257,14 +265,6 @@
    "viste": 18,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "bUuymeCeAb4",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 18,
-   "titolo": "The Indigo Coat | Full Mystery Audiobook",
-   "uscito": "2026-12-26T01:00:34Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -294,7 +294,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 11,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -310,7 +310,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 8,
+   "viste": 9,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -475,14 +475,6 @@
    "uscito": "2026-12-27T14:00:00Z"
   },
   {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
    "id": "_d5UcMN49Is",
    "canale": "US",
    "tipo": "lunghi",
@@ -497,6 +489,14 @@
    "viste": 1,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "m4RomctgVUk",
