@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798420783649,
+ "aggiornato": 1798421710392,
  "totale": {
-  "shorts": 423,
-  "lunghi": 87,
+  "shorts": 421,
+  "lunghi": 99,
   "iscritti": 2
  },
  "canali": [
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 92,
-   "lunghi": 32,
+   "shorts": 90,
+   "lunghi": 44,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 423,
-   "lunghi": 87,
+   "shorts": 421,
+   "lunghi": 99,
    "iscritti": 2,
    "canali": {
     "IT": [
@@ -171,8 +171,8 @@
      22
     ],
     "FR": [
-     92,
-     32
+     90,
+     44
     ],
     "BR": [
      16,
@@ -219,6 +219,14 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 38,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
@@ -233,14 +241,6 @@
    "viste": 31,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
-  },
-  {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 26,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -307,14 +307,6 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -337,6 +329,14 @@
    "viste": 6,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "Xp65nqv25RQ",
