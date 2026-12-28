@@ -1,58 +1,58 @@
 {
- "aggiornato": 1798500063513,
+ "aggiornato": 1798500993377,
  "totale": {
-  "shorts": 1055,
-  "lunghi": 156,
+  "shorts": 1002,
+  "lunghi": 153,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 167,
-   "lunghi": 13,
+   "shorts": 162,
+   "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 14,
+   "shorts": 15,
    "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 89,
+   "shorts": 90,
    "lunghi": 1,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 433,
+   "shorts": 410,
    "lunghi": 1,
    "iscritti": 2
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 185,
+   "shorts": 148,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 131,
-   "lunghi": 69,
+   "shorts": 142,
+   "lunghi": 73,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 32,
-   "lunghi": 23,
+   "shorts": 31,
+   "lunghi": 19,
    "iscritti": 1
   },
   {
@@ -186,37 +186,37 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1055,
-   "lunghi": 156,
+   "shorts": 1002,
+   "lunghi": 153,
    "iscritti": 5,
    "canali": {
     "IT": [
-     167,
-     13
+     162,
+     10
     ],
     "EN": [
-     14,
+     15,
      24
     ],
     "US": [
-     89,
+     90,
      1
     ],
     "ES": [
-     433,
+     410,
      1
     ],
     "DE": [
-     185,
+     148,
      25
     ],
     "FR": [
-     131,
-     69
+     142,
+     73
     ],
     "BR": [
-     32,
-     23
+     31,
+     19
     ],
     "HI": [
      4,
@@ -238,7 +238,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 141,
+   "viste": 118,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -254,7 +254,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 69,
+   "viste": 67,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -262,7 +262,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 61,
+   "viste": 65,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -283,12 +283,12 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
    "tipo": "shorts",
-   "viste": 39,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
+   "viste": 42,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "LXV6jY0CZtA",
@@ -297,6 +297,14 @@
    "viste": 39,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 38,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -310,25 +318,9 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 36,
+   "viste": 33,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 35,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 31,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -347,20 +339,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 20,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
    "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 16,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -382,17 +374,9 @@
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 12,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 12,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -401,6 +385,14 @@
    "viste": 11,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 10,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -419,20 +411,12 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 7,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "LiUXIvj3Ydk",
-   "canale": "IT",
-   "tipo": "lunghi",
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
    "viste": 6,
-   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
-   "uscito": "2026-12-22T19:00:38Z"
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -443,20 +427,20 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 6,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "pbKOPglUD9k",
@@ -483,6 +467,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -505,6 +497,14 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
+  },
+  {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
   },
   {
    "id": "mYddnahxh14",
