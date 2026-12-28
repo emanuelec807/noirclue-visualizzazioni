@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798445023112,
+ "aggiornato": 1798445480524,
  "totale": {
-  "shorts": 465,
+  "shorts": 477,
   "lunghi": 122,
   "iscritti": 3
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 123,
+   "shorts": 128,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 84,
+   "shorts": 85,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 120,
+   "shorts": 124,
    "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 97,
+   "shorts": 99,
    "lunghi": 57,
    "iscritti": 2
   },
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 465,
+   "shorts": 477,
    "lunghi": 122,
    "iscritti": 3,
    "canali": {
     "IT": [
-     123,
+     128,
      10
     ],
     "EN": [
@@ -159,7 +159,7 @@
      20
     ],
     "US": [
-     84,
+     85,
      1
     ],
     "ES": [
@@ -167,11 +167,11 @@
      1
     ],
     "DE": [
-     120,
+     124,
      23
     ],
     "FR": [
-     97,
+     99,
      57
     ],
     "BR": [
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 52,
+   "viste": 54,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -206,7 +206,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 50,
+   "viste": 51,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -238,7 +238,7 @@
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 34,
+   "viste": 35,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 24,
+   "viste": 27,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -267,20 +267,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -310,7 +310,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 9,
+   "viste": 10,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -323,12 +323,12 @@
    "uscito": "2026-12-27T23:00:32Z"
   },
   {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 7,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
+   "id": "lCti3SisgLo",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 6,
+   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
+   "uscito": "2026-12-27T00:30:16Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -337,6 +337,14 @@
    "viste": 6,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "tUCNJ0dG6y0",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 6,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -353,14 +361,6 @@
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
-  },
-  {
-   "id": "lCti3SisgLo",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
-   "uscito": "2026-12-27T00:30:16Z"
   },
   {
    "id": "s_sB6XuwSoY",
