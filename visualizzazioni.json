@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798421710392,
+ "aggiornato": 1798422651386,
  "totale": {
-  "shorts": 421,
-  "lunghi": 99,
+  "shorts": 423,
+  "lunghi": 101,
   "iscritti": 2
  },
  "canali": [
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 90,
-   "lunghi": 44,
+   "shorts": 92,
+   "lunghi": 46,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 421,
-   "lunghi": 99,
+   "shorts": 423,
+   "lunghi": 101,
    "iscritti": 2,
    "canali": {
     "IT": [
@@ -171,8 +171,8 @@
      22
     ],
     "FR": [
-     90,
-     44
+     92,
+     46
     ],
     "BR": [
      16,
@@ -222,7 +222,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 38,
+   "viste": 40,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -307,6 +307,14 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -329,14 +337,6 @@
    "viste": 6,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "Xp65nqv25RQ",
