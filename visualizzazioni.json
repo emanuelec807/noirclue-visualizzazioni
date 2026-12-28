@@ -1,22 +1,22 @@
 {
- "aggiornato": 1798434786894,
+ "aggiornato": 1798435715671,
  "totale": {
-  "shorts": 451,
-  "lunghi": 115,
+  "shorts": 458,
+  "lunghi": 114,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 119,
+   "shorts": 123,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 8,
+   "shorts": 9,
    "lunghi": 18,
    "iscritti": 0
   },
@@ -38,7 +38,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 114,
-   "lunghi": 23,
+   "lunghi": 22,
    "iscritti": 0
   },
   {
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 17,
+   "shorts": 19,
    "lunghi": 6,
    "iscritti": 1
   },
@@ -146,16 +146,16 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 451,
-   "lunghi": 115,
+   "shorts": 458,
+   "lunghi": 114,
    "iscritti": 3,
    "canali": {
     "IT": [
-     119,
+     123,
      10
     ],
     "EN": [
-     8,
+     9,
      18
     ],
     "US": [
@@ -168,14 +168,14 @@
     ],
     "DE": [
      114,
-     23
+     22
     ],
     "FR": [
      97,
      56
     ],
     "BR": [
-     17,
+     19,
      6
     ],
     "HI": [
@@ -246,17 +246,9 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 20,
+   "viste": 24,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 18,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -265,6 +257,14 @@
    "viste": 18,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 17,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -294,7 +294,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -499,12 +499,12 @@
    "uscito": "2026-12-22T19:00:12Z"
   },
   {
-   "id": "m4RomctgVUk",
-   "canale": "US",
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
    "tipo": "shorts",
    "viste": 1,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   }
  ]
 }
