@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798464662551,
+ "aggiornato": 1798465587504,
  "totale": {
-  "shorts": 506,
+  "shorts": 510,
   "lunghi": 127,
   "iscritti": 3
  },
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 13,
+   "shorts": 11,
    "lunghi": 20,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 105,
+   "shorts": 111,
    "lunghi": 60,
    "iscritti": 2
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 506,
+   "shorts": 510,
    "lunghi": 127,
    "iscritti": 3,
    "canali": {
@@ -155,7 +155,7 @@
      10
     ],
     "EN": [
-     13,
+     11,
      20
     ],
     "US": [
@@ -171,7 +171,7 @@
      23
     ],
     "FR": [
-     105,
+     111,
      60
     ],
     "BR": [
@@ -267,6 +267,14 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -297,14 +305,6 @@
    "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 12,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -363,14 +363,6 @@
    "uscito": "2026-12-25T00:30:27Z"
   },
   {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -417,6 +409,14 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "mYddnahxh14",
