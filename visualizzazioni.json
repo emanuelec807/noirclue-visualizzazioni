@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798450660497,
+ "aggiornato": 1798451596575,
  "totale": {
-  "shorts": 476,
+  "shorts": 489,
   "lunghi": 124,
   "iscritti": 3
  },
@@ -9,14 +9,14 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 128,
+   "shorts": 130,
    "lunghi": 10,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 9,
+   "shorts": 10,
    "lunghi": 20,
    "iscritti": 0
   },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 124,
+   "shorts": 129,
    "lunghi": 23,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 98,
+   "shorts": 103,
    "lunghi": 59,
    "iscritti": 2
   },
@@ -146,16 +146,16 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 476,
+   "shorts": 489,
    "lunghi": 124,
    "iscritti": 3,
    "canali": {
     "IT": [
-     128,
+     130,
      10
     ],
     "EN": [
-     9,
+     10,
      20
     ],
     "US": [
@@ -167,11 +167,11 @@
      1
     ],
     "DE": [
-     124,
+     129,
      23
     ],
     "FR": [
-     98,
+     103,
      59
     ],
     "BR": [
@@ -190,7 +190,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 104,
+   "viste": 107,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 54,
+   "viste": 55,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -246,9 +246,17 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 28,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 20,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -265,14 +273,6 @@
    "viste": 18,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 18,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -299,6 +299,14 @@
    "uscito": "2026-12-26T22:30:10Z"
   },
   {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 12,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
@@ -307,12 +315,12 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "QhhHdfDIorI",
+   "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 9,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
+   "viste": 8,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
   },
   {
    "id": "ewUv3p7DYHE",
@@ -337,14 +345,6 @@
    "viste": 6,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
-  },
-  {
-   "id": "oU7ecGC5yFw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 6,
-   "titolo": "Les Arbres qui chantent tous seuls",
-   "uscito": "2026-12-23T18:30:15Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -443,6 +443,14 @@
    "uscito": "2026-12-27T00:30:38Z"
   },
   {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
    "id": "lpruzg-mgWc",
    "canale": "ES",
    "tipo": "shorts",
@@ -497,14 +505,6 @@
    "viste": 1,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 1,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   }
  ]
 }
