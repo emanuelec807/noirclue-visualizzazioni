@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798423595962,
+ "aggiornato": 1798425469471,
  "totale": {
-  "shorts": 423,
-  "lunghi": 99,
+  "shorts": 427,
+  "lunghi": 106,
   "iscritti": 2
  },
  "canali": [
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 82,
+   "shorts": 83,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 90,
-   "lunghi": 44,
+   "shorts": 93,
+   "lunghi": 51,
    "iscritti": 1
   },
   {
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 423,
-   "lunghi": 99,
+   "shorts": 427,
+   "lunghi": 106,
    "iscritti": 2,
    "canali": {
     "IT": [
@@ -159,7 +159,7 @@
      18
     ],
     "US": [
-     82,
+     83,
      1
     ],
     "ES": [
@@ -171,8 +171,8 @@
      22
     ],
     "FR": [
-     90,
-     44
+     93,
+     51
     ],
     "BR": [
      16,
@@ -211,20 +211,20 @@
    "uscito": "2026-12-26T18:30:27Z"
   },
   {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 45,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 44,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
-  },
-  {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 38,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -299,6 +299,14 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
@@ -329,14 +337,6 @@
    "viste": 6,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "Xp65nqv25RQ",
@@ -483,6 +483,14 @@
    "uscito": "2026-12-22T19:00:12Z"
   },
   {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 1,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
+  },
+  {
    "id": "pbKOPglUD9k",
    "canale": "ES",
    "tipo": "shorts",
@@ -497,14 +505,6 @@
    "viste": 0,
    "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
    "uscito": "2026-12-22T01:00:29Z"
-  },
-  {
-   "id": "5R6XZB2Qf_w",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 0,
-   "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-22T14:30:04Z"
   }
  ]
 }
