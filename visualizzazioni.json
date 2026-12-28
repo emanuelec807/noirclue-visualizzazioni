@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798474912321,
+ "aggiornato": 1798476764001,
  "totale": {
-  "shorts": 516,
+  "shorts": 513,
   "lunghi": 132,
   "iscritti": 3
  },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 88,
+   "shorts": 87,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 113,
+   "shorts": 111,
    "lunghi": 62,
    "iscritti": 2
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 516,
+   "shorts": 513,
    "lunghi": 132,
    "iscritti": 3,
    "canali": {
@@ -159,7 +159,7 @@
      21
     ],
     "US": [
-     88,
+     87,
      1
     ],
     "ES": [
@@ -171,7 +171,7 @@
      24
     ],
     "FR": [
-     113,
+     111,
      62
     ],
     "BR": [
@@ -227,20 +227,20 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "LXV6jY0CZtA",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 37,
+   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
+   "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 36,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
-  },
-  {
-   "id": "LXV6jY0CZtA",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 36,
-   "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
-   "uscito": "2026-12-26T18:30:07Z"
   },
   {
    "id": "GYaGBRgLRJs",
@@ -259,14 +259,6 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 21,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -283,10 +275,18 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 17,
+   "viste": 16,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
