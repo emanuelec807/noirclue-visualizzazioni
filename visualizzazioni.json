@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798452532470,
+ "aggiornato": 1798453618660,
  "totale": {
-  "shorts": 480,
+  "shorts": 484,
   "lunghi": 122,
   "iscritti": 3
  },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 126,
+   "shorts": 130,
    "lunghi": 23,
    "iscritti": 0
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 480,
+   "shorts": 484,
    "lunghi": 122,
    "iscritti": 3,
    "canali": {
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     126,
+     130,
      23
     ],
     "FR": [
@@ -251,6 +251,14 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 22,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -265,14 +273,6 @@
    "viste": 18,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 18,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "cnxXxXY-DX4",
