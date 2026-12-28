@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798426394834,
+ "aggiornato": 1798427320342,
  "totale": {
   "shorts": 426,
-  "lunghi": 101,
+  "lunghi": 106,
   "iscritti": 2
  },
  "canali": [
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 83,
+   "shorts": 82,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 92,
-   "lunghi": 46,
+   "shorts": 93,
+   "lunghi": 51,
    "iscritti": 1
   },
   {
@@ -147,7 +147,7 @@
   {
    "giorno": "2026-12-28",
    "shorts": 426,
-   "lunghi": 101,
+   "lunghi": 106,
    "iscritti": 2,
    "canali": {
     "IT": [
@@ -159,7 +159,7 @@
      18
     ],
     "US": [
-     83,
+     82,
      1
     ],
     "ES": [
@@ -171,8 +171,8 @@
      22
     ],
     "FR": [
-     92,
-     46
+     93,
+     51
     ],
     "BR": [
      16,
@@ -211,20 +211,20 @@
    "uscito": "2026-12-26T18:30:27Z"
   },
   {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 45,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 44,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
-  },
-  {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 40,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -278,7 +278,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -299,20 +299,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
    "viste": 8,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "oU7ecGC5yFw",
