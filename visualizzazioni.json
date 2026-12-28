@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798438515904,
+ "aggiornato": 1798439446010,
  "totale": {
-  "shorts": 461,
-  "lunghi": 114,
+  "shorts": 462,
+  "lunghi": 116,
   "iscritti": 3
  },
  "canali": [
@@ -17,7 +17,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 9,
-   "lunghi": 18,
+   "lunghi": 20,
    "iscritti": 0
   },
   {
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 120,
+   "shorts": 121,
    "lunghi": 23,
    "iscritti": 0
   },
@@ -146,8 +146,8 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 461,
-   "lunghi": 114,
+   "shorts": 462,
+   "lunghi": 116,
    "iscritti": 3,
    "canali": {
     "IT": [
@@ -156,7 +156,7 @@
     ],
     "EN": [
      9,
-     18
+     20
     ],
     "US": [
      83,
@@ -167,7 +167,7 @@
      1
     ],
     "DE": [
-     120,
+     121,
      23
     ],
     "FR": [
@@ -251,6 +251,14 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
+   "id": "bUuymeCeAb4",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 20,
+   "titolo": "The Indigo Coat | Full Mystery Audiobook",
+   "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -259,12 +267,12 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "bUuymeCeAb4",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 18,
-   "titolo": "The Indigo Coat | Full Mystery Audiobook",
-   "uscito": "2026-12-26T01:00:34Z"
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 15,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -273,14 +281,6 @@
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
