@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798443166188,
+ "aggiornato": 1798444092620,
  "totale": {
-  "shorts": 472,
-  "lunghi": 118,
+  "shorts": 464,
+  "lunghi": 117,
   "iscritti": 3
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 128,
+   "shorts": 119,
    "lunghi": 10,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 98,
+   "shorts": 99,
    "lunghi": 57,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 19,
-   "lunghi": 6,
+   "lunghi": 5,
    "iscritti": 1
   },
   {
@@ -146,12 +146,12 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 472,
-   "lunghi": 118,
+   "shorts": 464,
+   "lunghi": 117,
    "iscritti": 3,
    "canali": {
     "IT": [
-     128,
+     119,
      10
     ],
     "EN": [
@@ -171,12 +171,12 @@
      23
     ],
     "FR": [
-     98,
+     99,
      57
     ],
     "BR": [
      19,
-     6
+     5
     ],
     "HI": [
      4,
@@ -198,7 +198,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 54,
+   "viste": 52,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -246,7 +246,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 20,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -310,7 +310,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 9,
+   "viste": 10,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -403,14 +403,6 @@
    "uscito": "2026-12-23T18:30:23Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "mYddnahxh14",
    "canale": "BR",
    "tipo": "shorts",
@@ -441,6 +433,14 @@
    "viste": 2,
    "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
    "uscito": "2026-12-27T00:30:38Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 2,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "lpruzg-mgWc",
