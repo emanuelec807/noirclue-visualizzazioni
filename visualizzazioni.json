@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798463734435,
+ "aggiornato": 1798464662551,
  "totale": {
-  "shorts": 507,
+  "shorts": 506,
   "lunghi": 127,
   "iscritti": 3
  },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 86,
+   "shorts": 87,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 107,
+   "shorts": 105,
    "lunghi": 60,
    "iscritti": 2
   },
@@ -146,7 +146,7 @@
   },
   {
    "giorno": "2026-12-28",
-   "shorts": 507,
+   "shorts": 506,
    "lunghi": 127,
    "iscritti": 3,
    "canali": {
@@ -159,7 +159,7 @@
      20
     ],
     "US": [
-     86,
+     87,
      1
     ],
     "ES": [
@@ -171,7 +171,7 @@
      23
     ],
     "FR": [
-     107,
+     105,
      60
     ],
     "BR": [
@@ -275,6 +275,14 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "rd8sySez2DU",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
+   "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -283,28 +291,20 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "rd8sySez2DU",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 15,
-   "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
-   "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
-  },
-  {
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
    "viste": 13,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 12,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "UiOYeGdpJJ4",
