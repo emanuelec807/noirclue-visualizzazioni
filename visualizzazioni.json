@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798516799120,
+ "aggiornato": 1798517728850,
  "totale": {
-  "shorts": 1172,
-  "lunghi": 183,
+  "shorts": 1174,
+  "lunghi": 188,
   "iscritti": 4
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 16,
+   "shorts": 17,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -51,8 +51,8 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 34,
-   "lunghi": 27,
+   "shorts": 35,
+   "lunghi": 32,
    "iscritti": 1
   },
   {
@@ -186,8 +186,8 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1172,
-   "lunghi": 183,
+   "shorts": 1174,
+   "lunghi": 188,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -195,7 +195,7 @@
      15
     ],
     "EN": [
-     16,
+     17,
      32
     ],
     "US": [
@@ -215,8 +215,8 @@
      82
     ],
     "BR": [
-     34,
-     27
+     35,
+     32
     ],
     "HI": [
      4,
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 24,
+   "viste": 29,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -374,7 +374,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 15,
+   "viste": 16,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
