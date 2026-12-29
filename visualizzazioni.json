@@ -1,29 +1,29 @@
 {
- "aggiornato": 1798536959845,
+ "aggiornato": 1798537888641,
  "totale": {
-  "shorts": 1237,
-  "lunghi": 193,
+  "shorts": 1225,
+  "lunghi": 196,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 210,
+   "shorts": 207,
    "lunghi": 16,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 32,
+   "shorts": 29,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 91,
+   "shorts": 90,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 169,
-   "lunghi": 84,
+   "shorts": 164,
+   "lunghi": 87,
    "iscritti": 2
   },
   {
@@ -186,20 +186,20 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1237,
-   "lunghi": 193,
+   "shorts": 1225,
+   "lunghi": 196,
    "iscritti": 4,
    "canali": {
     "IT": [
-     210,
+     207,
      16
     ],
     "EN": [
-     32,
+     29,
      33
     ],
     "US": [
-     91,
+     90,
      1
     ],
     "ES": [
@@ -211,8 +211,8 @@
      25
     ],
     "FR": [
-     169,
-     84
+     164,
+     87
     ],
     "BR": [
      37,
@@ -259,6 +259,14 @@
    "uscito": "2026-12-28T18:30:37Z"
   },
   {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 79,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
@@ -267,28 +275,12 @@
    "uscito": "2026-12-26T18:30:27Z"
   },
   {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 76,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
-  },
-  {
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 61,
+   "viste": 58,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 51,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -297,6 +289,14 @@
    "viste": 50,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 49,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "LXV6jY0CZtA",
@@ -395,14 +395,6 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 13,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -419,12 +411,12 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
    "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
+   "viste": 10,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -433,6 +425,14 @@
    "viste": 9,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -499,14 +499,6 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
-  },
-  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -537,6 +529,14 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
+  },
+  {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
   },
   {
    "id": "mYddnahxh14",
