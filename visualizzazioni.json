@@ -1,22 +1,22 @@
 {
- "aggiornato": 1798574474884,
+ "aggiornato": 1798575403794,
  "totale": {
-  "shorts": 1302,
-  "lunghi": 199,
+  "shorts": 1304,
+  "lunghi": 201,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 215,
+   "shorts": 217,
    "lunghi": 16,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 32,
+   "shorts": 33,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 277,
+   "shorts": 276,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -45,7 +45,7 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 187,
-   "lunghi": 87,
+   "lunghi": 89,
    "iscritti": 2
   },
   {
@@ -186,16 +186,16 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1302,
-   "lunghi": 199,
+   "shorts": 1304,
+   "lunghi": 201,
    "iscritti": 4,
    "canali": {
     "IT": [
-     215,
+     217,
      16
     ],
     "EN": [
-     32,
+     33,
      33
     ],
     "US": [
@@ -207,12 +207,12 @@
      1
     ],
     "DE": [
-     277,
+     276,
      25
     ],
     "FR": [
      187,
-     87
+     89
     ],
     "BR": [
      40,
@@ -246,7 +246,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 117,
+   "viste": 116,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 60,
+   "viste": 61,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -350,17 +350,9 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 25,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 21,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -369,6 +361,14 @@
    "viste": 20,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 20,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -406,7 +406,7 @@
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 12,
+   "viste": 13,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
   },
