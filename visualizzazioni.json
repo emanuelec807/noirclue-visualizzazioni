@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798550894848,
+ "aggiornato": 1798551821364,
  "totale": {
-  "shorts": 1268,
-  "lunghi": 199,
+  "shorts": 1266,
+  "lunghi": 196,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 211,
+   "shorts": 210,
    "lunghi": 16,
    "iscritti": 0
   },
@@ -24,7 +24,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 92,
-   "lunghi": 3,
+   "lunghi": 1,
    "iscritti": 0
   },
   {
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 252,
+   "shorts": 251,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 40,
-   "lunghi": 34,
+   "lunghi": 33,
    "iscritti": 1
   },
   {
@@ -186,12 +186,12 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1268,
-   "lunghi": 199,
+   "shorts": 1266,
+   "lunghi": 196,
    "iscritti": 4,
    "canali": {
     "IT": [
-     211,
+     210,
      16
     ],
     "EN": [
@@ -200,14 +200,14 @@
     ],
     "US": [
      92,
-     3
+     1
     ],
     "ES": [
      459,
      1
     ],
     "DE": [
-     252,
+     251,
      25
     ],
     "FR": [
@@ -216,7 +216,7 @@
     ],
     "BR": [
      40,
-     34
+     33
     ],
     "HI": [
      4,
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 92,
+   "viste": 91,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -278,7 +278,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 62,
+   "viste": 61,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 31,
+   "viste": 30,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
