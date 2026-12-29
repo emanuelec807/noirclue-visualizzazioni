@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798544388895,
+ "aggiornato": 1798545315880,
  "totale": {
-  "shorts": 1254,
+  "shorts": 1260,
   "lunghi": 196,
   "iscritti": 4
  },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 171,
+   "shorts": 177,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1254,
+   "shorts": 1260,
    "lunghi": 196,
    "iscritti": 4,
    "canali": {
@@ -211,7 +211,7 @@
      25
     ],
     "FR": [
-     171,
+     177,
      87
     ],
     "BR": [
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 52,
+   "viste": 58,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
