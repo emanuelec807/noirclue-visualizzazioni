@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798573535633,
+ "aggiornato": 1798574474884,
  "totale": {
   "shorts": 1302,
   "lunghi": 199,
@@ -9,14 +9,14 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 217,
+   "shorts": 215,
    "lunghi": 16,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 33,
+   "shorts": 32,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 184,
+   "shorts": 187,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -191,11 +191,11 @@
    "iscritti": 4,
    "canali": {
     "IT": [
-     217,
+     215,
      16
     ],
     "EN": [
-     33,
+     32,
      33
     ],
     "US": [
@@ -211,7 +211,7 @@
      25
     ],
     "FR": [
-     184,
+     187,
      87
     ],
     "BR": [
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 58,
+   "viste": 60,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -350,9 +350,17 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 25,
+   "viste": 23,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 21,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -361,14 +369,6 @@
    "viste": 20,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 20,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -406,7 +406,7 @@
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 12,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
   },
