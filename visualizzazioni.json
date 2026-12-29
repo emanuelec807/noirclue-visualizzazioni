@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798515398808,
+ "aggiornato": 1798515870626,
  "totale": {
-  "shorts": 1142,
-  "lunghi": 176,
+  "shorts": 1148,
+  "lunghi": 188,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 194,
+   "shorts": 200,
    "lunghi": 15,
    "iscritti": 0
   },
@@ -17,7 +17,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 17,
-   "lunghi": 25,
+   "lunghi": 32,
    "iscritti": 0
   },
   {
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 442,
+   "shorts": 444,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 206,
+   "shorts": 204,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 34,
-   "lunghi": 27,
+   "lunghi": 32,
    "iscritti": 1
   },
   {
@@ -186,28 +186,28 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1142,
-   "lunghi": 176,
+   "shorts": 1148,
+   "lunghi": 188,
    "iscritti": 4,
    "canali": {
     "IT": [
-     194,
+     200,
      15
     ],
     "EN": [
      17,
-     25
+     32
     ],
     "US": [
      90,
      1
     ],
     "ES": [
-     442,
+     444,
      1
     ],
     "DE": [
-     206,
+     204,
      25
     ],
     "FR": [
@@ -216,7 +216,7 @@
     ],
     "BR": [
      34,
-     27
+     32
     ],
     "HI": [
      4,
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 284,
+   "viste": 286,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -254,7 +254,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 77,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -270,17 +270,9 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 55,
+   "viste": 56,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 54,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -289,6 +281,14 @@
    "viste": 50,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
+  },
+  {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 49,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "QhhHdfDIorI",
@@ -315,6 +315,14 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "XGK1OXXwYp8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 41,
+   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
+   "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
@@ -323,18 +331,10 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
-   "id": "XGK1OXXwYp8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 38,
-   "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
-   "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 25,
+   "viste": 32,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 24,
+   "viste": 29,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -353,6 +353,14 @@
    "viste": 20,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -377,14 +385,6 @@
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "Q6mg1amDV9A",
