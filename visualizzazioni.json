@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798571014355,
+ "aggiornato": 1798571663747,
  "totale": {
-  "shorts": 1292,
+  "shorts": 1295,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 266,
+   "shorts": 273,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 188,
+   "shorts": 184,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1292,
+   "shorts": 1295,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
@@ -207,11 +207,11 @@
      1
     ],
     "DE": [
-     266,
+     273,
      25
     ],
     "FR": [
-     188,
+     184,
      87
     ],
     "BR": [
@@ -243,20 +243,20 @@
    "uscito": "2026-12-27T18:30:17Z"
   },
   {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 113,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
+  },
+  {
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
    "viste": 112,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
-  },
-  {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 106,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "rC4YbxVwXek",
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 59,
+   "viste": 58,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -355,20 +355,20 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 23,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
    "viste": 20,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 20,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "GlG5ssPBQbc",
