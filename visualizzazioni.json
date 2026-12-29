@@ -1,22 +1,22 @@
 {
- "aggiornato": 1798514938298,
+ "aggiornato": 1798515398808,
  "totale": {
-  "shorts": 1129,
-  "lunghi": 177,
+  "shorts": 1142,
+  "lunghi": 176,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 182,
+   "shorts": 194,
    "lunghi": 15,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 16,
+   "shorts": 17,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 34,
-   "lunghi": 28,
+   "lunghi": 27,
    "iscritti": 1
   },
   {
@@ -186,16 +186,16 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1129,
-   "lunghi": 177,
+   "shorts": 1142,
+   "lunghi": 176,
    "iscritti": 4,
    "canali": {
     "IT": [
-     182,
+     194,
      15
     ],
     "EN": [
-     16,
+     17,
      25
     ],
     "US": [
@@ -216,7 +216,7 @@
     ],
     "BR": [
      34,
-     28
+     27
     ],
     "HI": [
      4,
@@ -267,6 +267,14 @@
    "uscito": "2026-12-25T19:00:11Z"
   },
   {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 55,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
@@ -307,14 +315,6 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 43,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 25,
+   "viste": 24,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
