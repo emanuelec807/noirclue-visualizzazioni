@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798544126994,
+ "aggiornato": 1798544388895,
  "totale": {
-  "shorts": 1248,
+  "shorts": 1254,
   "lunghi": 196,
   "iscritti": 4
  },
@@ -23,35 +23,35 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 91,
+   "shorts": 92,
    "lunghi": 1,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 454,
+   "shorts": 455,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 251,
+   "shorts": 250,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 169,
+   "shorts": 171,
    "lunghi": 87,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 37,
+   "shorts": 40,
    "lunghi": 33,
    "iscritti": 1
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1248,
+   "shorts": 1254,
    "lunghi": 196,
    "iscritti": 4,
    "canali": {
@@ -199,23 +199,23 @@
      33
     ],
     "US": [
-     91,
+     92,
      1
     ],
     "ES": [
-     454,
+     455,
      1
     ],
     "DE": [
-     251,
+     250,
      25
     ],
     "FR": [
-     169,
+     171,
      87
     ],
     "BR": [
-     37,
+     40,
      33
     ],
     "HI": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 296,
+   "viste": 297,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 52,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -310,7 +310,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 46,
+   "viste": 45,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -363,20 +363,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "GlG5ssPBQbc",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 17,
+   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
+   "uscito": "2026-12-26T22:30:10Z"
+  },
+  {
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
    "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
-   "id": "GlG5ssPBQbc",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 16,
-   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
-   "uscito": "2026-12-26T22:30:10Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -390,7 +390,7 @@
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
   },
@@ -398,7 +398,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -462,7 +462,7 @@
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 6,
+   "viste": 7,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
   },
@@ -499,6 +499,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "m4RomctgVUk",
    "canale": "US",
    "tipo": "shorts",
@@ -513,14 +521,6 @@
    "viste": 3,
    "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
    "uscito": "2026-12-26T23:00:02Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "YPRj-c3GTV8",
