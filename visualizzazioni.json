@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798554812630,
+ "aggiornato": 1798554926587,
  "totale": {
-  "shorts": 1271,
-  "lunghi": 198,
+  "shorts": 1273,
+  "lunghi": 199,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 213,
+   "shorts": 211,
    "lunghi": 16,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 252,
+   "shorts": 256,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 40,
-   "lunghi": 33,
+   "lunghi": 34,
    "iscritti": 1
   },
   {
@@ -186,12 +186,12 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1271,
-   "lunghi": 198,
+   "shorts": 1273,
+   "lunghi": 199,
    "iscritti": 4,
    "canali": {
     "IT": [
-     213,
+     211,
      16
     ],
     "EN": [
@@ -207,7 +207,7 @@
      1
     ],
     "DE": [
-     252,
+     256,
      25
     ],
     "FR": [
@@ -216,7 +216,7 @@
     ],
     "BR": [
      40,
-     33
+     34
     ],
     "HI": [
      4,
@@ -254,17 +254,9 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 92,
+   "viste": 96,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
-  },
-  {
-   "id": "rC4YbxVwXek",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 80,
-   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
-   "uscito": "2026-12-26T18:30:27Z"
   },
   {
    "id": "jqECQdhR6mQ",
@@ -273,6 +265,14 @@
    "viste": 79,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
+   "id": "rC4YbxVwXek",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 78,
+   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
+   "uscito": "2026-12-26T18:30:27Z"
   },
   {
    "id": "GYaGBRgLRJs",
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 30,
+   "viste": 31,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
