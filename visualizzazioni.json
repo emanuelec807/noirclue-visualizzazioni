@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798539358432,
+ "aggiornato": 1798539737160,
  "totale": {
   "shorts": 1247,
   "lunghi": 196,
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 29,
+   "shorts": 32,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 172,
+   "shorts": 169,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -195,7 +195,7 @@
      16
     ],
     "EN": [
-     29,
+     32,
      33
     ],
     "US": [
@@ -211,7 +211,7 @@
      25
     ],
     "FR": [
-     172,
+     169,
      87
     ],
     "BR": [
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 56,
+   "viste": 51,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -302,7 +302,7 @@
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 48,
+   "viste": 47,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -395,6 +395,14 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 13,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -411,12 +419,12 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
+   "id": "miYaixsGD-c",
+   "canale": "EN",
    "tipo": "shorts",
-   "viste": 10,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
+   "viste": 11,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -425,14 +433,6 @@
    "viste": 9,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 8,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "oU7ecGC5yFw",
