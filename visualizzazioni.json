@@ -1,23 +1,23 @@
 {
- "aggiornato": 1798509368430,
+ "aggiornato": 1798510295950,
  "totale": {
-  "shorts": 1114,
-  "lunghi": 163,
+  "shorts": 1101,
+  "lunghi": 162,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 193,
-   "lunghi": 15,
+   "shorts": 174,
+   "lunghi": 13,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 15,
-   "lunghi": 25,
+   "lunghi": 26,
    "iscritti": 0
   },
   {
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 433,
+   "shorts": 439,
    "lunghi": 1,
    "iscritti": 2
   },
@@ -186,24 +186,24 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1114,
-   "lunghi": 163,
+   "shorts": 1101,
+   "lunghi": 162,
    "iscritti": 5,
    "canali": {
     "IT": [
-     193,
-     15
+     174,
+     13
     ],
     "EN": [
      15,
-     25
+     26
     ],
     "US": [
      90,
      1
     ],
     "ES": [
-     433,
+     439,
      1
     ],
     "DE": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 280,
+   "viste": 286,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -254,7 +254,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 71,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -265,14 +265,6 @@
    "viste": 65,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
-  },
-  {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 53,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -315,10 +307,18 @@
    "uscito": "2026-12-27T18:30:08Z"
   },
   {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 41,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 38,
+   "viste": 36,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
   },
@@ -334,7 +334,7 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 25,
+   "viste": 26,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -422,7 +422,7 @@
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 8,
+   "viste": 7,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
   },
@@ -430,7 +430,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 7,
+   "viste": 6,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
   },
