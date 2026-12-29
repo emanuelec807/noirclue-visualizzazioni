@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798552758818,
+ "aggiornato": 1798553988565,
  "totale": {
-  "shorts": 1274,
-  "lunghi": 196,
+  "shorts": 1277,
+  "lunghi": 198,
   "iscritti": 4
  },
  "canali": [
@@ -24,20 +24,20 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 92,
-   "lunghi": 1,
+   "lunghi": 3,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 459,
+   "shorts": 460,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 256,
+   "shorts": 258,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -186,8 +186,8 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1274,
-   "lunghi": 196,
+   "shorts": 1277,
+   "lunghi": 198,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -200,14 +200,14 @@
     ],
     "US": [
      92,
-     1
+     3
     ],
     "ES": [
-     459,
+     460,
      1
     ],
     "DE": [
-     256,
+     258,
      25
     ],
     "FR": [
@@ -238,7 +238,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 148,
+   "viste": 149,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 96,
+   "viste": 98,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
