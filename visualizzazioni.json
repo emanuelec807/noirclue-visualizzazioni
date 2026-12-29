@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798525178072,
+ "aggiornato": 1798526116432,
  "totale": {
-  "shorts": 1191,
+  "shorts": 1199,
   "lunghi": 191,
   "iscritti": 4
  },
@@ -9,14 +9,14 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 199,
-   "lunghi": 15,
+   "shorts": 206,
+   "lunghi": 16,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 19,
+   "shorts": 21,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -30,21 +30,21 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 447,
+   "shorts": 450,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 239,
+   "shorts": 233,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 156,
+   "shorts": 158,
    "lunghi": 84,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 37,
-   "lunghi": 33,
+   "lunghi": 32,
    "iscritti": 1
   },
   {
@@ -186,16 +186,16 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1191,
+   "shorts": 1199,
    "lunghi": 191,
    "iscritti": 4,
    "canali": {
     "IT": [
-     199,
-     15
+     206,
+     16
     ],
     "EN": [
-     19,
+     21,
      32
     ],
     "US": [
@@ -203,20 +203,20 @@
      1
     ],
     "ES": [
-     447,
+     450,
      1
     ],
     "DE": [
-     239,
+     233,
      25
     ],
     "FR": [
-     156,
+     158,
      84
     ],
     "BR": [
      37,
-     33
+     32
     ],
     "HI": [
      4,
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 289,
+   "viste": 292,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -251,14 +251,6 @@
    "uscito": "2026-12-26T18:30:18Z"
   },
   {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 81,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
-  },
-  {
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
@@ -275,10 +267,18 @@
    "uscito": "2026-12-25T19:00:11Z"
   },
   {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 76,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
+  },
+  {
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 55,
+   "viste": 58,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -318,7 +318,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 44,
+   "viste": 43,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -342,9 +342,17 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 30,
+   "viste": 29,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 22,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -353,14 +361,6 @@
    "viste": 20,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 18,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -403,12 +403,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
    "tipo": "shorts",
+   "viste": 10,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
    "viste": 9,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -419,14 +427,6 @@
    "uscito": "2026-12-23T18:30:15Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 8,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -435,20 +435,20 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 8,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 7,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -465,6 +465,14 @@
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "pbKOPglUD9k",
@@ -537,14 +545,6 @@
    "viste": 3,
    "titolo": "As Árvores Que Cantam Sozinhas",
    "uscito": "2026-12-23T22:30:08Z"
-  },
-  {
-   "id": "rJmjS4hv61I",
-   "canale": "HI",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "वे पेड़ जो खुद गाते हैं",
-   "uscito": "2026-12-23T14:00:38Z"
   }
  ]
 }
