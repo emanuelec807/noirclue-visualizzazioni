@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798545315880,
+ "aggiornato": 1798546241266,
  "totale": {
-  "shorts": 1260,
+  "shorts": 1259,
   "lunghi": 196,
   "iscritti": 4
  },
@@ -23,35 +23,35 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 92,
+   "shorts": 91,
    "lunghi": 1,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 455,
+   "shorts": 457,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 250,
+   "shorts": 251,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 177,
+   "shorts": 175,
    "lunghi": 87,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 40,
+   "shorts": 39,
    "lunghi": 33,
    "iscritti": 1
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1260,
+   "shorts": 1259,
    "lunghi": 196,
    "iscritti": 4,
    "canali": {
@@ -199,23 +199,23 @@
      33
     ],
     "US": [
-     92,
+     91,
      1
     ],
     "ES": [
-     455,
+     457,
      1
     ],
     "DE": [
-     250,
+     251,
      25
     ],
     "FR": [
-     177,
+     175,
      87
     ],
     "BR": [
-     40,
+     39,
      33
     ],
     "HI": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 297,
+   "viste": 299,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 91,
+   "viste": 92,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 58,
+   "viste": 56,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -302,7 +302,7 @@
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 47,
+   "viste": 48,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -398,7 +398,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -462,7 +462,7 @@
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 7,
+   "viste": 6,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
   },
@@ -499,14 +499,6 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
    "id": "m4RomctgVUk",
    "canale": "US",
    "tipo": "shorts",
@@ -521,6 +513,14 @@
    "viste": 3,
    "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
    "uscito": "2026-12-26T23:00:02Z"
+  },
+  {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "YPRj-c3GTV8",
