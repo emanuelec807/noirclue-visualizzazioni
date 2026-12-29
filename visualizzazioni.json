@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798558629857,
+ "aggiornato": 1798559558336,
  "totale": {
-  "shorts": 1275,
+  "shorts": 1285,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 256,
+   "shorts": 266,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1275,
+   "shorts": 1285,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
@@ -207,7 +207,7 @@
      1
     ],
     "DE": [
-     256,
+     266,
      25
     ],
     "FR": [
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 96,
+   "viste": 106,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
