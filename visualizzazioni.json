@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798515870626,
+ "aggiornato": 1798516799120,
  "totale": {
-  "shorts": 1148,
-  "lunghi": 188,
+  "shorts": 1172,
+  "lunghi": 183,
   "iscritti": 4
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 17,
+   "shorts": 16,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 204,
+   "shorts": 229,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 34,
-   "lunghi": 32,
+   "lunghi": 27,
    "iscritti": 1
   },
   {
@@ -186,8 +186,8 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1148,
-   "lunghi": 188,
+   "shorts": 1172,
+   "lunghi": 183,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -195,7 +195,7 @@
      15
     ],
     "EN": [
-     17,
+     16,
      32
     ],
     "US": [
@@ -207,7 +207,7 @@
      1
     ],
     "DE": [
-     204,
+     229,
      25
     ],
     "FR": [
@@ -216,7 +216,7 @@
     ],
     "BR": [
      34,
-     32
+     27
     ],
     "HI": [
      4,
@@ -267,6 +267,14 @@
    "uscito": "2026-12-25T19:00:11Z"
   },
   {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 74,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
+  },
+  {
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
@@ -281,14 +289,6 @@
    "viste": 50,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
-  },
-  {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 49,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "QhhHdfDIorI",
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 29,
+   "viste": 24,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
