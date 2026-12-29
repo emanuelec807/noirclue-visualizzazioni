@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798567923792,
+ "aggiornato": 1798568849029,
  "totale": {
-  "shorts": 1299,
+  "shorts": 1298,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -16,14 +16,14 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 32,
+   "shorts": 33,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 91,
+   "shorts": 92,
    "lunghi": 3,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 188,
+   "shorts": 185,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1299,
+   "shorts": 1298,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
@@ -195,11 +195,11 @@
      16
     ],
     "EN": [
-     32,
+     33,
      33
     ],
     "US": [
-     91,
+     92,
      3
     ],
     "ES": [
@@ -211,7 +211,7 @@
      25
     ],
     "FR": [
-     188,
+     185,
      87
     ],
     "BR": [
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 59,
+   "viste": 58,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -358,7 +358,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 21,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -406,7 +406,7 @@
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 12,
+   "viste": 13,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
   },
@@ -507,6 +507,14 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
+  },
+  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -529,14 +537,6 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
-  },
-  {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
   },
   {
    "id": "mYddnahxh14",
