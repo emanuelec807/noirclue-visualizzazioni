@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798559558336,
+ "aggiornato": 1798560494082,
  "totale": {
-  "shorts": 1285,
+  "shorts": 1279,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 266,
+   "shorts": 258,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 178,
+   "shorts": 180,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1285,
+   "shorts": 1279,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
@@ -207,11 +207,11 @@
      1
     ],
     "DE": [
-     266,
+     258,
      25
     ],
     "FR": [
-     178,
+     180,
      87
     ],
     "BR": [
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 106,
+   "viste": 98,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -379,6 +379,14 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -393,14 +401,6 @@
    "viste": 14,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "dqCEvB1OIko",
