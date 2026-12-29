@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798537888641,
+ "aggiornato": 1798538812448,
  "totale": {
-  "shorts": 1225,
+  "shorts": 1226,
   "lunghi": 196,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 207,
+   "shorts": 206,
    "lunghi": 16,
    "iscritti": 0
   },
@@ -23,21 +23,21 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 90,
+   "shorts": 92,
    "lunghi": 1,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 454,
+   "shorts": 455,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 240,
+   "shorts": 237,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 37,
+   "shorts": 39,
    "lunghi": 33,
    "iscritti": 1
   },
@@ -186,12 +186,12 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1225,
+   "shorts": 1226,
    "lunghi": 196,
    "iscritti": 4,
    "canali": {
     "IT": [
-     207,
+     206,
      16
     ],
     "EN": [
@@ -199,15 +199,15 @@
      33
     ],
     "US": [
-     90,
+     92,
      1
     ],
     "ES": [
-     454,
+     455,
      1
     ],
     "DE": [
-     240,
+     237,
      25
     ],
     "FR": [
@@ -215,7 +215,7 @@
      87
     ],
     "BR": [
-     37,
+     39,
      33
     ],
     "HI": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 296,
+   "viste": 297,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -251,14 +251,6 @@
    "uscito": "2026-12-26T18:30:18Z"
   },
   {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 81,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
-  },
-  {
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
@@ -267,10 +259,18 @@
    "uscito": "2026-12-25T19:00:11Z"
   },
   {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 78,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
+  },
+  {
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 78,
+   "viste": 77,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -363,20 +363,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "GlG5ssPBQbc",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 17,
+   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
+   "uscito": "2026-12-26T22:30:10Z"
+  },
+  {
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
    "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
-   "id": "GlG5ssPBQbc",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 16,
-   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
-   "uscito": "2026-12-26T22:30:10Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -390,7 +390,7 @@
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 14,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
   },
@@ -462,7 +462,7 @@
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 6,
+   "viste": 7,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
   },
@@ -499,6 +499,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
+  },
+  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -529,14 +537,6 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
-  },
-  {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
   },
   {
    "id": "mYddnahxh14",
