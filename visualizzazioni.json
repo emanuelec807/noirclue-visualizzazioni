@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798527979217,
+ "aggiornato": 1798528905924,
  "totale": {
-  "shorts": 1201,
-  "lunghi": 191,
+  "shorts": 1205,
+  "lunghi": 192,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 203,
-   "lunghi": 15,
+   "shorts": 206,
+   "lunghi": 16,
    "iscritti": 0
   },
   {
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 90,
+   "shorts": 91,
    "lunghi": 1,
    "iscritti": 0
   },
@@ -186,20 +186,20 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1201,
-   "lunghi": 191,
+   "shorts": 1205,
+   "lunghi": 192,
    "iscritti": 4,
    "canali": {
     "IT": [
-     203,
-     15
+     206,
+     16
     ],
     "EN": [
      23,
      32
     ],
     "US": [
-     90,
+     91,
      1
     ],
     "ES": [
@@ -278,7 +278,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 55,
+   "viste": 58,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -419,6 +419,14 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 9,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -433,14 +441,6 @@
    "viste": 8,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 8,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "LiUXIvj3Ydk",
@@ -499,6 +499,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
+  },
+  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -529,14 +537,6 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
-  },
-  {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
   },
   {
    "id": "mYddnahxh14",
