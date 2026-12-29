@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798568849029,
+ "aggiornato": 1798569775788,
  "totale": {
-  "shorts": 1298,
+  "shorts": 1293,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 215,
+   "shorts": 214,
    "lunghi": 16,
    "iscritti": 0
   },
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 92,
+   "shorts": 91,
    "lunghi": 3,
    "iscritti": 0
   },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 273,
+   "shorts": 268,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 185,
+   "shorts": 187,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,12 +186,12 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1298,
+   "shorts": 1293,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
     "IT": [
-     215,
+     214,
      16
     ],
     "EN": [
@@ -199,7 +199,7 @@
      33
     ],
     "US": [
-     92,
+     91,
      3
     ],
     "ES": [
@@ -207,11 +207,11 @@
      1
     ],
     "DE": [
-     273,
+     268,
      25
     ],
     "FR": [
-     185,
+     187,
      87
     ],
     "BR": [
@@ -243,20 +243,20 @@
    "uscito": "2026-12-27T18:30:17Z"
   },
   {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 113,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
-  },
-  {
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
    "viste": 112,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
+  },
+  {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 108,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "rC4YbxVwXek",
@@ -278,7 +278,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 63,
+   "viste": 62,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 58,
+   "viste": 60,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -507,14 +507,6 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
-  },
-  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -537,6 +529,14 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
+  },
+  {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
   },
   {
    "id": "mYddnahxh14",
