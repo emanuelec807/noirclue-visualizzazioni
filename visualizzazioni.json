@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798546241266,
+ "aggiornato": 1798547168356,
  "totale": {
-  "shorts": 1259,
+  "shorts": 1251,
   "lunghi": 196,
   "iscritti": 4
  },
@@ -44,14 +44,14 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 175,
+   "shorts": 169,
    "lunghi": 87,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 39,
+   "shorts": 37,
    "lunghi": 33,
    "iscritti": 1
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1259,
+   "shorts": 1251,
    "lunghi": 196,
    "iscritti": 4,
    "canali": {
@@ -211,11 +211,11 @@
      25
     ],
     "FR": [
-     175,
+     169,
      87
     ],
     "BR": [
-     39,
+     37,
      33
     ],
     "HI": [
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 92,
+   "viste": 91,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -286,7 +286,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 56,
+   "viste": 53,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -302,7 +302,7 @@
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 48,
+   "viste": 47,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -310,7 +310,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 45,
+   "viste": 46,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -363,20 +363,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "GlG5ssPBQbc",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 17,
-   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
-   "uscito": "2026-12-26T22:30:10Z"
-  },
-  {
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
    "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
+   "id": "GlG5ssPBQbc",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
+   "uscito": "2026-12-26T22:30:10Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -390,17 +390,9 @@
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 13,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -425,6 +417,14 @@
    "viste": 11,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
+  },
+  {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 11,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "vOOlZzV-iXQ",
