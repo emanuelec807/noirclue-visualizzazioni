@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798564212929,
+ "aggiornato": 1798565137622,
  "totale": {
   "shorts": 1287,
   "lunghi": 199,
@@ -23,21 +23,21 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 92,
+   "shorts": 91,
    "lunghi": 3,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 461,
+   "shorts": 456,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 260,
+   "shorts": 266,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -199,15 +199,15 @@
      33
     ],
     "US": [
-     92,
+     91,
      3
     ],
     "ES": [
-     461,
+     456,
      1
     ],
     "DE": [
-     260,
+     266,
      25
     ],
     "FR": [
@@ -238,7 +238,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 149,
+   "viste": 144,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 100,
+   "viste": 106,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -507,14 +507,6 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
-  },
-  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -537,6 +529,14 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
+  },
+  {
+   "id": "m4RomctgVUk",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
+   "uscito": "2026-12-28T00:30:14Z"
   },
   {
    "id": "mYddnahxh14",
