@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798504717575,
+ "aggiornato": 1798505645496,
  "totale": {
-  "shorts": 1027,
-  "lunghi": 161,
+  "shorts": 1061,
+  "lunghi": 162,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 164,
+   "shorts": 174,
    "lunghi": 13,
    "iscritti": 0
   },
@@ -17,7 +17,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 15,
-   "lunghi": 25,
+   "lunghi": 26,
    "iscritti": 0
   },
   {
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 409,
+   "shorts": 433,
    "lunghi": 1,
    "iscritti": 2
   },
@@ -186,24 +186,24 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1027,
-   "lunghi": 161,
+   "shorts": 1061,
+   "lunghi": 162,
    "iscritti": 5,
    "canali": {
     "IT": [
-     164,
+     174,
      13
     ],
     "EN": [
      15,
-     25
+     26
     ],
     "US": [
      90,
      1
     ],
     "ES": [
-     409,
+     433,
      1
     ],
     "DE": [
@@ -238,7 +238,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 119,
+   "viste": 143,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -326,7 +326,7 @@
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 25,
+   "viste": 26,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -361,6 +361,14 @@
    "viste": 16,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 15,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -441,14 +449,6 @@
    "viste": 6,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "Xp65nqv25RQ",
