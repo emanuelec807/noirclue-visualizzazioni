@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798556779135,
+ "aggiornato": 1798557703226,
  "totale": {
-  "shorts": 1279,
-  "lunghi": 199,
+  "shorts": 1277,
+  "lunghi": 198,
   "iscritti": 4
  },
  "canali": [
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 461,
+   "shorts": 460,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 259,
+   "shorts": 258,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 40,
-   "lunghi": 34,
+   "lunghi": 33,
    "iscritti": 1
   },
   {
@@ -186,8 +186,8 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1279,
-   "lunghi": 199,
+   "shorts": 1277,
+   "lunghi": 198,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -203,11 +203,11 @@
      3
     ],
     "ES": [
-     461,
+     460,
      1
     ],
     "DE": [
-     259,
+     258,
      25
     ],
     "FR": [
@@ -216,7 +216,7 @@
     ],
     "BR": [
      40,
-     34
+     33
     ],
     "HI": [
      4,
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 302,
+   "viste": 301,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 99,
+   "viste": 98,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 31,
+   "viste": 30,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
