@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798549967026,
+ "aggiornato": 1798550894848,
  "totale": {
-  "shorts": 1266,
-  "lunghi": 196,
+  "shorts": 1268,
+  "lunghi": 199,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 210,
+   "shorts": 211,
    "lunghi": 16,
    "iscritti": 0
   },
@@ -23,21 +23,21 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 91,
-   "lunghi": 1,
+   "shorts": 92,
+   "lunghi": 3,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 460,
+   "shorts": 459,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 251,
+   "shorts": 252,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 40,
-   "lunghi": 33,
+   "lunghi": 34,
    "iscritti": 1
   },
   {
@@ -186,12 +186,12 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1266,
-   "lunghi": 196,
+   "shorts": 1268,
+   "lunghi": 199,
    "iscritti": 4,
    "canali": {
     "IT": [
-     210,
+     211,
      16
     ],
     "EN": [
@@ -199,15 +199,15 @@
      33
     ],
     "US": [
-     91,
-     1
+     92,
+     3
     ],
     "ES": [
-     460,
+     459,
      1
     ],
     "DE": [
-     251,
+     252,
      25
     ],
     "FR": [
@@ -216,7 +216,7 @@
     ],
     "BR": [
      40,
-     33
+     34
     ],
     "HI": [
      4,
@@ -238,7 +238,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 149,
+   "viste": 148,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 91,
+   "viste": 92,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -278,7 +278,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 61,
+   "viste": 62,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 30,
+   "viste": 31,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -462,7 +462,7 @@
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 6,
+   "viste": 7,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
   },
