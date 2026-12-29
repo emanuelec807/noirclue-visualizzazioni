@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798566994473,
+ "aggiornato": 1798567923792,
  "totale": {
-  "shorts": 1277,
+  "shorts": 1299,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 260,
+   "shorts": 273,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 179,
+   "shorts": 188,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1277,
+   "shorts": 1299,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
@@ -207,11 +207,11 @@
      1
     ],
     "DE": [
-     260,
+     273,
      25
     ],
     "FR": [
-     179,
+     188,
      87
     ],
     "BR": [
@@ -243,20 +243,20 @@
    "uscito": "2026-12-27T18:30:17Z"
   },
   {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 113,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
+  },
+  {
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
    "viste": 112,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
-  },
-  {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 100,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "rC4YbxVwXek",
@@ -355,6 +355,14 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 23,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -393,14 +401,6 @@
    "viste": 14,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "dqCEvB1OIko",
