@@ -1,23 +1,23 @@
 {
- "aggiornato": 1798513070713,
+ "aggiornato": 1798513998889,
  "totale": {
-  "shorts": 1123,
-  "lunghi": 177,
+  "shorts": 1139,
+  "lunghi": 175,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 197,
-   "lunghi": 15,
+   "shorts": 187,
+   "lunghi": 14,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 16,
-   "lunghi": 26,
+   "shorts": 15,
+   "lunghi": 25,
    "iscritti": 0
   },
   {
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 188,
+   "shorts": 218,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 150,
+   "shorts": 147,
    "lunghi": 82,
    "iscritti": 2
   },
@@ -186,17 +186,17 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1123,
-   "lunghi": 177,
+   "shorts": 1139,
+   "lunghi": 175,
    "iscritti": 4,
    "canali": {
     "IT": [
-     197,
-     15
+     187,
+     14
     ],
     "EN": [
-     16,
-     26
+     15,
+     25
     ],
     "US": [
      90,
@@ -207,11 +207,11 @@
      1
     ],
     "DE": [
-     188,
+     218,
      25
     ],
     "FR": [
-     150,
+     147,
      82
     ],
     "BR": [
@@ -267,12 +267,12 @@
    "uscito": "2026-12-25T19:00:11Z"
   },
   {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
    "tipo": "shorts",
-   "viste": 53,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
+   "viste": 66,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -281,14 +281,6 @@
    "viste": 50,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
-  },
-  {
-   "id": "QhhHdfDIorI",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 45,
-   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
-   "uscito": "2026-12-27T18:30:08Z"
   },
   {
    "id": "LXV6jY0CZtA",
@@ -307,6 +299,22 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 43,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
+   "id": "QhhHdfDIorI",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 42,
+   "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
+   "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
@@ -318,23 +326,15 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 37,
+   "viste": 38,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 37,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 25,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -419,14 +419,6 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 8,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -435,10 +427,18 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 7,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 7,
+   "viste": 6,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
   },
