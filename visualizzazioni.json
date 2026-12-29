@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798551821364,
+ "aggiornato": 1798552758818,
  "totale": {
-  "shorts": 1266,
+  "shorts": 1274,
   "lunghi": 196,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 210,
+   "shorts": 213,
    "lunghi": 16,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 251,
+   "shorts": 256,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -186,12 +186,12 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1266,
+   "shorts": 1274,
    "lunghi": 196,
    "iscritti": 4,
    "canali": {
     "IT": [
-     210,
+     213,
      16
     ],
     "EN": [
@@ -207,7 +207,7 @@
      1
     ],
     "DE": [
-     251,
+     256,
      25
     ],
     "FR": [
@@ -254,9 +254,17 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 91,
+   "viste": 96,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
+  },
+  {
+   "id": "rC4YbxVwXek",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 80,
+   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
+   "uscito": "2026-12-26T18:30:27Z"
   },
   {
    "id": "jqECQdhR6mQ",
@@ -267,18 +275,10 @@
    "uscito": "2026-12-25T19:00:11Z"
   },
   {
-   "id": "rC4YbxVwXek",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 78,
-   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
-   "uscito": "2026-12-26T18:30:27Z"
-  },
-  {
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 61,
+   "viste": 62,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
