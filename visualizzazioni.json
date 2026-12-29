@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798585653385,
+ "aggiornato": 1798586581083,
  "totale": {
-  "shorts": 1343,
-  "lunghi": 208,
+  "shorts": 1345,
+  "lunghi": 211,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 218,
+   "shorts": 220,
    "lunghi": 17,
    "iscritti": 0
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 0,
+   "lunghi": 3,
    "iscritti": 0
   }
  ],
@@ -226,12 +226,12 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1343,
-   "lunghi": 208,
+   "shorts": 1345,
+   "lunghi": 211,
    "iscritti": 4,
    "canali": {
     "IT": [
-     218,
+     220,
      17
     ],
     "EN": [
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     0
+     3
     ]
    }
   }
@@ -398,7 +398,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 25,
+   "viste": 27,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
   },
@@ -555,6 +555,14 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 3,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -577,14 +585,6 @@
    "viste": 3,
    "titolo": "Los Árboles Que Cantan Solos",
    "uscito": "2026-12-23T18:30:23Z"
-  },
-  {
-   "id": "m4RomctgVUk",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "A Menace to Public Safety | Heron Key Ep. 3",
-   "uscito": "2026-12-28T00:30:14Z"
   }
  ]
 }
