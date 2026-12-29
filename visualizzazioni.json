@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798522374661,
+ "aggiornato": 1798523303792,
  "totale": {
-  "shorts": 1184,
-  "lunghi": 187,
+  "shorts": 1182,
+  "lunghi": 179,
   "iscritti": 4
  },
  "canali": [
@@ -10,13 +10,13 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 199,
-   "lunghi": 15,
+   "lunghi": 16,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 21,
+   "shorts": 19,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 444,
+   "shorts": 447,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 233,
+   "shorts": 231,
    "lunghi": 25,
    "iscritti": 0
   },
@@ -45,14 +45,14 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 158,
-   "lunghi": 80,
+   "lunghi": 77,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 35,
-   "lunghi": 33,
+   "shorts": 34,
+   "lunghi": 27,
    "iscritti": 1
   },
   {
@@ -186,16 +186,16 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1184,
-   "lunghi": 187,
+   "shorts": 1182,
+   "lunghi": 179,
    "iscritti": 4,
    "canali": {
     "IT": [
      199,
-     15
+     16
     ],
     "EN": [
-     21,
+     19,
      32
     ],
     "US": [
@@ -203,20 +203,20 @@
      1
     ],
     "ES": [
-     444,
+     447,
      1
     ],
     "DE": [
-     233,
+     231,
      25
     ],
     "FR": [
      158,
-     80
+     77
     ],
     "BR": [
-     35,
-     33
+     34,
+     27
     ],
     "HI": [
      4,
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 286,
+   "viste": 289,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -262,7 +262,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 74,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -270,7 +270,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 72,
+   "viste": 69,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 30,
+   "viste": 24,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -374,7 +374,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 16,
+   "viste": 15,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -411,6 +411,22 @@
    "uscito": "2026-12-28T18:31:01Z"
   },
   {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 9,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 9,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -427,28 +443,12 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 8,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 7,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -465,14 +465,6 @@
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
-  },
-  {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "pbKOPglUD9k",
@@ -545,6 +537,14 @@
    "viste": 3,
    "titolo": "वे पेड़ जो खुद गाते हैं",
    "uscito": "2026-12-23T14:00:38Z"
+  },
+  {
+   "id": "Ig3ZUEMRt_8",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 2,
+   "titolo": "Der Puls unter dem Boden",
+   "uscito": "2026-12-24T18:30:27Z"
   }
  ]
 }
