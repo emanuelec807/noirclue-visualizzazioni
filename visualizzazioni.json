@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798578197789,
+ "aggiornato": 1798579123777,
  "totale": {
-  "shorts": 1310,
+  "shorts": 1306,
   "lunghi": 203,
   "iscritti": 4
  },
@@ -9,14 +9,14 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 217,
+   "shorts": 215,
    "lunghi": 16,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 33,
+   "shorts": 34,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 43,
+   "shorts": 40,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -186,16 +186,16 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1310,
+   "shorts": 1306,
    "lunghi": 203,
    "iscritti": 4,
    "canali": {
     "IT": [
-     217,
+     215,
      16
     ],
     "EN": [
-     33,
+     34,
      33
     ],
     "US": [
@@ -215,7 +215,7 @@
      89
     ],
     "BR": [
-     43,
+     40,
      34
     ],
     "HI": [
@@ -350,7 +350,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 25,
+   "viste": 23,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
   },
@@ -403,10 +403,18 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "dqCEvB1OIko",
+   "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
    "viste": 13,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 12,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
   },
@@ -417,14 +425,6 @@
    "viste": 11,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -457,14 +457,6 @@
    "viste": 7,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -513,6 +505,14 @@
    "viste": 4,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "PD5AcHhHeV0",
