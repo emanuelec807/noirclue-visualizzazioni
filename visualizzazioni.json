@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798563284735,
+ "aggiornato": 1798564212929,
  "totale": {
-  "shorts": 1279,
+  "shorts": 1287,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -30,21 +30,21 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 460,
+   "shorts": 461,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 258,
+   "shorts": 260,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 180,
+   "shorts": 185,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1279,
+   "shorts": 1287,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
@@ -203,15 +203,15 @@
      3
     ],
     "ES": [
-     460,
+     461,
      1
     ],
     "DE": [
-     258,
+     260,
      25
     ],
     "FR": [
-     180,
+     185,
      87
     ],
     "BR": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 301,
+   "viste": 302,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 98,
+   "viste": 100,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -355,6 +355,14 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 21,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -377,14 +385,6 @@
    "viste": 17,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 16,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "cnxXxXY-DX4",
