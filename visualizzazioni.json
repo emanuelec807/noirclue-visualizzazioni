@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798561422427,
+ "aggiornato": 1798563284735,
  "totale": {
-  "shorts": 1271,
+  "shorts": 1279,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -30,21 +30,21 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 456,
+   "shorts": 460,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 256,
+   "shorts": 258,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 178,
+   "shorts": 180,
    "lunghi": 87,
    "iscritti": 2
   },
@@ -186,7 +186,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1271,
+   "shorts": 1279,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
@@ -203,15 +203,15 @@
      3
     ],
     "ES": [
-     456,
+     460,
      1
     ],
     "DE": [
-     256,
+     258,
      25
     ],
     "FR": [
-     178,
+     180,
      87
     ],
     "BR": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 302,
+   "viste": 301,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -238,7 +238,7 @@
    "id": "XiPy0eua6q8",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 144,
+   "viste": 149,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -254,7 +254,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 96,
+   "viste": 98,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -379,6 +379,14 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -393,14 +401,6 @@
    "viste": 14,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "dqCEvB1OIko",
