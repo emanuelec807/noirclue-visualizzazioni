@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798542528135,
+ "aggiornato": 1798543459812,
  "totale": {
   "shorts": 1250,
   "lunghi": 196,
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 32,
+   "shorts": 29,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 455,
+   "shorts": 454,
    "lunghi": 1,
    "iscritti": 1
   },
@@ -44,14 +44,14 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 168,
+   "shorts": 171,
    "lunghi": 87,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 39,
+   "shorts": 40,
    "lunghi": 33,
    "iscritti": 1
   },
@@ -195,7 +195,7 @@
      16
     ],
     "EN": [
-     32,
+     29,
      33
     ],
     "US": [
@@ -203,7 +203,7 @@
      1
     ],
     "ES": [
-     455,
+     454,
      1
     ],
     "DE": [
@@ -211,11 +211,11 @@
      25
     ],
     "FR": [
-     168,
+     171,
      87
     ],
     "BR": [
-     39,
+     40,
      33
     ],
     "HI": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 297,
+   "viste": 296,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -395,6 +395,14 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -411,28 +419,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 9,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -499,6 +499,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "m4RomctgVUk",
    "canale": "US",
    "tipo": "shorts",
@@ -513,14 +521,6 @@
    "viste": 3,
    "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
    "uscito": "2026-12-26T23:00:02Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "YPRj-c3GTV8",
