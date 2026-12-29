@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798554926587,
+ "aggiornato": 1798555852704,
  "totale": {
-  "shorts": 1273,
+  "shorts": 1276,
   "lunghi": 199,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 211,
+   "shorts": 213,
    "lunghi": 16,
    "iscritti": 0
   },
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 460,
+   "shorts": 461,
    "lunghi": 1,
    "iscritti": 1
   },
@@ -186,12 +186,12 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1273,
+   "shorts": 1276,
    "lunghi": 199,
    "iscritti": 4,
    "canali": {
     "IT": [
-     211,
+     213,
      16
     ],
     "EN": [
@@ -203,7 +203,7 @@
      3
     ],
     "ES": [
-     460,
+     461,
      1
     ],
     "DE": [
@@ -230,7 +230,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 301,
+   "viste": 302,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -259,20 +259,20 @@
    "uscito": "2026-12-28T18:30:37Z"
   },
   {
+   "id": "rC4YbxVwXek",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 80,
+   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
+   "uscito": "2026-12-26T18:30:27Z"
+  },
+  {
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
    "viste": 79,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
-  },
-  {
-   "id": "rC4YbxVwXek",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 78,
-   "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
-   "uscito": "2026-12-26T18:30:27Z"
   },
   {
    "id": "GYaGBRgLRJs",
