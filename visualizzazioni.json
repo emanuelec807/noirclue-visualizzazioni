@@ -1,22 +1,22 @@
 {
- "aggiornato": 1798523303792,
+ "aggiornato": 1798524250378,
  "totale": {
-  "shorts": 1182,
-  "lunghi": 179,
+  "shorts": 1179,
+  "lunghi": 188,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 199,
-   "lunghi": 16,
+   "shorts": 200,
+   "lunghi": 15,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 19,
+   "shorts": 17,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -37,22 +37,22 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 231,
+   "shorts": 229,
    "lunghi": 25,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 158,
-   "lunghi": 77,
+   "shorts": 155,
+   "lunghi": 82,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 34,
-   "lunghi": 27,
+   "shorts": 37,
+   "lunghi": 32,
    "iscritti": 1
   },
   {
@@ -186,16 +186,16 @@
   },
   {
    "giorno": "2026-12-29",
-   "shorts": 1182,
-   "lunghi": 179,
+   "shorts": 1179,
+   "lunghi": 188,
    "iscritti": 4,
    "canali": {
     "IT": [
-     199,
-     16
+     200,
+     15
     ],
     "EN": [
-     19,
+     17,
      32
     ],
     "US": [
@@ -207,16 +207,16 @@
      1
     ],
     "DE": [
-     231,
+     229,
      25
     ],
     "FR": [
-     158,
-     77
+     155,
+     82
     ],
     "BR": [
-     34,
-     27
+     37,
+     32
     ],
     "HI": [
      4,
@@ -259,6 +259,14 @@
    "uscito": "2026-12-26T18:30:27Z"
   },
   {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 74,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
@@ -267,18 +275,10 @@
    "uscito": "2026-12-28T18:30:37Z"
   },
   {
-   "id": "jqECQdhR6mQ",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 69,
-   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
-   "uscito": "2026-12-25T19:00:11Z"
-  },
-  {
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 55,
+   "viste": 56,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -294,7 +294,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 46,
+   "viste": 45,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -318,7 +318,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 43,
+   "viste": 41,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -342,7 +342,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 24,
+   "viste": 29,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -374,7 +374,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 15,
+   "viste": 16,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -403,36 +403,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 10,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 9,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 9,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -443,12 +427,28 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 8,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 7,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -499,6 +499,14 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 3,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "YPRj-c3GTV8",
    "canale": "EN",
    "tipo": "shorts",
@@ -537,14 +545,6 @@
    "viste": 3,
    "titolo": "वे पेड़ जो खुद गाते हैं",
    "uscito": "2026-12-23T14:00:38Z"
-  },
-  {
-   "id": "Ig3ZUEMRt_8",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 2,
-   "titolo": "Der Puls unter dem Boden",
-   "uscito": "2026-12-24T18:30:27Z"
   }
  ]
 }
