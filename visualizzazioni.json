@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798584725420,
+ "aggiornato": 1798585653385,
  "totale": {
-  "shorts": 1344,
-  "lunghi": 206,
+  "shorts": 1343,
+  "lunghi": 208,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 219,
-   "lunghi": 16,
+   "shorts": 218,
+   "lunghi": 17,
    "iscritti": 0
   },
   {
@@ -38,7 +38,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 290,
-   "lunghi": 25,
+   "lunghi": 26,
    "iscritti": 0
   },
   {
@@ -223,6 +223,46 @@
      0
     ]
    }
+  },
+  {
+   "giorno": "2026-12-30",
+   "shorts": 1343,
+   "lunghi": 208,
+   "iscritti": 4,
+   "canali": {
+    "IT": [
+     218,
+     17
+    ],
+    "EN": [
+     35,
+     32
+    ],
+    "US": [
+     91,
+     5
+    ],
+    "ES": [
+     460,
+     1
+    ],
+    "DE": [
+     290,
+     26
+    ],
+    "FR": [
+     202,
+     93
+    ],
+    "BR": [
+     43,
+     34
+    ],
+    "HI": [
+     4,
+     0
+    ]
+   }
   }
  ],
  "video": [
@@ -286,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 64,
+   "viste": 63,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
