@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798658312865,
+ "aggiornato": 1798659239908,
  "totale": {
-  "shorts": 1484,
-  "lunghi": 280,
+  "shorts": 1485,
+  "lunghi": 293,
   "iscritti": 4
  },
  "canali": [
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 96,
+   "shorts": 95,
    "lunghi": 8,
    "iscritti": 0
   },
@@ -38,28 +38,28 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 355,
-   "lunghi": 33,
+   "lunghi": 32,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 223,
-   "lunghi": 103,
+   "shorts": 224,
+   "lunghi": 104,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 49,
-   "lunghi": 36,
+   "shorts": 50,
+   "lunghi": 38,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 39,
+   "lunghi": 50,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1484,
-   "lunghi": 280,
+   "shorts": 1485,
+   "lunghi": 293,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -239,7 +239,7 @@
      35
     ],
     "US": [
-     96,
+     95,
      8
     ],
     "ES": [
@@ -248,19 +248,19 @@
     ],
     "DE": [
      355,
-     33
+     32
     ],
     "FR": [
-     223,
-     103
+     224,
+     104
     ],
     "BR": [
-     49,
-     36
+     50,
+     38
     ],
     "HI": [
      4,
-     39
+     50
     ]
    }
   }
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 88,
+   "viste": 89,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 77,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -345,6 +345,14 @@
    "viste": 49,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 48,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "XGK1OXXwYp8",
@@ -387,12 +395,12 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
    "tipo": "lunghi",
-   "viste": 37,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
+   "viste": 35,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -401,14 +409,6 @@
    "viste": 34,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 33,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -430,7 +430,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 17,
+   "viste": 18,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -499,20 +499,20 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
-   "id": "s_sB6XuwSoY",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 9,
-   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 8,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
   },
   {
    "id": "HSjAmd8bELo",
@@ -563,14 +563,6 @@
    "uscito": "2026-12-26T18:30:04Z"
   },
   {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
-  },
-  {
    "id": "9FadeWDzFmg",
    "canale": "EN",
    "tipo": "shorts",
@@ -585,6 +577,14 @@
    "viste": 4,
    "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
    "uscito": "2026-12-29T19:00:25Z"
+  },
+  {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
   }
  ]
 }
