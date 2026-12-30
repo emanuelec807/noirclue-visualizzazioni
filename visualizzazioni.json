@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798641534538,
+ "aggiornato": 1798642464343,
  "totale": {
-  "shorts": 1470,
-  "lunghi": 266,
+  "shorts": 1475,
+  "lunghi": 273,
   "iscritti": 4
  },
  "canali": [
@@ -10,13 +10,13 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 239,
-   "lunghi": 22,
+   "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 42,
+   "shorts": 43,
    "lunghi": 35,
    "iscritti": 0
   },
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 469,
+   "shorts": 470,
    "lunghi": 2,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 351,
+   "shorts": 354,
    "lunghi": 31,
    "iscritti": 0
   },
@@ -52,14 +52,14 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 49,
-   "lunghi": 35,
+   "lunghi": 36,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 35,
+   "lunghi": 39,
    "iscritti": 0
   }
  ],
@@ -226,16 +226,16 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1470,
-   "lunghi": 266,
+   "shorts": 1475,
+   "lunghi": 273,
    "iscritti": 4,
    "canali": {
     "IT": [
      239,
-     22
+     24
     ],
     "EN": [
-     42,
+     43,
      35
     ],
     "US": [
@@ -243,11 +243,11 @@
      8
     ],
     "ES": [
-     469,
+     470,
      2
     ],
     "DE": [
-     351,
+     354,
      31
     ],
     "FR": [
@@ -256,11 +256,11 @@
     ],
     "BR": [
      49,
-     35
+     36
     ],
     "HI": [
      4,
-     35
+     39
     ]
    }
   }
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 315,
+   "viste": 316,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 189,
+   "viste": 192,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -379,6 +379,14 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 37,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
@@ -395,20 +403,20 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 33,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 32,
+   "viste": 33,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 21,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -417,14 +425,6 @@
    "viste": 20,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 20,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -539,6 +539,14 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 6,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -561,14 +569,6 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
-  },
-  {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 4,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "tKD-mrPkOp4",
