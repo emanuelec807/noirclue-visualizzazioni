@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798667627608,
+ "aggiornato": 1798668556700,
  "totale": {
   "shorts": 1494,
-  "lunghi": 306,
+  "lunghi": 300,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 244,
+   "shorts": 243,
    "lunghi": 24,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 355,
+   "shorts": 356,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 56,
+   "lunghi": 50,
    "iscritti": 0
   }
  ],
@@ -227,11 +227,11 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1494,
-   "lunghi": 306,
+   "lunghi": 300,
    "iscritti": 4,
    "canali": {
     "IT": [
-     244,
+     243,
      24
     ],
     "EN": [
@@ -247,7 +247,7 @@
      4
     ],
     "DE": [
-     355,
+     356,
      33
     ],
     "FR": [
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     56
+     50
     ]
    }
   }
@@ -331,14 +331,6 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 54,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
@@ -353,6 +345,14 @@
    "viste": 49,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 48,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "XGK1OXXwYp8",
