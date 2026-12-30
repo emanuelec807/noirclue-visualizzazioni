@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798630379518,
+ "aggiornato": 1798631304456,
  "totale": {
   "shorts": 1460,
-  "lunghi": 244,
+  "lunghi": 243,
   "iscritti": 4
  },
  "canali": [
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 468,
+   "shorts": 469,
    "lunghi": 2,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 347,
+   "shorts": 346,
    "lunghi": 29,
    "iscritti": 0
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 17,
+   "lunghi": 16,
    "iscritti": 0
   }
  ],
@@ -227,7 +227,7 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1460,
-   "lunghi": 244,
+   "lunghi": 243,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -243,11 +243,11 @@
      7
     ],
     "ES": [
-     468,
+     469,
      2
     ],
     "DE": [
-     347,
+     346,
      29
     ],
     "FR": [
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     17
+     16
     ]
    }
   }
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 314,
+   "viste": 315,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 185,
+   "viste": 184,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -443,20 +443,20 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 15,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 14,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "dqCEvB1OIko",
