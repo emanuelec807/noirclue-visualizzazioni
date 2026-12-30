@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798644325207,
+ "aggiornato": 1798645254069,
  "totale": {
   "shorts": 1477,
-  "lunghi": 275,
+  "lunghi": 266,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 239,
-   "lunghi": 24,
+   "lunghi": 23,
    "iscritti": 0
   },
   {
@@ -52,14 +52,14 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 49,
-   "lunghi": 36,
+   "lunghi": 35,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 39,
+   "lunghi": 32,
    "iscritti": 0
   }
  ],
@@ -227,12 +227,12 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1477,
-   "lunghi": 275,
+   "lunghi": 266,
    "iscritti": 4,
    "canali": {
     "IT": [
      239,
-     24
+     23
     ],
     "EN": [
      44,
@@ -256,11 +256,11 @@
     ],
     "BR": [
      49,
-     36
+     35
     ],
     "HI": [
      4,
-     39
+     32
     ]
    }
   }
@@ -379,14 +379,6 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 37,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
@@ -406,9 +398,17 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 33,
+   "viste": 32,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 30,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "miYaixsGD-c",
@@ -539,20 +539,20 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 6,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 5,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "pbKOPglUD9k",
