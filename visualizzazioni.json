@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798616420939,
+ "aggiornato": 1798617358861,
  "totale": {
-  "shorts": 1441,
-  "lunghi": 225,
+  "shorts": 1444,
+  "lunghi": 227,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 233,
-   "lunghi": 19,
+   "lunghi": 21,
    "iscritti": 0
   },
   {
@@ -23,21 +23,21 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 92,
+   "shorts": 94,
    "lunghi": 6,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 465,
+   "shorts": 466,
    "lunghi": 2,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 343,
+   "shorts": 340,
    "lunghi": 29,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 46,
+   "shorts": 49,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -226,28 +226,28 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1441,
-   "lunghi": 225,
+   "shorts": 1444,
+   "lunghi": 227,
    "iscritti": 4,
    "canali": {
     "IT": [
      233,
-     19
+     21
     ],
     "EN": [
      40,
      32
     ],
     "US": [
-     92,
+     94,
      6
     ],
     "ES": [
-     465,
+     466,
      2
     ],
     "DE": [
-     343,
+     340,
      29
     ],
     "FR": [
@@ -255,7 +255,7 @@
      94
     ],
     "BR": [
-     46,
+     49,
      34
     ],
     "HI": [
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 311,
+   "viste": 312,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 181,
+   "viste": 178,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -459,6 +459,14 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 11,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
@@ -481,14 +489,6 @@
    "viste": 9,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 8,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "oU7ecGC5yFw",
