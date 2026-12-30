@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798606155748,
+ "aggiornato": 1798607080314,
  "totale": {
-  "shorts": 1423,
+  "shorts": 1422,
   "lunghi": 224,
   "iscritti": 4
  },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 44,
+   "shorts": 43,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -226,7 +226,7 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1423,
+   "shorts": 1422,
    "lunghi": 224,
    "iscritti": 4,
    "canali": {
@@ -255,7 +255,7 @@
      94
     ],
     "BR": [
-     44,
+     43,
      34
     ],
     "HI": [
@@ -483,14 +483,6 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 8,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -513,6 +505,14 @@
    "viste": 7,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "lCti3SisgLo",
