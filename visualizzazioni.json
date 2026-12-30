@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798638750050,
+ "aggiornato": 1798639676796,
  "totale": {
-  "shorts": 1471,
-  "lunghi": 265,
+  "shorts": 1473,
+  "lunghi": 264,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 238,
-   "lunghi": 22,
+   "shorts": 239,
+   "lunghi": 23,
    "iscritti": 0
   },
   {
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 221,
-   "lunghi": 97,
+   "shorts": 222,
+   "lunghi": 98,
    "iscritti": 2
   },
   {
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 35,
+   "lunghi": 32,
    "iscritti": 0
   }
  ],
@@ -226,13 +226,13 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1471,
-   "lunghi": 265,
+   "shorts": 1473,
+   "lunghi": 264,
    "iscritti": 4,
    "canali": {
     "IT": [
-     238,
-     22
+     239,
+     23
     ],
     "EN": [
      43,
@@ -251,8 +251,8 @@
      30
     ],
     "FR": [
-     221,
-     97
+     222,
+     98
     ],
     "BR": [
      49,
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     35
+     32
     ]
    }
   }
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 74,
+   "viste": 75,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 70,
+   "viste": 71,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -395,20 +395,20 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 33,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
    "viste": 33,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 30,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "miYaixsGD-c",
@@ -547,6 +547,14 @@
    "uscito": "2026-12-25T00:30:27Z"
   },
   {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 5,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
    "id": "pbKOPglUD9k",
    "canale": "ES",
    "tipo": "shorts",
@@ -561,14 +569,6 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
-  },
-  {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 4,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "tKD-mrPkOp4",
