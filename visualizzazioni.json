@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798643397200,
+ "aggiornato": 1798644325207,
  "totale": {
-  "shorts": 1473,
-  "lunghi": 269,
+  "shorts": 1477,
+  "lunghi": 275,
   "iscritti": 4
  },
  "canali": [
@@ -37,15 +37,15 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 351,
+   "shorts": 353,
    "lunghi": 31,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 221,
-   "lunghi": 98,
+   "shorts": 223,
+   "lunghi": 100,
    "iscritti": 2
   },
   {
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 35,
+   "lunghi": 39,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1473,
-   "lunghi": 269,
+   "shorts": 1477,
+   "lunghi": 275,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -247,12 +247,12 @@
      2
     ],
     "DE": [
-     351,
+     353,
      31
     ],
     "FR": [
-     221,
-     98
+     223,
+     100
     ],
     "BR": [
      49,
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     35
+     39
     ]
    }
   }
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 189,
+   "viste": 191,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 85,
+   "viste": 87,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 74,
+   "viste": 76,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -379,6 +379,14 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 37,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
@@ -393,14 +401,6 @@
    "viste": 34,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 33,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "ewUv3p7DYHE",
