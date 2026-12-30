@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798631304456,
+ "aggiornato": 1798632247297,
  "totale": {
-  "shorts": 1460,
-  "lunghi": 243,
+  "shorts": 1464,
+  "lunghi": 241,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 236,
+   "shorts": 239,
    "lunghi": 22,
    "iscritti": 0
   },
@@ -17,7 +17,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 41,
-   "lunghi": 35,
+   "lunghi": 33,
    "iscritti": 0
   },
   {
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 220,
+   "shorts": 221,
    "lunghi": 97,
    "iscritti": 2
   },
@@ -226,17 +226,17 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1460,
-   "lunghi": 243,
+   "shorts": 1464,
+   "lunghi": 241,
    "iscritti": 4,
    "canali": {
     "IT": [
-     236,
+     239,
      22
     ],
     "EN": [
      41,
-     35
+     33
     ],
     "US": [
      95,
@@ -251,7 +251,7 @@
      29
     ],
     "FR": [
-     220,
+     221,
      97
     ],
     "BR": [
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 73,
+   "viste": 74,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 70,
+   "viste": 71,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -379,20 +379,20 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
-   "id": "bUuymeCeAb4",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 34,
-   "titolo": "The Indigo Coat | Full Mystery Audiobook",
-   "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 33,
+   "viste": 35,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
+   "id": "bUuymeCeAb4",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 32,
+   "titolo": "The Indigo Coat | Full Mystery Audiobook",
+   "uscito": "2026-12-26T01:00:34Z"
   },
   {
    "id": "ewUv3p7DYHE",
