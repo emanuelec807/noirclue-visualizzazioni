@@ -1,22 +1,22 @@
 {
- "aggiornato": 1798588471107,
+ "aggiornato": 1798589397520,
  "totale": {
   "shorts": 1347,
-  "lunghi": 210,
+  "lunghi": 207,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 222,
+   "shorts": 219,
    "lunghi": 17,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 36,
+   "shorts": 35,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -37,15 +37,15 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 287,
-   "lunghi": 27,
+   "shorts": 289,
+   "lunghi": 26,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 204,
-   "lunghi": 94,
+   "shorts": 206,
+   "lunghi": 92,
    "iscritti": 2
   },
   {
@@ -227,15 +227,15 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1347,
-   "lunghi": 210,
+   "lunghi": 207,
    "iscritti": 4,
    "canali": {
     "IT": [
-     222,
+     219,
      17
     ],
     "EN": [
-     36,
+     35,
      32
     ],
     "US": [
@@ -247,12 +247,12 @@
      1
     ],
     "DE": [
-     287,
-     27
+     289,
+     26
     ],
     "FR": [
-     204,
-     94
+     206,
+     92
     ],
     "BR": [
      43,
@@ -286,7 +286,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 126,
+   "viste": 128,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 83,
+   "viste": 81,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -315,20 +315,20 @@
    "uscito": "2026-12-26T18:30:27Z"
   },
   {
-   "id": "GYaGBRgLRJs",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 67,
-   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
-   "uscito": "2026-12-27T18:30:38Z"
-  },
-  {
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 66,
+   "viste": 68,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
+  },
+  {
+   "id": "GYaGBRgLRJs",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 64,
+   "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
+   "uscito": "2026-12-27T18:30:38Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -443,20 +443,20 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
    "viste": 13,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 13,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "UiOYeGdpJJ4",
