@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798624821475,
+ "aggiornato": 1798625747897,
  "totale": {
-  "shorts": 1458,
-  "lunghi": 234,
+  "shorts": 1459,
+  "lunghi": 240,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 236,
-   "lunghi": 20,
+   "lunghi": 21,
    "iscritti": 0
   },
   {
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 94,
+   "shorts": 95,
    "lunghi": 7,
    "iscritti": 0
   },
@@ -45,21 +45,21 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 220,
-   "lunghi": 94,
+   "lunghi": 97,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 49,
-   "lunghi": 34,
+   "lunghi": 35,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 16,
+   "lunghi": 17,
    "iscritti": 0
   }
  ],
@@ -226,20 +226,20 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1458,
-   "lunghi": 234,
+   "shorts": 1459,
+   "lunghi": 240,
    "iscritti": 4,
    "canali": {
     "IT": [
      236,
-     20
+     21
     ],
     "EN": [
      41,
      32
     ],
     "US": [
-     94,
+     95,
      7
     ],
     "ES": [
@@ -252,15 +252,15 @@
     ],
     "FR": [
      220,
-     94
+     97
     ],
     "BR": [
      49,
-     34
+     35
     ],
     "HI": [
      4,
-     16
+     17
     ]
    }
   }
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 83,
+   "viste": 85,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -398,7 +398,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 31,
+   "viste": 32,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -443,20 +443,20 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 15,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 14,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -494,7 +494,7 @@
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 9,
+   "viste": 10,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
   },
@@ -563,6 +563,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "NSepkdjJ97o",
    "canale": "DE",
    "tipo": "lunghi",
@@ -577,14 +585,6 @@
    "viste": 3,
    "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
    "uscito": "2026-12-26T23:00:02Z"
-  },
-  {
-   "id": "YPRj-c3GTV8",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 3,
-   "titolo": "He Wasn't Drunk. Look Behind the Curtain | The Indigo Coat",
-   "uscito": "2026-12-27T00:30:38Z"
   }
  ]
 }
