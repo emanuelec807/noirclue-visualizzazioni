@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798609884364,
+ "aggiornato": 1798610830936,
  "totale": {
-  "shorts": 1437,
-  "lunghi": 225,
+  "shorts": 1440,
+  "lunghi": 224,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 232,
+   "shorts": 233,
    "lunghi": 19,
    "iscritti": 0
   },
@@ -24,7 +24,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 92,
-   "lunghi": 6,
+   "lunghi": 5,
    "iscritti": 0
   },
   {
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 216,
+   "shorts": 218,
    "lunghi": 94,
    "iscritti": 2
   },
@@ -226,12 +226,12 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1437,
-   "lunghi": 225,
+   "shorts": 1440,
+   "lunghi": 224,
    "iscritti": 4,
    "canali": {
     "IT": [
-     232,
+     233,
      19
     ],
     "EN": [
@@ -240,7 +240,7 @@
     ],
     "US": [
      92,
-     6
+     5
     ],
     "ES": [
      466,
@@ -251,7 +251,7 @@
      29
     ],
     "FR": [
-     216,
+     218,
      94
     ],
     "BR": [
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 70,
+   "viste": 73,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 69,
+   "viste": 70,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -363,20 +363,20 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 39,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 38,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 38,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "1aBPODggLCk",
@@ -531,14 +531,6 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 5,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -561,6 +553,14 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
+  },
+  {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "NSepkdjJ97o",
