@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798651743760,
+ "aggiornato": 1798652698617,
  "totale": {
-  "shorts": 1482,
-  "lunghi": 278,
+  "shorts": 1484,
+  "lunghi": 286,
   "iscritti": 4
  },
  "canali": [
@@ -37,8 +37,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 354,
-   "lunghi": 31,
+   "shorts": 355,
+   "lunghi": 32,
    "iscritti": 0
   },
   {
@@ -51,15 +51,15 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 49,
-   "lunghi": 36,
+   "shorts": 50,
+   "lunghi": 38,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 39,
+   "lunghi": 44,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1482,
-   "lunghi": 278,
+   "shorts": 1484,
+   "lunghi": 286,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -247,20 +247,20 @@
      2
     ],
     "DE": [
-     354,
-     31
+     355,
+     32
     ],
     "FR": [
      223,
      103
     ],
     "BR": [
-     49,
-     36
+     50,
+     38
     ],
     "HI": [
      4,
-     39
+     44
     ]
    }
   }
@@ -363,6 +363,14 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 42,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
@@ -387,12 +395,12 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
    "tipo": "lunghi",
-   "viste": 37,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
+   "viste": 35,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -403,12 +411,12 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
    "tipo": "lunghi",
-   "viste": 33,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
+   "viste": 21,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "miYaixsGD-c",
@@ -419,18 +427,10 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 20,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 17,
+   "viste": 18,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
