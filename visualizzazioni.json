@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798663888923,
+ "aggiornato": 1798664816476,
  "totale": {
-  "shorts": 1491,
-  "lunghi": 302,
+  "shorts": 1490,
+  "lunghi": 299,
   "iscritti": 4
  },
  "canali": [
@@ -16,14 +16,14 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 45,
+   "shorts": 44,
    "lunghi": 35,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 95,
+   "shorts": 96,
    "lunghi": 8,
    "iscritti": 0
   },
@@ -38,14 +38,14 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 355,
-   "lunghi": 33,
+   "lunghi": 32,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 225,
-   "lunghi": 104,
+   "shorts": 224,
+   "lunghi": 103,
    "iscritti": 2
   },
   {
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 56,
+   "lunghi": 55,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1491,
-   "lunghi": 302,
+   "shorts": 1490,
+   "lunghi": 299,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -235,11 +235,11 @@
      24
     ],
     "EN": [
-     45,
+     44,
      35
     ],
     "US": [
-     95,
+     96,
      8
     ],
     "ES": [
@@ -248,11 +248,11 @@
     ],
     "DE": [
      355,
-     33
+     32
     ],
     "FR": [
-     225,
-     104
+     224,
+     103
     ],
     "BR": [
      51,
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     56
+     55
     ]
    }
   }
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 89,
+   "viste": 88,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -334,7 +334,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 54,
+   "viste": 53,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
@@ -411,20 +411,20 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 22,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
    "viste": 21,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 21,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -499,20 +499,20 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
-   "id": "s_sB6XuwSoY",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 9,
-   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 8,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
   },
   {
    "id": "HSjAmd8bELo",
@@ -563,6 +563,14 @@
    "uscito": "2026-12-26T18:30:04Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "9FadeWDzFmg",
    "canale": "EN",
    "tipo": "shorts",
@@ -577,14 +585,6 @@
    "viste": 4,
    "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
    "uscito": "2026-12-29T19:00:25Z"
-  },
-  {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
   }
  ]
 }
