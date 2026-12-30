@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798610830936,
+ "aggiornato": 1798611771728,
  "totale": {
   "shorts": 1440,
-  "lunghi": 224,
+  "lunghi": 225,
   "iscritti": 4
  },
  "canali": [
@@ -24,7 +24,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 92,
-   "lunghi": 5,
+   "lunghi": 6,
    "iscritti": 0
   },
   {
@@ -227,7 +227,7 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1440,
-   "lunghi": 224,
+   "lunghi": 225,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -240,7 +240,7 @@
     ],
     "US": [
      92,
-     5
+     6
     ],
     "ES": [
      466,
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 73,
+   "viste": 72,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -363,20 +363,20 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 39,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 38,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 38,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "1aBPODggLCk",
@@ -531,6 +531,14 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 5,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -553,14 +561,6 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 4,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "NSepkdjJ97o",
