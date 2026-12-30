@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798603365254,
+ "aggiornato": 1798604304855,
  "totale": {
-  "shorts": 1418,
-  "lunghi": 219,
+  "shorts": 1422,
+  "lunghi": 222,
   "iscritti": 4
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 37,
+   "shorts": 38,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 213,
+   "shorts": 216,
    "lunghi": 94,
    "iscritti": 2
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 4,
+   "lunghi": 7,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1418,
-   "lunghi": 219,
+   "shorts": 1422,
+   "lunghi": 222,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -235,7 +235,7 @@
      19
     ],
     "EN": [
-     37,
+     38,
      32
     ],
     "US": [
@@ -251,7 +251,7 @@
      29
     ],
     "FR": [
-     213,
+     216,
      94
     ],
     "BR": [
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     4
+     7
     ]
    }
   }
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 70,
+   "viste": 71,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -374,7 +374,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 36,
+   "viste": 38,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -427,20 +427,20 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 15,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "Q6mg1amDV9A",
@@ -489,6 +489,14 @@
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 7,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "LiUXIvj3Ydk",
@@ -553,14 +561,6 @@
    "viste": 4,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 4,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "NSepkdjJ97o",
