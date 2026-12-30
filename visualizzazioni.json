@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798592175343,
+ "aggiornato": 1798593101671,
  "totale": {
-  "shorts": 1356,
-  "lunghi": 211,
+  "shorts": 1355,
+  "lunghi": 212,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 222,
+   "shorts": 221,
    "lunghi": 17,
    "iscritti": 0
   },
@@ -45,7 +45,7 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 206,
-   "lunghi": 92,
+   "lunghi": 94,
    "iscritti": 2
   },
   {
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 4,
+   "lunghi": 3,
    "iscritti": 0
   }
  ],
@@ -226,12 +226,12 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1356,
-   "lunghi": 211,
+   "shorts": 1355,
+   "lunghi": 212,
    "iscritti": 4,
    "canali": {
     "IT": [
-     222,
+     221,
      17
     ],
     "EN": [
@@ -252,7 +252,7 @@
     ],
     "FR": [
      206,
-     92
+     94
     ],
     "BR": [
      43,
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     4
+     3
     ]
    }
   }
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 81,
+   "viste": 83,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 65,
+   "viste": 64,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -558,7 +558,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 4,
+   "viste": 3,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
