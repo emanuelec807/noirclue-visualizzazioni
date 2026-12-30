@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798652698617,
+ "aggiornato": 1798653627923,
  "totale": {
-  "shorts": 1484,
-  "lunghi": 286,
+  "shorts": 1483,
+  "lunghi": 279,
   "iscritti": 4
  },
  "canali": [
@@ -51,15 +51,15 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 50,
-   "lunghi": 38,
+   "shorts": 49,
+   "lunghi": 36,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 44,
+   "lunghi": 39,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1484,
-   "lunghi": 286,
+   "shorts": 1483,
+   "lunghi": 279,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -255,12 +255,12 @@
      103
     ],
     "BR": [
-     50,
-     38
+     49,
+     36
     ],
     "HI": [
      4,
-     44
+     39
     ]
    }
   }
@@ -363,14 +363,6 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 42,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
@@ -395,12 +387,12 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
    "tipo": "lunghi",
-   "viste": 35,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
+   "viste": 37,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -409,6 +401,14 @@
    "viste": 34,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 33,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -430,7 +430,7 @@
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 18,
+   "viste": 17,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
