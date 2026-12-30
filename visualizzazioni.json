@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798656426162,
+ "aggiornato": 1798657385562,
  "totale": {
-  "shorts": 1484,
-  "lunghi": 281,
+  "shorts": 1485,
+  "lunghi": 285,
   "iscritti": 4
  },
  "canali": [
@@ -23,43 +23,43 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 96,
+   "shorts": 95,
    "lunghi": 8,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 470,
+   "shorts": 471,
    "lunghi": 2,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 355,
+   "shorts": 354,
    "lunghi": 32,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 223,
+   "shorts": 224,
    "lunghi": 103,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 50,
-   "lunghi": 38,
+   "shorts": 51,
+   "lunghi": 37,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 39,
+   "lunghi": 44,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1484,
-   "lunghi": 281,
+   "shorts": 1485,
+   "lunghi": 285,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -239,28 +239,28 @@
      35
     ],
     "US": [
-     96,
+     95,
      8
     ],
     "ES": [
-     470,
+     471,
      2
     ],
     "DE": [
-     355,
+     354,
      32
     ],
     "FR": [
-     223,
+     224,
      103
     ],
     "BR": [
-     50,
-     38
+     51,
+     37
     ],
     "HI": [
      4,
-     39
+     44
     ]
    }
   }
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 316,
+   "viste": 317,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 77,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -363,6 +363,14 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 42,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
@@ -387,28 +395,20 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 37,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 35,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
    "viste": 34,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 34,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -470,7 +470,7 @@
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 12,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
   },
@@ -483,20 +483,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 11,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
-  },
-  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 11,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "tUCNJ0dG6y0",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 10,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -563,14 +563,6 @@
    "uscito": "2026-12-26T18:30:04Z"
   },
   {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
-  },
-  {
    "id": "9FadeWDzFmg",
    "canale": "EN",
    "tipo": "shorts",
@@ -579,12 +571,20 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
-   "id": "NSepkdjJ97o",
-   "canale": "DE",
+   "id": "hP8MYWfyR3Y",
+   "canale": "FR",
    "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-29T19:00:27Z"
+   "viste": 4,
+   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
+   "uscito": "2026-12-29T19:00:25Z"
+  },
+  {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 4,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
   }
  ]
 }
