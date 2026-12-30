@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798614569599,
+ "aggiornato": 1798616420939,
  "totale": {
-  "shorts": 1445,
+  "shorts": 1441,
   "lunghi": 225,
   "iscritti": 4
  },
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 466,
+   "shorts": 465,
    "lunghi": 2,
    "iscritti": 1
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 49,
+   "shorts": 46,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -226,7 +226,7 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1445,
+   "shorts": 1441,
    "lunghi": 225,
    "iscritti": 4,
    "canali": {
@@ -243,7 +243,7 @@
      6
     ],
     "ES": [
-     466,
+     465,
      2
     ],
     "DE": [
@@ -255,7 +255,7 @@
      94
     ],
     "BR": [
-     49,
+     46,
      34
     ],
     "HI": [
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 312,
+   "viste": 311,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -459,14 +459,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
@@ -489,6 +481,14 @@
    "viste": 9,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "oU7ecGC5yFw",
