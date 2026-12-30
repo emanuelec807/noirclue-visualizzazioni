@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798665758896,
+ "aggiornato": 1798666685701,
  "totale": {
-  "shorts": 1493,
-  "lunghi": 305,
+  "shorts": 1487,
+  "lunghi": 301,
   "iscritti": 4
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 45,
+   "shorts": 44,
    "lunghi": 35,
    "iscritti": 0
   },
@@ -30,21 +30,21 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 474,
+   "shorts": 471,
    "lunghi": 3,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 356,
+   "shorts": 355,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 225,
+   "shorts": 224,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -52,14 +52,14 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 51,
-   "lunghi": 42,
+   "lunghi": 39,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 56,
+   "lunghi": 55,
    "iscritti": 0
   }
  ],
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1493,
-   "lunghi": 305,
+   "shorts": 1487,
+   "lunghi": 301,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -235,7 +235,7 @@
      24
     ],
     "EN": [
-     45,
+     44,
      35
     ],
     "US": [
@@ -243,24 +243,24 @@
      8
     ],
     "ES": [
-     474,
+     471,
      3
     ],
     "DE": [
-     356,
+     355,
      33
     ],
     "FR": [
-     225,
+     224,
      104
     ],
     "BR": [
      51,
-     42
+     39
     ],
     "HI": [
      4,
-     56
+     55
     ]
    }
   }
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 320,
+   "viste": 317,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -334,7 +334,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 54,
+   "viste": 53,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
@@ -387,20 +387,20 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 39,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 38,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 36,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -411,20 +411,20 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 22,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
    "viste": 21,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 21,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "GlG5ssPBQbc",
