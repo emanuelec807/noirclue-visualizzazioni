@@ -1,22 +1,22 @@
 {
- "aggiornato": 1798673221249,
+ "aggiornato": 1798674152514,
  "totale": {
-  "shorts": 1504,
-  "lunghi": 312,
+  "shorts": 1518,
+  "lunghi": 311,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 244,
+   "shorts": 250,
    "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 45,
+   "shorts": 46,
    "lunghi": 35,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 356,
+   "shorts": 363,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 56,
+   "lunghi": 55,
    "iscritti": 0
   }
  ],
@@ -266,16 +266,16 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1504,
-   "lunghi": 312,
+   "shorts": 1518,
+   "lunghi": 311,
    "iscritti": 4,
    "canali": {
     "IT": [
-     244,
+     250,
      24
     ],
     "EN": [
-     45,
+     46,
      35
     ],
     "US": [
@@ -287,7 +287,7 @@
      4
     ],
     "DE": [
-     356,
+     363,
      33
     ],
     "FR": [
@@ -300,7 +300,7 @@
     ],
     "HI": [
      4,
-     56
+     55
     ]
    }
   }
@@ -318,7 +318,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 192,
+   "viste": 198,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -374,7 +374,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 54,
+   "viste": 53,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
@@ -411,6 +411,14 @@
    "uscito": "2026-12-27T23:00:32Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 44,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -425,14 +433,6 @@
    "viste": 42,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 39,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -454,7 +454,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 23,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
   },
