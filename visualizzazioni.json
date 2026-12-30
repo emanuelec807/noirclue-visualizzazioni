@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798639676796,
+ "aggiornato": 1798640607252,
  "totale": {
   "shorts": 1473,
-  "lunghi": 264,
+  "lunghi": 269,
   "iscritti": 4
  },
  "canali": [
@@ -45,7 +45,7 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 222,
-   "lunghi": 98,
+   "lunghi": 100,
    "iscritti": 2
   },
   {
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 32,
+   "lunghi": 35,
    "iscritti": 0
   }
  ],
@@ -227,7 +227,7 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1473,
-   "lunghi": 264,
+   "lunghi": 269,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -252,7 +252,7 @@
     ],
     "FR": [
      222,
-     98
+     100
     ],
     "BR": [
      49,
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     32
+     35
     ]
    }
   }
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 85,
+   "viste": 87,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -395,20 +395,20 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 33,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
    "viste": 33,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 30,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "miYaixsGD-c",
