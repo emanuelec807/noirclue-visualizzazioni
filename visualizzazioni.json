@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798661090577,
+ "aggiornato": 1798662027920,
  "totale": {
-  "shorts": 1486,
-  "lunghi": 282,
+  "shorts": 1493,
+  "lunghi": 300,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 242,
+   "shorts": 244,
    "lunghi": 24,
    "iscritti": 0
   },
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 471,
+   "shorts": 474,
    "lunghi": 2,
    "iscritti": 1
   },
@@ -44,8 +44,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 223,
-   "lunghi": 103,
+   "shorts": 225,
+   "lunghi": 104,
    "iscritti": 2
   },
   {
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 39,
+   "lunghi": 56,
    "iscritti": 0
   }
  ],
@@ -226,12 +226,12 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1486,
-   "lunghi": 282,
+   "shorts": 1493,
+   "lunghi": 300,
    "iscritti": 4,
    "canali": {
     "IT": [
-     242,
+     244,
      24
     ],
     "EN": [
@@ -243,7 +243,7 @@
      8
     ],
     "ES": [
-     471,
+     474,
      2
     ],
     "DE": [
@@ -251,8 +251,8 @@
      32
     ],
     "FR": [
-     223,
-     103
+     225,
+     104
     ],
     "BR": [
      51,
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     39
+     56
     ]
    }
   }
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 317,
+   "viste": 320,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 88,
+   "viste": 89,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 77,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -329,6 +329,14 @@
    "viste": 71,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 54,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -371,28 +379,20 @@
    "uscito": "2026-12-28T18:31:01Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 39,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 39,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 38,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 37,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "ewUv3p7DYHE",
