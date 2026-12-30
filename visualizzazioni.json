@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798659239908,
+ "aggiornato": 1798660165710,
  "totale": {
-  "shorts": 1485,
+  "shorts": 1484,
   "lunghi": 293,
   "iscritti": 4
  },
@@ -38,14 +38,14 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 355,
-   "lunghi": 32,
+   "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 224,
-   "lunghi": 104,
+   "shorts": 223,
+   "lunghi": 103,
    "iscritti": 2
   },
   {
@@ -226,7 +226,7 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1485,
+   "shorts": 1484,
    "lunghi": 293,
    "iscritti": 4,
    "canali": {
@@ -248,11 +248,11 @@
     ],
     "DE": [
      355,
-     32
+     33
     ],
     "FR": [
-     224,
-     104
+     223,
+     103
     ],
     "BR": [
      50,
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 89,
+   "viste": 88,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 77,
+   "viste": 76,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -499,20 +499,20 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 9,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "s_sB6XuwSoY",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 8,
-   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-22T19:00:21Z"
   },
   {
    "id": "HSjAmd8bELo",
