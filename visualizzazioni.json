@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798649888722,
+ "aggiornato": 1798650817075,
  "totale": {
-  "shorts": 1481,
-  "lunghi": 275,
+  "shorts": 1482,
+  "lunghi": 276,
   "iscritti": 4
  },
  "canali": [
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 470,
+   "shorts": 471,
    "lunghi": 2,
    "iscritti": 1
   },
@@ -45,7 +45,7 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 223,
-   "lunghi": 100,
+   "lunghi": 101,
    "iscritti": 2
   },
   {
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1481,
-   "lunghi": 275,
+   "shorts": 1482,
+   "lunghi": 276,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -243,7 +243,7 @@
      8
     ],
     "ES": [
-     470,
+     471,
      2
     ],
     "DE": [
@@ -252,7 +252,7 @@
     ],
     "FR": [
      223,
-     100
+     101
     ],
     "BR": [
      49,
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 316,
+   "viste": 317,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -571,20 +571,20 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "hP8MYWfyR3Y",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
+   "uscito": "2026-12-29T19:00:25Z"
+  },
+  {
    "id": "tKD-mrPkOp4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 4,
    "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
    "uscito": "2026-12-30T00:30:27Z"
-  },
-  {
-   "id": "NSepkdjJ97o",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-29T19:00:27Z"
   }
  ]
 }
