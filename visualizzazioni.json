@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798595896819,
+ "aggiornato": 1798596823810,
  "totale": {
-  "shorts": 1384,
+  "shorts": 1383,
   "lunghi": 213,
   "iscritti": 4
  },
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 37,
+   "shorts": 36,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -226,7 +226,7 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1384,
+   "shorts": 1383,
    "lunghi": 213,
    "iscritti": 4,
    "canali": {
@@ -235,7 +235,7 @@
      17
     ],
     "EN": [
-     37,
+     36,
      32
     ],
     "US": [
@@ -435,20 +435,20 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 15,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
    "viste": 14,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "dqCEvB1OIko",
