@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798619224513,
+ "aggiornato": 1798620152299,
  "totale": {
-  "shorts": 1444,
-  "lunghi": 225,
+  "shorts": 1445,
+  "lunghi": 226,
   "iscritti": 4
  },
  "canali": [
@@ -24,7 +24,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 94,
-   "lunghi": 6,
+   "lunghi": 7,
    "iscritti": 0
   },
   {
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 218,
+   "shorts": 219,
    "lunghi": 94,
    "iscritti": 2
   },
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1444,
-   "lunghi": 225,
+   "shorts": 1445,
+   "lunghi": 226,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -240,7 +240,7 @@
     ],
     "US": [
      94,
-     6
+     7
     ],
     "ES": [
      466,
@@ -251,7 +251,7 @@
      29
     ],
     "FR": [
-     218,
+     219,
      94
     ],
     "BR": [
@@ -366,7 +366,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 39,
+   "viste": 40,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -523,20 +523,20 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 6,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
    "viste": 6,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 5,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "Xp65nqv25RQ",
