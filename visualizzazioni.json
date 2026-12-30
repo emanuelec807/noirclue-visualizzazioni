@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798612716210,
+ "aggiornato": 1798613642675,
  "totale": {
-  "shorts": 1441,
-  "lunghi": 225,
+  "shorts": 1429,
+  "lunghi": 224,
   "iscritti": 4
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 39,
+   "shorts": 40,
    "lunghi": 32,
    "iscritti": 0
   },
@@ -24,20 +24,20 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 92,
-   "lunghi": 6,
+   "lunghi": 5,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 466,
+   "shorts": 465,
    "lunghi": 2,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 340,
+   "shorts": 333,
    "lunghi": 29,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 49,
+   "shorts": 44,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1441,
-   "lunghi": 225,
+   "shorts": 1429,
+   "lunghi": 224,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -235,19 +235,19 @@
      19
     ],
     "EN": [
-     39,
+     40,
      32
     ],
     "US": [
      92,
-     6
+     5
     ],
     "ES": [
-     466,
+     465,
      2
     ],
     "DE": [
-     340,
+     333,
      29
     ],
     "FR": [
@@ -255,7 +255,7 @@
      94
     ],
     "BR": [
-     49,
+     44,
      34
     ],
     "HI": [
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 312,
+   "viste": 311,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 178,
+   "viste": 171,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -411,20 +411,20 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "miYaixsGD-c",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 18,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
+  },
+  {
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
    "viste": 17,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
-  },
-  {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 17,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -435,14 +435,6 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 16,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -451,20 +443,20 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 14,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
    "viste": 13,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -489,6 +481,14 @@
    "viste": 9,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -531,14 +531,6 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 5,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -561,6 +553,14 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
+  },
+  {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "NSepkdjJ97o",
