@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798620152299,
+ "aggiornato": 1798621079562,
  "totale": {
-  "shorts": 1445,
-  "lunghi": 226,
+  "shorts": 1446,
+  "lunghi": 237,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 233,
-   "lunghi": 19,
+   "lunghi": 21,
    "iscritti": 0
   },
   {
@@ -24,7 +24,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 94,
-   "lunghi": 7,
+   "lunghi": 6,
    "iscritti": 0
   },
   {
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 339,
+   "shorts": 343,
    "lunghi": 29,
    "iscritti": 0
   },
@@ -45,13 +45,13 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 219,
-   "lunghi": 94,
+   "lunghi": 97,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 49,
+   "shorts": 46,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 9,
+   "lunghi": 16,
    "iscritti": 0
   }
  ],
@@ -226,13 +226,13 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1445,
-   "lunghi": 226,
+   "shorts": 1446,
+   "lunghi": 237,
    "iscritti": 4,
    "canali": {
     "IT": [
      233,
-     19
+     21
     ],
     "EN": [
      41,
@@ -240,27 +240,27 @@
     ],
     "US": [
      94,
-     7
+     6
     ],
     "ES": [
      466,
      2
     ],
     "DE": [
-     339,
+     343,
      29
     ],
     "FR": [
      219,
-     94
+     97
     ],
     "BR": [
-     49,
+     46,
      34
     ],
     "HI": [
      4,
-     9
+     16
     ]
    }
   }
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 177,
+   "viste": 181,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 83,
+   "viste": 85,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -451,20 +451,20 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 14,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
    "viste": 13,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 11,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -486,9 +486,17 @@
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 9,
+   "viste": 10,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "oU7ecGC5yFw",
@@ -497,14 +505,6 @@
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 7,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "LiUXIvj3Ydk",
@@ -523,20 +523,20 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 6,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
    "viste": 6,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 5,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "Xp65nqv25RQ",
