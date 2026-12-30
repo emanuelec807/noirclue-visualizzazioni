@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798613642675,
+ "aggiornato": 1798614369567,
  "totale": {
-  "shorts": 1429,
-  "lunghi": 224,
+  "shorts": 1437,
+  "lunghi": 225,
   "iscritti": 4
  },
  "canali": [
@@ -24,34 +24,34 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 92,
-   "lunghi": 5,
+   "lunghi": 6,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 465,
+   "shorts": 466,
    "lunghi": 2,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 333,
+   "shorts": 340,
    "lunghi": 29,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 218,
+   "shorts": 216,
    "lunghi": 94,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 44,
+   "shorts": 46,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -226,8 +226,8 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1429,
-   "lunghi": 224,
+   "shorts": 1437,
+   "lunghi": 225,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -240,22 +240,22 @@
     ],
     "US": [
      92,
-     5
+     6
     ],
     "ES": [
-     465,
+     466,
      2
     ],
     "DE": [
-     333,
+     340,
      29
     ],
     "FR": [
-     218,
+     216,
      94
     ],
     "BR": [
-     44,
+     46,
      34
     ],
     "HI": [
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 311,
+   "viste": 312,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 171,
+   "viste": 178,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 72,
+   "viste": 71,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -363,20 +363,20 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 39,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 38,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 38,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "1aBPODggLCk",
@@ -435,20 +435,20 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 16,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -531,6 +531,14 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 5,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -553,14 +561,6 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 4,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "NSepkdjJ97o",
