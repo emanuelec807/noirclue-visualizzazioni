@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798671355295,
+ "aggiornato": 1798672292749,
  "totale": {
-  "shorts": 1512,
-  "lunghi": 311,
+  "shorts": 1499,
+  "lunghi": 307,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 251,
+   "shorts": 245,
    "lunghi": 24,
    "iscritti": 0
   },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 357,
+   "shorts": 358,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 233,
+   "shorts": 225,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -52,14 +52,14 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 51,
-   "lunghi": 48,
+   "lunghi": 42,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 55,
+   "lunghi": 57,
    "iscritti": 0
   }
  ],
@@ -263,6 +263,46 @@
      55
     ]
    }
+  },
+  {
+   "giorno": "2026-12-31",
+   "shorts": 1499,
+   "lunghi": 307,
+   "iscritti": 4,
+   "canali": {
+    "IT": [
+     245,
+     24
+    ],
+    "EN": [
+     46,
+     35
+    ],
+    "US": [
+     96,
+     8
+    ],
+    "ES": [
+     474,
+     4
+    ],
+    "DE": [
+     358,
+     33
+    ],
+    "FR": [
+     225,
+     104
+    ],
+    "BR": [
+     51,
+     42
+    ],
+    "HI": [
+     4,
+     57
+    ]
+   }
   }
  ],
  "video": [
@@ -326,7 +366,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 72,
+   "viste": 71,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -334,7 +374,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 53,
+   "viste": 55,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
@@ -363,22 +403,6 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 45,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 44,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
-  },
-  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -390,9 +414,17 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 42,
+   "viste": 40,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 39,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -401,6 +433,14 @@
    "viste": 39,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 39,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -547,14 +587,6 @@
    "uscito": "2026-12-29T19:00:27Z"
   },
   {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 6,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -585,6 +617,14 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
+  },
+  {
+   "id": "hP8MYWfyR3Y",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
+   "uscito": "2026-12-29T19:00:25Z"
   }
  ]
 }
