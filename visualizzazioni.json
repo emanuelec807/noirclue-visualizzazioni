@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798590323584,
+ "aggiornato": 1798591250918,
  "totale": {
-  "shorts": 1351,
-  "lunghi": 207,
+  "shorts": 1379,
+  "lunghi": 209,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 224,
+   "shorts": 222,
    "lunghi": 17,
    "iscritti": 0
   },
@@ -30,22 +30,22 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 458,
+   "shorts": 465,
    "lunghi": 1,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 289,
+   "shorts": 309,
    "lunghi": 26,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 206,
-   "lunghi": 92,
+   "shorts": 209,
+   "lunghi": 94,
    "iscritti": 2
   },
   {
@@ -226,12 +226,12 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1351,
-   "lunghi": 207,
+   "shorts": 1379,
+   "lunghi": 209,
    "iscritti": 4,
    "canali": {
     "IT": [
-     224,
+     222,
      17
     ],
     "EN": [
@@ -243,16 +243,16 @@
      5
     ],
     "ES": [
-     458,
+     465,
      1
     ],
     "DE": [
-     289,
+     309,
      26
     ],
     "FR": [
-     206,
-     92
+     209,
+     94
     ],
     "BR": [
      43,
@@ -270,9 +270,17 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 304,
+   "viste": 311,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
+  },
+  {
+   "id": "jv5hZ5_kqhM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 148,
+   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
+   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "XiPy0eua6q8",
@@ -281,14 +289,6 @@
    "viste": 144,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
-  },
-  {
-   "id": "jv5hZ5_kqhM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 128,
-   "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
-   "uscito": "2026-12-28T18:30:37Z"
   },
   {
    "id": "9Ap0BUH-6DQ",
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 81,
+   "viste": 83,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 68,
+   "viste": 69,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 67,
+   "viste": 65,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -371,6 +371,14 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 33,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -385,14 +393,6 @@
    "viste": 31,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 31,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "1aBPODggLCk",
