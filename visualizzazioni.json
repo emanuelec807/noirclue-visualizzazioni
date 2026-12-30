@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798650817075,
+ "aggiornato": 1798651743760,
  "totale": {
   "shorts": 1482,
-  "lunghi": 276,
+  "lunghi": 278,
   "iscritti": 4
  },
  "canali": [
@@ -45,7 +45,7 @@
    "sigla": "FR",
    "nome": "Francese",
    "shorts": 223,
-   "lunghi": 101,
+   "lunghi": 103,
    "iscritti": 2
   },
   {
@@ -227,7 +227,7 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1482,
-   "lunghi": 276,
+   "lunghi": 278,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -252,7 +252,7 @@
     ],
     "FR": [
      223,
-     101
+     103
     ],
     "BR": [
      49,
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 87,
+   "viste": 88,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -483,20 +483,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "tUCNJ0dG6y0",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 11,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 11,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 10,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
   },
   {
    "id": "oU7ecGC5yFw",
