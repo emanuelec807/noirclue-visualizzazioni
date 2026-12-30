@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798647105684,
+ "aggiornato": 1798648035284,
  "totale": {
-  "shorts": 1481,
+  "shorts": 1479,
   "lunghi": 271,
   "iscritti": 4
  },
@@ -30,14 +30,14 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 470,
+   "shorts": 471,
    "lunghi": 2,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 354,
+   "shorts": 351,
    "lunghi": 31,
    "iscritti": 0
   },
@@ -226,7 +226,7 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1481,
+   "shorts": 1479,
    "lunghi": 271,
    "iscritti": 4,
    "canali": {
@@ -243,11 +243,11 @@
      8
     ],
     "ES": [
-     470,
+     471,
      2
     ],
     "DE": [
-     354,
+     351,
      31
     ],
     "FR": [
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 316,
+   "viste": 317,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 192,
+   "viste": 189,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
