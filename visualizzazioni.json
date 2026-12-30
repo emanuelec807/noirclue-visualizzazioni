@@ -1,23 +1,23 @@
 {
- "aggiornato": 1798632247297,
+ "aggiornato": 1798633173906,
  "totale": {
-  "shorts": 1464,
-  "lunghi": 241,
+  "shorts": 1463,
+  "lunghi": 256,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 239,
+   "shorts": 236,
    "lunghi": 22,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 41,
-   "lunghi": 33,
+   "shorts": 42,
+   "lunghi": 32,
    "iscritti": 0
   },
   {
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 346,
+   "shorts": 347,
    "lunghi": 29,
    "iscritti": 0
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 16,
+   "lunghi": 32,
    "iscritti": 0
   }
  ],
@@ -226,17 +226,17 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1464,
-   "lunghi": 241,
+   "shorts": 1463,
+   "lunghi": 256,
    "iscritti": 4,
    "canali": {
     "IT": [
-     239,
+     236,
      22
     ],
     "EN": [
-     41,
-     33
+     42,
+     32
     ],
     "US": [
      95,
@@ -247,7 +247,7 @@
      2
     ],
     "DE": [
-     346,
+     347,
      29
     ],
     "FR": [
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     16
+     32
     ]
    }
   }
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 184,
+   "viste": 185,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 71,
+   "viste": 70,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -382,7 +382,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 35,
+   "viste": 33,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
   },
@@ -403,6 +403,14 @@
    "uscito": "2026-12-27T23:00:32Z"
   },
   {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 30,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -414,7 +422,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 19,
+   "viste": 20,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
   },
@@ -449,14 +457,6 @@
    "viste": 15,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 14,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "dqCEvB1OIko",
