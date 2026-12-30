@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798597763455,
+ "aggiornato": 1798598703752,
  "totale": {
-  "shorts": 1383,
-  "lunghi": 214,
+  "shorts": 1403,
+  "lunghi": 215,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 222,
+   "shorts": 232,
    "lunghi": 17,
    "iscritti": 0
   },
@@ -37,15 +37,15 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 319,
+   "shorts": 318,
    "lunghi": 27,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 202,
-   "lunghi": 93,
+   "shorts": 213,
+   "lunghi": 94,
    "iscritti": 2
   },
   {
@@ -226,12 +226,12 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1383,
-   "lunghi": 214,
+   "shorts": 1403,
+   "lunghi": 215,
    "iscritti": 4,
    "canali": {
     "IT": [
-     222,
+     232,
      17
     ],
     "EN": [
@@ -247,12 +247,12 @@
      2
     ],
     "DE": [
-     319,
+     318,
      27
     ],
     "FR": [
-     202,
-     93
+     213,
+     94
     ],
     "BR": [
      43,
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 158,
+   "viste": 156,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -310,7 +310,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 81,
+   "viste": 82,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -318,7 +318,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 66,
+   "viste": 70,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 65,
+   "viste": 69,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -350,7 +350,7 @@
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 47,
+   "viste": 48,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -371,6 +371,22 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 36,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 32,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -385,22 +401,6 @@
    "viste": 31,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 29,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 27,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -467,6 +467,14 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "tUCNJ0dG6y0",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 9,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
@@ -481,14 +489,6 @@
    "viste": 8,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 8,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
   },
   {
    "id": "LiUXIvj3Ydk",
