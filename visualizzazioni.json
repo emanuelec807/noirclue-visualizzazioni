@@ -1,29 +1,29 @@
 {
- "aggiornato": 1798604304855,
+ "aggiornato": 1798605229747,
  "totale": {
-  "shorts": 1422,
-  "lunghi": 222,
+  "shorts": 1428,
+  "lunghi": 221,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 232,
+   "shorts": 233,
    "lunghi": 19,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 38,
+   "shorts": 37,
    "lunghi": 32,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 91,
+   "shorts": 92,
    "lunghi": 5,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 333,
+   "shorts": 336,
    "lunghi": 29,
    "iscritti": 0
   },
@@ -51,7 +51,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 43,
+   "shorts": 45,
    "lunghi": 34,
    "iscritti": 1
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 7,
+   "lunghi": 6,
    "iscritti": 0
   }
  ],
@@ -226,20 +226,20 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1422,
-   "lunghi": 222,
+   "shorts": 1428,
+   "lunghi": 221,
    "iscritti": 4,
    "canali": {
     "IT": [
-     232,
+     233,
      19
     ],
     "EN": [
-     38,
+     37,
      32
     ],
     "US": [
-     91,
+     92,
      5
     ],
     "ES": [
@@ -247,7 +247,7 @@
      2
     ],
     "DE": [
-     333,
+     336,
      29
     ],
     "FR": [
@@ -255,12 +255,12 @@
      94
     ],
     "BR": [
-     43,
+     45,
      34
     ],
     "HI": [
      4,
-     7
+     6
     ]
    }
   }
@@ -278,7 +278,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 171,
+   "viste": 174,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 69,
+   "viste": 70,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -427,12 +427,12 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
-   "id": "miYaixsGD-c",
-   "canale": "EN",
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
    "tipo": "shorts",
-   "viste": 16,
-   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
-   "uscito": "2026-12-29T00:30:05Z"
+   "viste": 15,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -443,12 +443,12 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
+   "id": "miYaixsGD-c",
+   "canale": "EN",
    "tipo": "shorts",
-   "viste": 14,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
+   "viste": 15,
+   "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
+   "uscito": "2026-12-29T00:30:05Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -483,6 +483,14 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -491,28 +499,12 @@
    "uscito": "2026-12-23T18:30:15Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 7,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 7,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -561,6 +553,14 @@
    "viste": 4,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "NSepkdjJ97o",
