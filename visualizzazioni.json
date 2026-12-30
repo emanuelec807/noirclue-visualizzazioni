@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798655498773,
+ "aggiornato": 1798656426162,
  "totale": {
   "shorts": 1484,
-  "lunghi": 286,
+  "lunghi": 281,
   "iscritti": 4
  },
  "canali": [
@@ -23,14 +23,14 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 95,
+   "shorts": 96,
    "lunghi": 8,
    "iscritti": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 471,
+   "shorts": 470,
    "lunghi": 2,
    "iscritti": 1
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 44,
+   "lunghi": 39,
    "iscritti": 0
   }
  ],
@@ -227,7 +227,7 @@
   {
    "giorno": "2026-12-30",
    "shorts": 1484,
-   "lunghi": 286,
+   "lunghi": 281,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -239,11 +239,11 @@
      35
     ],
     "US": [
-     95,
+     96,
      8
     ],
     "ES": [
-     471,
+     470,
      2
     ],
     "DE": [
@@ -260,7 +260,7 @@
     ],
     "HI": [
      4,
-     44
+     39
     ]
    }
   }
@@ -270,7 +270,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 317,
+   "viste": 316,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -302,7 +302,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 88,
+   "viste": 89,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -363,14 +363,6 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 42,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
@@ -393,6 +385,14 @@
    "viste": 38,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 37,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "ewUv3p7DYHE",
@@ -563,6 +563,14 @@
    "uscito": "2026-12-26T18:30:04Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 5,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "9FadeWDzFmg",
    "canale": "EN",
    "tipo": "shorts",
@@ -571,20 +579,12 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
-   "id": "hP8MYWfyR3Y",
-   "canale": "FR",
+   "id": "NSepkdjJ97o",
+   "canale": "DE",
    "tipo": "lunghi",
-   "viste": 4,
-   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
-   "uscito": "2026-12-29T19:00:25Z"
-  },
-  {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 4,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
+   "viste": 3,
+   "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-29T19:00:27Z"
   }
  ]
 }
