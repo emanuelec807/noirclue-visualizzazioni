@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798635026912,
+ "aggiornato": 1798635969677,
  "totale": {
-  "shorts": 1467,
-  "lunghi": 260,
+  "shorts": 1470,
+  "lunghi": 266,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 236,
-   "lunghi": 21,
+   "shorts": 239,
+   "lunghi": 22,
    "iscritti": 0
   },
   {
@@ -52,14 +52,14 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 49,
-   "lunghi": 34,
+   "lunghi": 36,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 32,
+   "lunghi": 35,
    "iscritti": 0
   }
  ],
@@ -226,13 +226,13 @@
   },
   {
    "giorno": "2026-12-30",
-   "shorts": 1467,
-   "lunghi": 260,
+   "shorts": 1470,
+   "lunghi": 266,
    "iscritti": 4,
    "canali": {
     "IT": [
-     236,
-     21
+     239,
+     22
     ],
     "EN": [
      42,
@@ -256,11 +256,11 @@
     ],
     "BR": [
      49,
-     34
+     36
     ],
     "HI": [
      4,
-     32
+     35
     ]
    }
   }
@@ -326,7 +326,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 70,
+   "viste": 71,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -379,6 +379,14 @@
    "uscito": "2026-12-20T13:23:16Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 35,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -387,28 +395,20 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
    "viste": 33,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 31,
+   "viste": 33,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 30,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -563,6 +563,14 @@
    "uscito": "2026-12-25T00:30:02Z"
   },
   {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
    "id": "tKD-mrPkOp4",
    "canale": "US",
    "tipo": "shorts",
@@ -577,14 +585,6 @@
    "viste": 3,
    "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
-   "id": "PD5AcHhHeV0",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 3,
-   "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-26T23:00:02Z"
   }
  ]
 }
