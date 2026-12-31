@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798729947432,
+ "aggiornato": 1798730872486,
  "totale": {
   "shorts": 1578,
-  "lunghi": 356,
+  "lunghi": 353,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 262,
-   "lunghi": 42,
+   "shorts": 263,
+   "lunghi": 40,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 477,
+   "shorts": 476,
    "lunghi": 5,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 383,
-   "lunghi": 34,
+   "lunghi": 33,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -299,12 +299,12 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1578,
-   "lunghi": 356,
+   "lunghi": 353,
    "iscritti": 4,
    "canali": {
     "IT": [
-     262,
-     42
+     263,
+     40
     ],
     "EN": [
      51,
@@ -315,12 +315,12 @@
      8
     ],
     "ES": [
-     477,
+     476,
      5
     ],
     "DE": [
      383,
-     34
+     33
     ],
     "FR": [
      246,
@@ -342,7 +342,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 323,
+   "viste": 322,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -352,7 +352,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 213,
+   "viste": 212,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 22,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -569,16 +569,6 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
@@ -607,6 +597,16 @@
    "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "oDBbU_gkNDc",
@@ -699,20 +699,10 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "lCti3SisgLo",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
-   "uscito": "2026-12-27T00:30:16Z"
-  },
-  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 6,
+   "viste": 7,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
@@ -722,11 +712,21 @@
    "id": "PnhAexbxusM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 6,
+   "viste": 7,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Fußspuren im Arktischen Schnee",
    "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
+   "id": "lCti3SisgLo",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
+   "uscito": "2026-12-27T00:30:16Z"
   },
   {
    "id": "Xp65nqv25RQ",
