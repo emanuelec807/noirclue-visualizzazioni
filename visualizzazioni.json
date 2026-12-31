@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798700274415,
+ "aggiornato": 1798701202541,
  "totale": {
   "shorts": 1553,
-  "lunghi": 333,
+  "lunghi": 338,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 259,
+   "shorts": 258,
    "lunghi": 35,
    "iscritti": 0
   },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 376,
+   "shorts": 375,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 241,
+   "shorts": 243,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
-   "lunghi": 55,
+   "lunghi": 60,
    "iscritti": 1
   },
   {
@@ -267,11 +267,11 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1553,
-   "lunghi": 333,
+   "lunghi": 338,
    "iscritti": 4,
    "canali": {
     "IT": [
-     259,
+     258,
      35
     ],
     "EN": [
@@ -287,16 +287,16 @@
      4
     ],
     "DE": [
-     376,
+     375,
      33
     ],
     "FR": [
-     241,
+     243,
      104
     ],
     "BR": [
      52,
-     55
+     60
     ],
     "HI": [
      4,
@@ -318,7 +318,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 208,
+   "viste": 207,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -382,7 +382,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 52,
+   "viste": 57,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -390,7 +390,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 50,
+   "viste": 51,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
@@ -403,20 +403,20 @@
    "uscito": "2026-12-26T18:30:07Z"
   },
   {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 48,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
-  },
-  {
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
    "viste": 48,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 47,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -430,7 +430,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 43,
+   "viste": 44,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
