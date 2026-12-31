@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798730872486,
+ "aggiornato": 1798731797354,
  "totale": {
-  "shorts": 1578,
-  "lunghi": 353,
+  "shorts": 1583,
+  "lunghi": 356,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 263,
-   "lunghi": 40,
+   "shorts": 267,
+   "lunghi": 42,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 476,
+   "shorts": 477,
    "lunghi": 5,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 383,
-   "lunghi": 33,
+   "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -298,13 +298,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1578,
-   "lunghi": 353,
+   "shorts": 1583,
+   "lunghi": 356,
    "iscritti": 4,
    "canali": {
     "IT": [
-     263,
-     40
+     267,
+     42
     ],
     "EN": [
      51,
@@ -315,12 +315,12 @@
      8
     ],
     "ES": [
-     476,
+     477,
      5
     ],
     "DE": [
      383,
-     33
+     34
     ],
     "FR": [
      246,
@@ -342,7 +342,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 322,
+   "viste": 323,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 86,
+   "viste": 88,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -449,6 +449,16 @@
    "uscito": "2026-12-24T18:30:35Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 49,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
@@ -457,16 +467,6 @@
    "commenti": 0,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 48,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "XGK1OXXwYp8",
@@ -502,7 +502,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 39,
+   "viste": 40,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -569,6 +569,16 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
@@ -597,16 +607,6 @@
    "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "oDBbU_gkNDc",
