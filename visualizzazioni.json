@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798720710980,
+ "aggiornato": 1798721633241,
  "totale": {
   "shorts": 1575,
   "lunghi": 350,
@@ -9,8 +9,8 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 262,
-   "lunghi": 38,
+   "shorts": 260,
+   "lunghi": 37,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 382,
-   "lunghi": 33,
+   "shorts": 383,
+   "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 245,
+   "shorts": 246,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -303,8 +303,8 @@
    "iscritti": 4,
    "canali": {
     "IT": [
-     262,
-     38
+     260,
+     37
     ],
     "EN": [
      51,
@@ -319,11 +319,11 @@
      4
     ],
     "DE": [
-     382,
-     33
+     383,
+     34
     ],
     "FR": [
-     245,
+     246,
      104
     ],
     "BR": [
@@ -352,7 +352,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 212,
+   "viste": 213,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 86,
+   "viste": 84,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -402,7 +402,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 79,
+   "viste": 80,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -599,16 +599,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -627,6 +617,16 @@
    "commenti": 0,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 13,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "UiOYeGdpJJ4",
