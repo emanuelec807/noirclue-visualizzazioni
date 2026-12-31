@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798706788782,
+ "aggiornato": 1798707732269,
  "totale": {
-  "shorts": 1561,
-  "lunghi": 345,
+  "shorts": 1562,
+  "lunghi": 340,
   "iscritti": 4
  },
  "canali": [
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 243,
+   "shorts": 244,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
-   "lunghi": 66,
+   "lunghi": 61,
    "iscritti": 1
   },
   {
@@ -266,8 +266,8 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1561,
-   "lunghi": 345,
+   "shorts": 1562,
+   "lunghi": 340,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -291,12 +291,12 @@
      33
     ],
     "FR": [
-     243,
+     244,
      104
     ],
     "BR": [
      52,
-     66
+     61
     ],
     "HI": [
      4,
@@ -371,14 +371,6 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 63,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
@@ -387,10 +379,18 @@
    "uscito": "2026-12-29T14:30:08Z"
   },
   {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 58,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 50,
+   "viste": 51,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
