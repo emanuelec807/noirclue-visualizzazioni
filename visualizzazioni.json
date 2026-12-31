@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798753088751,
+ "aggiornato": 1798754006254,
  "totale": {
-  "shorts": 1596,
-  "lunghi": 368,
+  "shorts": 1606,
+  "lunghi": 370,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 273,
+   "shorts": 275,
    "lunghi": 51,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 52,
+   "shorts": 53,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 478,
-   "lunghi": 5,
+   "lunghi": 6,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 384,
-   "lunghi": 34,
+   "shorts": 388,
+   "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 249,
+   "shorts": 252,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -298,16 +298,16 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1596,
-   "lunghi": 368,
+   "shorts": 1606,
+   "lunghi": 370,
    "iscritti": 4,
    "canali": {
     "IT": [
-     273,
+     275,
      51
     ],
     "EN": [
-     52,
+     53,
      35
     ],
     "US": [
@@ -316,14 +316,14 @@
     ],
     "ES": [
      478,
-     5
+     6
     ],
     "DE": [
-     384,
-     34
+     388,
+     35
     ],
     "FR": [
-     249,
+     252,
      104
     ],
     "BR": [
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 88,
+   "viste": 89,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -442,7 +442,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 52,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 28,
+   "viste": 29,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
@@ -589,6 +589,16 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -597,16 +607,6 @@
    "commenti": 0,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -669,6 +669,16 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "LvUQyle7_Yg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Impronte nella Neve Artica",
+   "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -687,16 +697,6 @@
    "commenti": 0,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
-   "id": "LvUQyle7_Yg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Impronte nella Neve Artica",
-   "uscito": "2026-12-30T18:30:38Z"
   },
   {
    "id": "PnhAexbxusM",
