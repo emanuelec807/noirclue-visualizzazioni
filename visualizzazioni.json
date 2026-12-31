@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798748460915,
+ "aggiornato": 1798749380608,
  "totale": {
-  "shorts": 1591,
-  "lunghi": 364,
+  "shorts": 1593,
+  "lunghi": 365,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 271,
-   "lunghi": 47,
+   "shorts": 272,
+   "lunghi": 48,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 477,
+   "shorts": 478,
    "lunghi": 5,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -298,13 +298,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1591,
-   "lunghi": 364,
+   "shorts": 1593,
+   "lunghi": 365,
    "iscritti": 4,
    "canali": {
     "IT": [
-     271,
-     47
+     272,
+     48
     ],
     "EN": [
      52,
@@ -315,7 +315,7 @@
      9
     ],
     "ES": [
-     477,
+     478,
      5
     ],
     "DE": [
@@ -342,7 +342,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 323,
+   "viste": 324,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -452,7 +452,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 49,
+   "viste": 50,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -569,6 +569,16 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 17,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -577,16 +587,6 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "cnxXxXY-DX4",
