@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798744757391,
+ "aggiornato": 1798745678687,
  "totale": {
   "shorts": 1590,
-  "lunghi": 364,
+  "lunghi": 362,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 272,
+   "shorts": 271,
    "lunghi": 47,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 51,
+   "shorts": 52,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 384,
+   "shorts": 383,
    "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 246,
+   "shorts": 247,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 63,
+   "lunghi": 61,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -299,15 +299,15 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1590,
-   "lunghi": 364,
+   "lunghi": 362,
    "iscritti": 4,
    "canali": {
     "IT": [
-     272,
+     271,
      47
     ],
     "EN": [
-     51,
+     52,
      35
     ],
     "US": [
@@ -319,11 +319,11 @@
      5
     ],
     "DE": [
-     384,
+     383,
      34
     ],
     "FR": [
-     246,
+     247,
      104
     ],
     "BR": [
@@ -332,7 +332,7 @@
     ],
     "HI": [
      4,
-     63
+     61
     ]
    }
   }
@@ -432,7 +432,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 61,
+   "viste": 59,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
@@ -452,7 +452,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 50,
+   "viste": 49,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 28,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
@@ -599,6 +599,16 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 15,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -607,16 +617,6 @@
    "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "PzrocbLxVS0",
@@ -689,16 +689,6 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -717,6 +707,16 @@
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "lCti3SisgLo",
