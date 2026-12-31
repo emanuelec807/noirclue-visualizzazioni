@@ -1,29 +1,29 @@
 {
- "aggiornato": 1798702128993,
+ "aggiornato": 1798703060609,
  "totale": {
-  "shorts": 1555,
-  "lunghi": 338,
+  "shorts": 1557,
+  "lunghi": 339,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 258,
+   "shorts": 259,
    "lunghi": 35,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 49,
+   "shorts": 48,
    "lunghi": 35,
    "iscritti": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 98,
+   "shorts": 101,
    "lunghi": 8,
    "iscritti": 0
   },
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 376,
+   "shorts": 375,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -59,7 +59,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 59,
+   "lunghi": 60,
    "iscritti": 0
   }
  ],
@@ -266,20 +266,20 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1555,
-   "lunghi": 338,
+   "shorts": 1557,
+   "lunghi": 339,
    "iscritti": 4,
    "canali": {
     "IT": [
-     258,
+     259,
      35
     ],
     "EN": [
-     49,
+     48,
      35
     ],
     "US": [
-     98,
+     101,
      8
     ],
     "ES": [
@@ -287,7 +287,7 @@
      4
     ],
     "DE": [
-     376,
+     375,
      33
     ],
     "FR": [
@@ -300,7 +300,7 @@
     ],
     "HI": [
      4,
-     59
+     60
     ]
    }
   }
@@ -318,7 +318,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 208,
+   "viste": 207,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -374,7 +374,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 57,
+   "viste": 58,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
@@ -403,20 +403,20 @@
    "uscito": "2026-12-26T18:30:07Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 48,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "XGK1OXXwYp8",
    "canale": "DE",
    "tipo": "shorts",
    "viste": 48,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 47,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -555,6 +555,14 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 10,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -593,14 +601,6 @@
    "viste": 7,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
-  },
-  {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "LvUQyle7_Yg",
