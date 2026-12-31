@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798725337537,
+ "aggiornato": 1798726256487,
  "totale": {
-  "shorts": 1578,
+  "shorts": 1579,
   "lunghi": 354,
   "iscritti": 4
  },
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 51,
+   "shorts": 50,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 103,
+   "shorts": 104,
    "lunghi": 8,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 245,
+   "shorts": 246,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -298,7 +298,7 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1578,
+   "shorts": 1579,
    "lunghi": 354,
    "iscritti": 4,
    "canali": {
@@ -307,11 +307,11 @@
      40
     ],
     "EN": [
-     51,
+     50,
      35
     ],
     "US": [
-     103,
+     104,
      8
     ],
     "ES": [
@@ -323,7 +323,7 @@
      34
     ],
     "FR": [
-     245,
+     246,
      104
     ],
     "BR": [
@@ -402,7 +402,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 79,
+   "viste": 80,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
@@ -639,6 +639,16 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -657,16 +667,6 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 10,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "s_sB6XuwSoY",
