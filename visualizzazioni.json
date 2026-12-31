@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798752170399,
+ "aggiornato": 1798753088751,
  "totale": {
-  "shorts": 1593,
+  "shorts": 1596,
   "lunghi": 368,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 272,
+   "shorts": 273,
    "lunghi": 51,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 51,
+   "shorts": 52,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 383,
+   "shorts": 384,
    "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -298,16 +298,16 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1593,
+   "shorts": 1596,
    "lunghi": 368,
    "iscritti": 4,
    "canali": {
     "IT": [
-     272,
+     273,
      51
     ],
     "EN": [
-     51,
+     52,
      35
     ],
     "US": [
@@ -319,7 +319,7 @@
      5
     ],
     "DE": [
-     383,
+     384,
      34
     ],
     "FR": [
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 28,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
@@ -689,20 +689,10 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "oU7ecGC5yFw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Les Arbres qui chantent tous seuls",
-   "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 7,
+   "viste": 8,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
@@ -712,11 +702,21 @@
    "id": "PnhAexbxusM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 7,
+   "viste": 8,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Fußspuren im Arktischen Schnee",
    "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
+   "id": "oU7ecGC5yFw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
   },
   {
    "id": "lCti3SisgLo",
