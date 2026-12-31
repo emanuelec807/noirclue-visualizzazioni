@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798726256487,
+ "aggiornato": 1798727179838,
  "totale": {
-  "shorts": 1579,
-  "lunghi": 354,
+  "shorts": 1577,
+  "lunghi": 353,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 264,
+   "shorts": 262,
    "lunghi": 40,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 50,
+   "shorts": 51,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 104,
+   "shorts": 103,
    "lunghi": 8,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 383,
-   "lunghi": 34,
+   "shorts": 384,
+   "lunghi": 33,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 246,
+   "shorts": 245,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -298,20 +298,20 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1579,
-   "lunghi": 354,
+   "shorts": 1577,
+   "lunghi": 353,
    "iscritti": 4,
    "canali": {
     "IT": [
-     264,
+     262,
      40
     ],
     "EN": [
-     50,
+     51,
      35
     ],
     "US": [
-     104,
+     103,
      8
     ],
     "ES": [
@@ -319,11 +319,11 @@
      5
     ],
     "DE": [
-     383,
-     34
+     384,
+     33
     ],
     "FR": [
-     246,
+     245,
      104
     ],
     "BR": [
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 87,
+   "viste": 86,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -402,7 +402,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 80,
+   "viste": 79,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -449,16 +449,6 @@
    "uscito": "2026-12-24T18:30:35Z"
   },
   {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 49,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
-  },
-  {
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
@@ -467,6 +457,16 @@
    "commenti": 0,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 48,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "XGK1OXXwYp8",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 26,
+   "viste": 27,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 22,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -639,16 +639,6 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -667,6 +657,16 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -699,6 +699,16 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
@@ -717,16 +727,6 @@
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
-  },
-  {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 6,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "Xp65nqv25RQ",
