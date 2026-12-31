@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798722562830,
+ "aggiornato": 1798723489855,
  "totale": {
-  "shorts": 1569,
-  "lunghi": 350,
+  "shorts": 1574,
+  "lunghi": 352,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 262,
+   "shorts": 260,
    "lunghi": 38,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 50,
+   "shorts": 51,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,8 +42,8 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 475,
-   "lunghi": 4,
+   "shorts": 476,
+   "lunghi": 5,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 378,
-   "lunghi": 33,
+   "shorts": 383,
+   "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -298,16 +298,16 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1569,
-   "lunghi": 350,
+   "shorts": 1574,
+   "lunghi": 352,
    "iscritti": 4,
    "canali": {
     "IT": [
-     262,
+     260,
      38
     ],
     "EN": [
-     50,
+     51,
      35
     ],
     "US": [
@@ -315,12 +315,12 @@
      8
     ],
     "ES": [
-     475,
-     4
+     476,
+     5
     ],
     "DE": [
-     378,
-     33
+     383,
+     34
     ],
     "FR": [
      245,
@@ -342,7 +342,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 321,
+   "viste": 322,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -352,7 +352,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 208,
+   "viste": 213,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 86,
+   "viste": 84,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 26,
+   "viste": 27,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
