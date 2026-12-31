@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798708677530,
+ "aggiornato": 1798709603866,
  "totale": {
   "shorts": 1562,
   "lunghi": 348,
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 259,
+   "shorts": 260,
    "lunghi": 37,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 244,
+   "shorts": 243,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -271,7 +271,7 @@
    "iscritti": 4,
    "canali": {
     "IT": [
-     259,
+     260,
      37
     ],
     "EN": [
@@ -291,7 +291,7 @@
      33
     ],
     "FR": [
-     244,
+     243,
      104
     ],
     "BR": [
@@ -534,7 +534,7 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 12,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
   },
@@ -606,7 +606,7 @@
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 5,
+   "viste": 6,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
   },
