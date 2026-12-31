@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798689103334,
+ "aggiornato": 1798690035909,
  "totale": {
-  "shorts": 1540,
-  "lunghi": 320,
+  "shorts": 1543,
+  "lunghi": 329,
   "iscritti": 4
  },
  "canali": [
@@ -30,7 +30,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 474,
+   "shorts": 475,
    "lunghi": 4,
    "iscritti": 1
   },
@@ -44,22 +44,22 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 236,
+   "shorts": 237,
    "lunghi": 104,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 51,
-   "lunghi": 48,
+   "shorts": 52,
+   "lunghi": 55,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 57,
+   "lunghi": 59,
    "iscritti": 0
   }
  ],
@@ -266,8 +266,8 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1540,
-   "lunghi": 320,
+   "shorts": 1543,
+   "lunghi": 329,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -283,7 +283,7 @@
      8
     ],
     "ES": [
-     474,
+     475,
      4
     ],
     "DE": [
@@ -291,16 +291,16 @@
      33
     ],
     "FR": [
-     236,
+     237,
      104
     ],
     "BR": [
-     51,
-     48
+     52,
+     55
     ],
     "HI": [
      4,
-     57
+     59
     ]
    }
   }
@@ -310,7 +310,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 320,
+   "viste": 321,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -374,9 +374,17 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 55,
+   "viste": 57,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 52,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -411,14 +419,6 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 45,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -430,7 +430,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 42,
+   "viste": 43,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -518,7 +518,7 @@
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 12,
+   "viste": 13,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
   },
