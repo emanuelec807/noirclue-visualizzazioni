@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798755582272,
+ "aggiornato": 1798755870762,
  "totale": {
-  "shorts": 1603,
+  "shorts": 1604,
   "lunghi": 370,
   "iscritti": 4
  },
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 272,
-   "lunghi": 51,
+   "lunghi": 52,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 104,
+   "shorts": 105,
    "lunghi": 9,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 478,
-   "lunghi": 6,
+   "lunghi": 5,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -298,25 +298,25 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1603,
+   "shorts": 1604,
    "lunghi": 370,
    "iscritti": 4,
    "canali": {
     "IT": [
      272,
-     51
+     52
     ],
     "EN": [
      53,
      35
     ],
     "US": [
-     104,
+     105,
      9
     ],
     "ES": [
      478,
-     6
+     5
     ],
     "DE": [
      389,
@@ -532,7 +532,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 24,
+   "viste": 25,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -629,6 +629,16 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
@@ -637,16 +647,6 @@
    "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "tUCNJ0dG6y0",
