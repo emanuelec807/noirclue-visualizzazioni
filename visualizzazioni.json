@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798756811258,
+ "aggiornato": 1798757749264,
  "totale": {
-  "shorts": 1603,
-  "lunghi": 370,
+  "shorts": 1599,
+  "lunghi": 371,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 272,
+   "shorts": 273,
    "lunghi": 52,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 52,
+   "shorts": 53,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 478,
-   "lunghi": 5,
+   "lunghi": 7,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 389,
-   "lunghi": 35,
+   "shorts": 384,
+   "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 252,
+   "shorts": 251,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -298,16 +298,16 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1603,
-   "lunghi": 370,
+   "shorts": 1599,
+   "lunghi": 371,
    "iscritti": 4,
    "canali": {
     "IT": [
-     272,
+     273,
      52
     ],
     "EN": [
-     52,
+     53,
      35
     ],
     "US": [
@@ -316,14 +316,14 @@
     ],
     "ES": [
      478,
-     5
+     7
     ],
     "DE": [
-     389,
-     35
+     384,
+     34
     ],
     "FR": [
-     252,
+     251,
      104
     ],
     "BR": [
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 88,
+   "viste": 89,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -402,7 +402,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 81,
+   "viste": 80,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 28,
+   "viste": 29,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
