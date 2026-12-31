@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798729021538,
+ "aggiornato": 1798729947432,
  "totale": {
-  "shorts": 1584,
-  "lunghi": 355,
+  "shorts": 1578,
+  "lunghi": 356,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 267,
+   "shorts": 262,
    "lunghi": 42,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 384,
-   "lunghi": 33,
+   "shorts": 383,
+   "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -298,12 +298,12 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1584,
-   "lunghi": 355,
+   "shorts": 1578,
+   "lunghi": 356,
    "iscritti": 4,
    "canali": {
     "IT": [
-     267,
+     262,
      42
     ],
     "EN": [
@@ -319,8 +319,8 @@
      5
     ],
     "DE": [
-     384,
-     33
+     383,
+     34
     ],
     "FR": [
      246,
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 88,
+   "viste": 86,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -449,16 +449,6 @@
    "uscito": "2026-12-24T18:30:35Z"
   },
   {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 49,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
-  },
-  {
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
@@ -467,6 +457,16 @@
    "commenti": 0,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 48,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "XGK1OXXwYp8",
@@ -502,7 +502,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 40,
+   "viste": 39,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -699,10 +699,20 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "lCti3SisgLo",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
+   "uscito": "2026-12-27T00:30:16Z"
+  },
+  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 7,
+   "viste": 6,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
@@ -712,21 +722,11 @@
    "id": "PnhAexbxusM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 7,
+   "viste": 6,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Fußspuren im Arktischen Schnee",
    "uscito": "2026-12-30T18:30:04Z"
-  },
-  {
-   "id": "lCti3SisgLo",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
-   "uscito": "2026-12-27T00:30:16Z"
   },
   {
    "id": "Xp65nqv25RQ",
