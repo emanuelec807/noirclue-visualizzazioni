@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798727179838,
+ "aggiornato": 1798728099700,
  "totale": {
-  "shorts": 1577,
-  "lunghi": 353,
+  "shorts": 1579,
+  "lunghi": 354,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 262,
+   "shorts": 264,
    "lunghi": 40,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 384,
-   "lunghi": 33,
+   "shorts": 383,
+   "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 245,
+   "shorts": 246,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -298,12 +298,12 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1577,
-   "lunghi": 353,
+   "shorts": 1579,
+   "lunghi": 354,
    "iscritti": 4,
    "canali": {
     "IT": [
-     262,
+     264,
      40
     ],
     "EN": [
@@ -319,11 +319,11 @@
      5
     ],
     "DE": [
-     384,
-     33
+     383,
+     34
     ],
     "FR": [
-     245,
+     246,
      104
     ],
     "BR": [
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 86,
+   "viste": 87,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -402,7 +402,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 79,
+   "viste": 80,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -449,6 +449,16 @@
    "uscito": "2026-12-24T18:30:35Z"
   },
   {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 49,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
+  },
+  {
    "id": "LXV6jY0CZtA",
    "canale": "FR",
    "tipo": "shorts",
@@ -457,16 +467,6 @@
    "commenti": 0,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 48,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "XGK1OXXwYp8",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -699,16 +699,6 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
-  },
-  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
@@ -727,6 +717,16 @@
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 6,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "Xp65nqv25RQ",
