@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798757749264,
+ "aggiornato": 1798758667703,
  "totale": {
-  "shorts": 1599,
-  "lunghi": 371,
+  "shorts": 1611,
+  "lunghi": 370,
   "iscritti": 4
  },
  "canali": [
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 478,
-   "lunghi": 7,
+   "lunghi": 5,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 384,
-   "lunghi": 34,
+   "shorts": 390,
+   "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 251,
+   "shorts": 257,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -335,6 +335,46 @@
      63
     ]
    }
+  },
+  {
+   "giorno": "2027-01-01",
+   "shorts": 1611,
+   "lunghi": 370,
+   "iscritti": 4,
+   "canali": {
+    "IT": [
+     273,
+     52
+    ],
+    "EN": [
+     53,
+     35
+    ],
+    "US": [
+     104,
+     9
+    ],
+    "ES": [
+     478,
+     5
+    ],
+    "DE": [
+     390,
+     35
+    ],
+    "FR": [
+     257,
+     104
+    ],
+    "BR": [
+     52,
+     67
+    ],
+    "HI": [
+     4,
+     63
+    ]
+   }
   }
  ],
  "video": [
@@ -352,7 +392,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 212,
+   "viste": 213,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -402,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 80,
+   "viste": 81,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -442,7 +482,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 53,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
@@ -479,6 +519,16 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 45,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -487,16 +537,6 @@
    "commenti": 0,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
-  },
-  {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 44,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -589,6 +629,16 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -597,16 +647,6 @@
    "commenti": 0,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -729,14 +769,14 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
-   "id": "Xp65nqv25RQ",
-   "canale": "US",
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
    "tipo": "shorts",
    "viste": 5,
-   "mi_piace": 0,
+   "mi_piace": 1,
    "commenti": 0,
-   "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
-   "uscito": "2026-12-25T00:30:27Z"
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   }
  ]
 }
