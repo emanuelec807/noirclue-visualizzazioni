@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798742893796,
+ "aggiornato": 1798743830606,
  "totale": {
-  "shorts": 1586,
+  "shorts": 1589,
   "lunghi": 358,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 269,
+   "shorts": 272,
    "lunghi": 43,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -298,12 +298,12 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1586,
+   "shorts": 1589,
    "lunghi": 358,
    "iscritti": 4,
    "canali": {
     "IT": [
-     269,
+     272,
      43
     ],
     "EN": [
