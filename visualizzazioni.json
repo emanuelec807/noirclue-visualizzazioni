@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798694700204,
+ "aggiornato": 1798695631903,
  "totale": {
-  "shorts": 1547,
-  "lunghi": 333,
+  "shorts": 1548,
+  "lunghi": 329,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 258,
-   "lunghi": 35,
+   "lunghi": 31,
    "iscritti": 0
   },
   {
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 96,
+   "shorts": 98,
    "lunghi": 8,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 241,
+   "shorts": 240,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -266,20 +266,20 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1547,
-   "lunghi": 333,
+   "shorts": 1548,
+   "lunghi": 329,
    "iscritti": 4,
    "canali": {
     "IT": [
      258,
-     35
+     31
     ],
     "EN": [
      48,
      35
     ],
     "US": [
-     96,
+     98,
      8
     ],
     "ES": [
@@ -291,7 +291,7 @@
      33
     ],
     "FR": [
-     241,
+     240,
      104
     ],
     "BR": [
@@ -430,7 +430,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 43,
+   "viste": 42,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -491,14 +491,6 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 16,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -513,6 +505,14 @@
    "viste": 14,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 14,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "PzrocbLxVS0",
@@ -539,20 +539,20 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 11,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
    "viste": 11,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 9,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -595,6 +595,14 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
@@ -617,14 +625,6 @@
    "viste": 5,
    "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
    "uscito": "2026-12-26T18:30:04Z"
-  },
-  {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
   }
  ]
 }
