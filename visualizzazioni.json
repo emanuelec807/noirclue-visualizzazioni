@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798754950899,
+ "aggiornato": 1798755582272,
  "totale": {
   "shorts": 1603,
-  "lunghi": 369,
+  "lunghi": 370,
   "iscritti": 4
  },
  "canali": [
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 52,
+   "shorts": 53,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 478,
-   "lunghi": 5,
+   "lunghi": 6,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 252,
+   "shorts": 251,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -299,7 +299,7 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1603,
-   "lunghi": 369,
+   "lunghi": 370,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -307,7 +307,7 @@
      51
     ],
     "EN": [
-     52,
+     53,
      35
     ],
     "US": [
@@ -316,14 +316,14 @@
     ],
     "ES": [
      478,
-     5
+     6
     ],
     "DE": [
      389,
      35
     ],
     "FR": [
-     252,
+     251,
      104
     ],
     "BR": [
@@ -402,7 +402,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 81,
+   "viste": 80,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 28,
+   "viste": 29,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
