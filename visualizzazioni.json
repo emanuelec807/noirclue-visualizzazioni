@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798715163468,
+ "aggiornato": 1798716089372,
  "totale": {
-  "shorts": 1564,
-  "lunghi": 348,
+  "shorts": 1570,
+  "lunghi": 349,
   "iscritti": 4
  },
  "canali": [
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 376,
+   "shorts": 382,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
-   "lunghi": 66,
+   "lunghi": 67,
    "iscritti": 1
   },
   {
@@ -266,8 +266,8 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1564,
-   "lunghi": 348,
+   "shorts": 1570,
+   "lunghi": 349,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -287,7 +287,7 @@
      4
     ],
     "DE": [
-     376,
+     382,
      33
     ],
     "FR": [
@@ -296,7 +296,7 @@
     ],
     "BR": [
      52,
-     66
+     67
     ],
     "HI": [
      4,
@@ -318,7 +318,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 208,
+   "viste": 212,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -374,7 +374,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 63,
+   "viste": 64,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -611,20 +611,20 @@
    "uscito": "2026-12-30T18:30:38Z"
   },
   {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 6,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
    "viste": 5,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
-  },
-  {
-   "id": "pbKOPglUD9k",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
-   "uscito": "2026-12-26T18:30:04Z"
   }
  ]
 }
