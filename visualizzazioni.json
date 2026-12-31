@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798675082689,
+ "aggiornato": 1798676012545,
  "totale": {
-  "shorts": 1512,
+  "shorts": 1496,
   "lunghi": 313,
   "iscritti": 4
  },
@@ -9,14 +9,14 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 250,
+   "shorts": 244,
    "lunghi": 24,
    "iscritti": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 46,
+   "shorts": 45,
    "lunghi": 35,
    "iscritti": 0
   },
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 358,
+   "shorts": 356,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 233,
+   "shorts": 226,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -52,14 +52,14 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 51,
-   "lunghi": 48,
+   "lunghi": 49,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 57,
+   "lunghi": 56,
    "iscritti": 0
   }
  ],
@@ -266,16 +266,16 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1512,
+   "shorts": 1496,
    "lunghi": 313,
    "iscritti": 4,
    "canali": {
     "IT": [
-     250,
+     244,
      24
     ],
     "EN": [
-     46,
+     45,
      35
     ],
     "US": [
@@ -287,20 +287,20 @@
      4
     ],
     "DE": [
-     358,
+     356,
      33
     ],
     "FR": [
-     233,
+     226,
      104
     ],
     "BR": [
      51,
-     48
+     49
     ],
     "HI": [
      4,
-     57
+     56
     ]
    }
   }
@@ -374,7 +374,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 55,
+   "viste": 54,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
@@ -406,17 +406,9 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 45,
+   "viste": 46,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
-  },
-  {
-   "id": "1aBPODggLCk",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 44,
-   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
-   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -430,9 +422,17 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 42,
+   "viste": 40,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
+   "id": "1aBPODggLCk",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 39,
+   "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
+   "uscito": "2026-12-28T18:30:11Z"
   },
   {
    "id": "ETyKZP1whhY",
@@ -454,7 +454,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 22,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
   },
@@ -587,14 +587,6 @@
    "uscito": "2026-12-29T19:00:27Z"
   },
   {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 6,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -625,6 +617,14 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
+  },
+  {
+   "id": "hP8MYWfyR3Y",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
+   "uscito": "2026-12-29T19:00:25Z"
   }
  ]
 }
