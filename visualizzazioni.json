@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798678816644,
+ "aggiornato": 1798679748231,
  "totale": {
   "shorts": 1519,
-  "lunghi": 314,
+  "lunghi": 313,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 251,
-   "lunghi": 25,
+   "shorts": 250,
+   "lunghi": 24,
    "iscritti": 0
   },
   {
@@ -37,7 +37,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 363,
+   "shorts": 364,
    "lunghi": 33,
    "iscritti": 0
   },
@@ -267,12 +267,12 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1519,
-   "lunghi": 314,
+   "lunghi": 313,
    "iscritti": 4,
    "canali": {
     "IT": [
-     251,
-     25
+     250,
+     24
     ],
     "EN": [
      46,
@@ -287,7 +287,7 @@
      4
     ],
     "DE": [
-     363,
+     364,
      33
     ],
     "FR": [
@@ -366,7 +366,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 72,
+   "viste": 71,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -515,14 +515,6 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 12,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
@@ -537,6 +529,14 @@
    "viste": 11,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 11,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "s_sB6XuwSoY",
