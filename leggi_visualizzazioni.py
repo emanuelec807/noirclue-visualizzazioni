@@ -76,6 +76,7 @@ def leggi(chiama=chiama):
             if not pagina:
                 break
         somma = {'shorts': 0, 'lunghi': 0}
+        extra = {k: 0 for k in ('mi_piace_shorts', 'mi_piace_lunghi', 'commenti_shorts', 'commenti_lunghi')}
         for n in range(0, len(ids), 50):
             r = chiama('videos', part='snippet,statistics,contentDetails,status', id=','.join(ids[n:n + 50]), maxResults=50)
             for v in r.get('items', []):
@@ -84,9 +85,13 @@ def leggi(chiama=chiama):
                 viste = int(v['statistics'].get('viewCount', 0))
                 tipo = 'shorts' if secondi(v['contentDetails'].get('duration')) <= SHORT_MAX else 'lunghi'
                 somma[tipo] += viste
-                video.append({'id': v['id'], 'canale': sigla, 'tipo': tipo, 'viste': viste,
+                mi_piace = int(v['statistics'].get('likeCount', 0))
+                commenti = int(v['statistics'].get('commentCount', 0))
+                extra[f'mi_piace_{tipo}'] += mi_piace
+                extra[f'commenti_{tipo}'] += commenti
+                video.append({'id': v['id'], 'canale': sigla, 'tipo': tipo, 'viste': viste, 'mi_piace': mi_piace, 'commenti': commenti,
                               'titolo': v['snippet']['title'][:100], 'uscito': v['snippet']['publishedAt']})
-        canali.append({'sigla': sigla, 'nome': nome, **somma, 'iscritti': iscritti.get(cid, 0)})
+        canali.append({'sigla': sigla, 'nome': nome, **somma, 'iscritti': iscritti.get(cid, 0), **extra})
     video.sort(key=lambda v: (-v['viste'], v['id']))
     return canali, video
 
