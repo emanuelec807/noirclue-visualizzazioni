@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798745678687,
+ "aggiornato": 1798746599890,
  "totale": {
-  "shorts": 1590,
-  "lunghi": 362,
+  "shorts": 1592,
+  "lunghi": 363,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 271,
-   "lunghi": 47,
+   "shorts": 272,
+   "lunghi": 48,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 477,
+   "shorts": 478,
    "lunghi": 5,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 383,
+   "shorts": 384,
    "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 247,
+   "shorts": 246,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -298,13 +298,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1590,
-   "lunghi": 362,
+   "shorts": 1592,
+   "lunghi": 363,
    "iscritti": 4,
    "canali": {
     "IT": [
-     271,
-     47
+     272,
+     48
     ],
     "EN": [
      52,
@@ -315,15 +315,15 @@
      9
     ],
     "ES": [
-     477,
+     478,
      5
     ],
     "DE": [
-     383,
+     384,
      34
     ],
     "FR": [
-     247,
+     246,
      104
     ],
     "BR": [
@@ -342,7 +342,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 323,
+   "viste": 324,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -452,7 +452,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 49,
+   "viste": 50,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -569,6 +569,16 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 17,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -577,16 +587,6 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -599,16 +599,6 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -617,6 +607,16 @@
    "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "PzrocbLxVS0",
@@ -689,6 +689,16 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 8,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -707,16 +717,6 @@
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
-  },
-  {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "lCti3SisgLo",
