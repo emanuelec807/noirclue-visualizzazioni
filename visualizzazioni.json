@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798703060609,
+ "aggiornato": 1798703999264,
  "totale": {
   "shorts": 1557,
-  "lunghi": 339,
+  "lunghi": 338,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 259,
-   "lunghi": 35,
+   "lunghi": 36,
    "iscritti": 0
   },
   {
@@ -23,7 +23,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 101,
+   "shorts": 100,
    "lunghi": 8,
    "iscritti": 0
   },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 243,
+   "shorts": 244,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
-   "lunghi": 60,
+   "lunghi": 58,
    "iscritti": 1
   },
   {
@@ -267,19 +267,19 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1557,
-   "lunghi": 339,
+   "lunghi": 338,
    "iscritti": 4,
    "canali": {
     "IT": [
      259,
-     35
+     36
     ],
     "EN": [
      48,
      35
     ],
     "US": [
-     101,
+     100,
      8
     ],
     "ES": [
@@ -291,12 +291,12 @@
      33
     ],
     "FR": [
-     243,
+     244,
      104
     ],
     "BR": [
      52,
-     60
+     58
     ],
     "HI": [
      4,
@@ -382,7 +382,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 57,
+   "viste": 55,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -526,9 +526,17 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 12,
+   "viste": 13,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 12,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -539,28 +547,12 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 11,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
    "viste": 11,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
-  },
-  {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 10,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -601,6 +593,14 @@
    "viste": 7,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
+  },
+  {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 7,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "LvUQyle7_Yg",
