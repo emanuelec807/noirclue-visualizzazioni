@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798717098028,
+ "aggiornato": 1798717940588,
  "totale": {
-  "shorts": 1575,
-  "lunghi": 350,
+  "shorts": 1564,
+  "lunghi": 348,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 262,
-   "lunghi": 38,
+   "shorts": 260,
+   "lunghi": 37,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 51,
+   "shorts": 50,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 476,
+   "shorts": 475,
    "lunghi": 4,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 382,
+   "shorts": 376,
    "lunghi": 33,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 245,
+   "shorts": 244,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -76,7 +76,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
-   "lunghi": 67,
+   "lunghi": 66,
    "iscritti": 1,
    "mi_piace_shorts": 1,
    "mi_piace_lunghi": 0,
@@ -298,16 +298,16 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1575,
-   "lunghi": 350,
+   "shorts": 1564,
+   "lunghi": 348,
    "iscritti": 4,
    "canali": {
     "IT": [
-     262,
-     38
+     260,
+     37
     ],
     "EN": [
-     51,
+     50,
      35
     ],
     "US": [
@@ -315,20 +315,20 @@
      8
     ],
     "ES": [
-     476,
+     475,
      4
     ],
     "DE": [
-     382,
+     376,
      33
     ],
     "FR": [
-     245,
+     244,
      104
     ],
     "BR": [
      52,
-     67
+     66
     ],
     "HI": [
      4,
@@ -342,7 +342,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 322,
+   "viste": 321,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -352,7 +352,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 212,
+   "viste": 208,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 86,
+   "viste": 84,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -422,7 +422,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 64,
+   "viste": 63,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
@@ -522,7 +522,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
@@ -599,10 +599,20 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 13,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 14,
+   "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -612,21 +622,11 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 13,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -719,16 +719,6 @@
    "uscito": "2026-12-30T18:30:38Z"
   },
   {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 6,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -737,6 +727,16 @@
    "commenti": 0,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
+  },
+  {
+   "id": "pbKOPglUD9k",
+   "canale": "ES",
+   "tipo": "shorts",
+   "viste": 5,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
+   "uscito": "2026-12-26T18:30:04Z"
   }
  ]
 }
