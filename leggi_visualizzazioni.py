@@ -104,7 +104,8 @@ def aggiorna(canali, video, vecchio, adesso=None):
     giorni = [g for g in vecchio.get('giorni', []) if g['giorno'] != oggi]
     giorni.append({'giorno': oggi, **tot, 'canali': {c['sigla']: [c['shorts'], c['lunghi']] for c in canali}})
     return {'aggiornato': int(adesso * 1000), 'totale': tot, 'canali': canali,
-            'giorni': giorni[-90:], 'video': video[:40]}
+            'giorni': giorni[-90:], 'video': video[:40],
+            'lunghi_tutti': [v for v in video if v['tipo'] == 'lunghi']}
 
 
 if __name__ == '__main__':
