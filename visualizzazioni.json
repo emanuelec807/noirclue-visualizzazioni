@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798760627574,
+ "aggiornato": 1798761427503,
  "totale": {
-  "shorts": 1617,
-  "lunghi": 373,
+  "shorts": 1613,
+  "lunghi": 372,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 279,
-   "lunghi": 53,
+   "shorts": 273,
+   "lunghi": 52,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 104,
+   "shorts": 105,
    "lunghi": 9,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 478,
+   "shorts": 479,
    "lunghi": 7,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -338,24 +338,24 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1617,
-   "lunghi": 373,
+   "shorts": 1613,
+   "lunghi": 372,
    "iscritti": 4,
    "canali": {
     "IT": [
-     279,
-     53
+     273,
+     52
     ],
     "EN": [
      53,
      35
     ],
     "US": [
-     104,
+     105,
      9
     ],
     "ES": [
-     478,
+     479,
      7
     ],
     "DE": [
@@ -452,7 +452,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 73,
+   "viste": 72,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 50,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -542,7 +542,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 41,
+   "viste": 40,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 25,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -669,24 +669,24 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
-   "id": "UiOYeGdpJJ4",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 13,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Gli Alberi Che Cantano da Soli",
-   "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
    "id": "tKD-mrPkOp4",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 12,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
    "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
+   "id": "UiOYeGdpJJ4",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Gli Alberi Che Cantano da Soli",
+   "uscito": "2026-12-23T18:30:35Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -729,16 +729,6 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "LvUQyle7_Yg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Impronte nella Neve Artica",
-   "uscito": "2026-12-30T18:30:38Z"
-  },
-  {
    "id": "PnhAexbxusM",
    "canale": "DE",
    "tipo": "shorts",
@@ -757,6 +747,16 @@
    "commenti": 0,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "LvUQyle7_Yg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Impronte nella Neve Artica",
+   "uscito": "2026-12-30T18:30:38Z"
   },
   {
    "id": "lCti3SisgLo",
@@ -824,7 +824,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 25,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
