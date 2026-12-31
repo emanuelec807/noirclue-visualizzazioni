@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798684442075,
+ "aggiornato": 1798685368816,
  "totale": {
-  "shorts": 1534,
-  "lunghi": 320,
+  "shorts": 1539,
+  "lunghi": 326,
   "iscritti": 4
  },
  "canali": [
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 46,
+   "shorts": 48,
    "lunghi": 35,
    "iscritti": 0
   },
@@ -44,15 +44,15 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 234,
+   "shorts": 236,
    "lunghi": 104,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 51,
-   "lunghi": 48,
+   "shorts": 52,
+   "lunghi": 54,
    "iscritti": 1
   },
   {
@@ -266,8 +266,8 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1534,
-   "lunghi": 320,
+   "shorts": 1539,
+   "lunghi": 326,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -275,7 +275,7 @@
      31
     ],
     "EN": [
-     46,
+     48,
      35
     ],
     "US": [
@@ -291,12 +291,12 @@
      33
     ],
     "FR": [
-     234,
+     236,
      104
     ],
     "BR": [
-     51,
-     48
+     52,
+     54
     ],
     "HI": [
      4,
@@ -318,7 +318,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 205,
+   "viste": 204,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -334,7 +334,7 @@
    "id": "9Ap0BUH-6DQ",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 112,
+   "viste": 113,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -358,7 +358,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 78,
+   "viste": 79,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -377,6 +377,14 @@
    "viste": 55,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 51,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -409,14 +417,6 @@
    "viste": 47,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
-  },
-  {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 45,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -454,7 +454,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 25,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
   },
@@ -518,7 +518,7 @@
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 12,
+   "viste": 13,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
   },
@@ -563,6 +563,14 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -585,14 +593,6 @@
    "viste": 7,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "LvUQyle7_Yg",
