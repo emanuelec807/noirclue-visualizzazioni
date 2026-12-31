@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798759586511,
+ "aggiornato": 1798760507966,
  "totale": {
-  "shorts": 1606,
+  "shorts": 1612,
   "lunghi": 371,
   "iscritti": 4
  },
@@ -9,8 +9,8 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 279,
-   "lunghi": 53,
+   "shorts": 273,
+   "lunghi": 51,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 104,
+   "shorts": 105,
    "lunghi": 9,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 478,
-   "lunghi": 5,
+   "lunghi": 7,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 384,
+   "shorts": 390,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 252,
+   "shorts": 257,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -338,32 +338,32 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1606,
+   "shorts": 1612,
    "lunghi": 371,
    "iscritti": 4,
    "canali": {
     "IT": [
-     279,
-     53
+     273,
+     51
     ],
     "EN": [
      53,
      35
     ],
     "US": [
-     104,
+     105,
      9
     ],
     "ES": [
      478,
-     5
+     7
     ],
     "DE": [
-     384,
+     390,
      35
     ],
     "FR": [
-     252,
+     257,
      104
     ],
     "BR": [
@@ -392,7 +392,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 212,
+   "viste": 213,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -452,7 +452,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 73,
+   "viste": 72,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -482,7 +482,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 53,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 50,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -519,6 +519,16 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 45,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -529,20 +539,10 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 44,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 41,
+   "viste": 40,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 24,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -629,6 +629,16 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -637,16 +647,6 @@
    "commenti": 0,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -669,24 +669,24 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
-   "id": "UiOYeGdpJJ4",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 13,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Gli Alberi Che Cantano da Soli",
-   "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
    "id": "tKD-mrPkOp4",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 12,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
    "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
+   "id": "UiOYeGdpJJ4",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Gli Alberi Che Cantano da Soli",
+   "uscito": "2026-12-23T18:30:35Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -729,16 +729,6 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "LvUQyle7_Yg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Impronte nella Neve Artica",
-   "uscito": "2026-12-30T18:30:38Z"
-  },
-  {
    "id": "PnhAexbxusM",
    "canale": "DE",
    "tipo": "shorts",
@@ -759,6 +749,16 @@
    "uscito": "2026-12-23T18:30:15Z"
   },
   {
+   "id": "LvUQyle7_Yg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Impronte nella Neve Artica",
+   "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
@@ -769,14 +769,14 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
-   "id": "Xp65nqv25RQ",
-   "canale": "US",
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
    "tipo": "shorts",
    "viste": 5,
-   "mi_piace": 0,
+   "mi_piace": 1,
    "commenti": 0,
-   "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
-   "uscito": "2026-12-25T00:30:27Z"
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   }
  ]
 }
