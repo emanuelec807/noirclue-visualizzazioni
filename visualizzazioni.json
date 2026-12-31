@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798760507966,
+ "aggiornato": 1798760627574,
  "totale": {
-  "shorts": 1612,
-  "lunghi": 371,
+  "shorts": 1617,
+  "lunghi": 373,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 273,
-   "lunghi": 51,
+   "shorts": 279,
+   "lunghi": 53,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 105,
+   "shorts": 104,
    "lunghi": 9,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,20 +338,20 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1612,
-   "lunghi": 371,
+   "shorts": 1617,
+   "lunghi": 373,
    "iscritti": 4,
    "canali": {
     "IT": [
-     273,
-     51
+     279,
+     53
     ],
     "EN": [
      53,
      35
     ],
     "US": [
-     105,
+     104,
      9
     ],
     "ES": [
@@ -452,7 +452,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 72,
+   "viste": 73,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 50,
+   "viste": 51,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -542,7 +542,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 40,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 24,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -669,24 +669,24 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 12,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
-  },
-  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -729,6 +729,16 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "LvUQyle7_Yg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 8,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Impronte nella Neve Artica",
+   "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
    "id": "PnhAexbxusM",
    "canale": "DE",
    "tipo": "shorts",
@@ -749,16 +759,6 @@
    "uscito": "2026-12-23T18:30:15Z"
   },
   {
-   "id": "LvUQyle7_Yg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Impronte nella Neve Artica",
-   "uscito": "2026-12-30T18:30:38Z"
-  },
-  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
@@ -777,6 +777,268 @@
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
    "uscito": "2026-12-31T18:30:06Z"
+  }
+ ],
+ "lunghi_tutti": [
+  {
+   "id": "jqECQdhR6mQ",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 89,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
+   "uscito": "2026-12-25T19:00:11Z"
+  },
+  {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 64,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 61,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
+   "id": "bUuymeCeAb4",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 34,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The Indigo Coat | Full Mystery Audiobook",
+   "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 26,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 22,
+   "mi_piace": 0,
+   "commenti": 1,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 17,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "tUCNJ0dG6y0",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 11,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
+   "uscito": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 8,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
+   "id": "cXuIpUgS18o",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 5,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-22T19:00:12Z"
+  },
+  {
+   "id": "NSepkdjJ97o",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 4,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
+   "id": "hP8MYWfyR3Y",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 4,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
+   "uscito": "2026-12-29T19:00:25Z"
+  },
+  {
+   "id": "PD5AcHhHeV0",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-26T23:00:02Z"
+  },
+  {
+   "id": "2iLSzDppXc4",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "El Meridiano Blanco | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-29T19:00:40Z"
+  },
+  {
+   "id": "5R6XZB2Qf_w",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-22T14:30:04Z"
+  },
+  {
+   "id": "Ar3j21OZV7o",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-25T19:00:31Z"
+  },
+  {
+   "id": "S0_Xx0FvcDk",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The White Meridian | Full Mystery Audiobook",
+   "uscito": "2026-12-30T01:00:02Z"
+  },
+  {
+   "id": "_d5UcMN49Is",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Trapped by a Storm With the Rival Engineer | The Keepers of Heron Key Ep. 2",
+   "uscito": "2026-12-24T01:00:22Z"
+  },
+  {
+   "id": "npkHhxS3vqE",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "इंडिगो कोट | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-25T14:30:09Z"
+  },
+  {
+   "id": "-MMeXpChfJY",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
+   "uscito": "2026-12-22T01:00:29Z"
+  },
+  {
+   "id": "Fv_MCAUmjys",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The Marrow Timber | Full Mystery Audiobook",
+   "uscito": "2026-12-23T01:00:02Z"
+  },
+  {
+   "id": "Yd_5GKsAIY4",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "When the Gale Breaks | The Keepers of Heron Key Ep. 3 | Slow-Burn Romance Audiobook",
+   "uscito": "2026-12-26T01:00:35Z"
+  },
+  {
+   "id": "oYiG_uJAcsU",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "O Meridiano Branco | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-29T23:00:34Z"
+  },
+  {
+   "id": "qtVyE2zYQgQ",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
+   "uscito": "2026-12-31T01:00:34Z"
   }
  ]
 }
