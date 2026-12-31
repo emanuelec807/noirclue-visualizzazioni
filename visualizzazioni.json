@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798740106404,
+ "aggiornato": 1798741050466,
  "totale": {
   "shorts": 1584,
-  "lunghi": 358,
+  "lunghi": 357,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 267,
-   "lunghi": 43,
+   "lunghi": 42,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -299,12 +299,12 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1584,
-   "lunghi": 358,
+   "lunghi": 357,
    "iscritti": 4,
    "canali": {
     "IT": [
      267,
-     43
+     42
     ],
     "EN": [
      51,
@@ -549,16 +549,6 @@
    "uscito": "2026-12-26T22:30:10Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 17,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
@@ -577,6 +567,16 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "vOOlZzV-iXQ",
