@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798723489855,
+ "aggiornato": 1798724416246,
  "totale": {
-  "shorts": 1574,
-  "lunghi": 352,
+  "shorts": 1578,
+  "lunghi": 353,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 260,
-   "lunghi": 38,
+   "shorts": 263,
+   "lunghi": 40,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 383,
-   "lunghi": 34,
+   "lunghi": 33,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 245,
+   "shorts": 246,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 1,
@@ -298,13 +298,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1574,
-   "lunghi": 352,
+   "shorts": 1578,
+   "lunghi": 353,
    "iscritti": 4,
    "canali": {
     "IT": [
-     260,
-     38
+     263,
+     40
     ],
     "EN": [
      51,
@@ -320,10 +320,10 @@
     ],
     "DE": [
      383,
-     34
+     33
     ],
     "FR": [
-     245,
+     246,
      104
     ],
     "BR": [
@@ -392,7 +392,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 84,
+   "viste": 87,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -402,7 +402,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 79,
+   "viste": 80,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -532,7 +532,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 22,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -649,6 +649,16 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
    "id": "tKD-mrPkOp4",
    "canale": "US",
    "tipo": "shorts",
@@ -667,16 +677,6 @@
    "commenti": 0,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "LiUXIvj3Ydk",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
-   "uscito": "2026-12-22T19:00:38Z"
   },
   {
    "id": "oU7ecGC5yFw",
