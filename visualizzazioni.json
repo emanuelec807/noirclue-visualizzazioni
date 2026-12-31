@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798717013536,
+ "aggiornato": 1798717098028,
  "totale": {
-  "shorts": 1565,
+  "shorts": 1575,
   "lunghi": 350,
   "iscritti": 4
  },
@@ -11,56 +11,88 @@
    "nome": "Italiano",
    "shorts": 262,
    "lunghi": 38,
-   "iscritti": 0
+   "iscritti": 0,
+   "mi_piace_shorts": 2,
+   "mi_piace_lunghi": 0,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 0
   },
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 49,
+   "shorts": 51,
    "lunghi": 35,
-   "iscritti": 0
+   "iscritti": 0,
+   "mi_piace_shorts": 0,
+   "mi_piace_lunghi": 0,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 0
   },
   {
    "sigla": "US",
    "nome": "Romance",
    "shorts": 103,
    "lunghi": 8,
-   "iscritti": 0
+   "iscritti": 0,
+   "mi_piace_shorts": 0,
+   "mi_piace_lunghi": 0,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 0
   },
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 475,
+   "shorts": 476,
    "lunghi": 4,
-   "iscritti": 1
+   "iscritti": 1,
+   "mi_piace_shorts": 8,
+   "mi_piace_lunghi": 0,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 0
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 376,
+   "shorts": 382,
    "lunghi": 33,
-   "iscritti": 0
+   "iscritti": 0,
+   "mi_piace_shorts": 0,
+   "mi_piace_lunghi": 0,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 1
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 244,
+   "shorts": 245,
    "lunghi": 104,
-   "iscritti": 2
+   "iscritti": 2,
+   "mi_piace_shorts": 1,
+   "mi_piace_lunghi": 2,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 0
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
    "lunghi": 67,
-   "iscritti": 1
+   "iscritti": 1,
+   "mi_piace_shorts": 1,
+   "mi_piace_lunghi": 0,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 0
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
    "lunghi": 61,
-   "iscritti": 0
+   "iscritti": 0,
+   "mi_piace_shorts": 0,
+   "mi_piace_lunghi": 0,
+   "commenti_shorts": 0,
+   "commenti_lunghi": 0
   }
  ],
  "giorni": [
@@ -266,7 +298,7 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1565,
+   "shorts": 1575,
    "lunghi": 350,
    "iscritti": 4,
    "canali": {
@@ -275,7 +307,7 @@
      38
     ],
     "EN": [
-     49,
+     51,
      35
     ],
     "US": [
@@ -283,15 +315,15 @@
      8
     ],
     "ES": [
-     475,
+     476,
      4
     ],
     "DE": [
-     376,
+     382,
      33
     ],
     "FR": [
-     244,
+     245,
      104
     ],
     "BR": [
@@ -310,7 +342,9 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 321,
+   "viste": 322,
+   "mi_piace": 4,
+   "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -318,7 +352,9 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 208,
+   "viste": 212,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -327,6 +363,8 @@
    "canale": "ES",
    "tipo": "shorts",
    "viste": 144,
+   "mi_piace": 3,
+   "commenti": 0,
    "titolo": "Alguien Esperaba Tras la Puerta de Hierro | Thriller Noir 1851",
    "uscito": "2026-12-27T18:30:17Z"
   },
@@ -335,6 +373,8 @@
    "canale": "DE",
    "tipo": "shorts",
    "viste": 113,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Er war nicht betrunken. Schau hinter den Vorhang | Der Indigofrack",
    "uscito": "2026-12-26T18:30:18Z"
   },
@@ -343,6 +383,8 @@
    "canale": "FR",
    "tipo": "lunghi",
    "viste": 89,
+   "mi_piace": 1,
+   "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
    "uscito": "2026-12-25T19:00:11Z"
   },
@@ -351,6 +393,8 @@
    "canale": "IT",
    "tipo": "shorts",
    "viste": 86,
+   "mi_piace": 1,
+   "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
    "uscito": "2026-12-26T18:30:27Z"
   },
@@ -359,6 +403,8 @@
    "canale": "FR",
    "tipo": "shorts",
    "viste": 79,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
    "uscito": "2026-12-27T18:30:08Z"
   },
@@ -367,6 +413,8 @@
    "canale": "IT",
    "tipo": "shorts",
    "viste": 72,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -375,6 +423,8 @@
    "canale": "BR",
    "tipo": "lunghi",
    "viste": 64,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -383,6 +433,8 @@
    "canale": "HI",
    "tipo": "lunghi",
    "viste": 59,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
   },
@@ -391,6 +443,8 @@
    "canale": "FR",
    "tipo": "shorts",
    "viste": 51,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
    "uscito": "2026-12-24T18:30:35Z"
   },
@@ -399,6 +453,8 @@
    "canale": "FR",
    "tipo": "shorts",
    "viste": 49,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Il n'était pas saoul. Regardez derrière le rideau | Le Manteau indigo",
    "uscito": "2026-12-26T18:30:07Z"
   },
@@ -407,6 +463,8 @@
    "canale": "IT",
    "tipo": "shorts",
    "viste": 48,
+   "mi_piace": 1,
+   "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
    "uscito": "2026-12-28T18:30:11Z"
   },
@@ -415,6 +473,8 @@
    "canale": "DE",
    "tipo": "shorts",
    "viste": 48,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Jemand wartete jenseits des Eisentors | 1851 Noir-Thriller",
    "uscito": "2026-12-27T18:30:07Z"
   },
@@ -423,6 +483,8 @@
    "canale": "US",
    "tipo": "shorts",
    "viste": 44,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
   },
@@ -431,6 +493,8 @@
    "canale": "FR",
    "tipo": "shorts",
    "viste": 44,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -439,6 +503,8 @@
    "canale": "IT",
    "tipo": "shorts",
    "viste": 39,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
   },
@@ -447,6 +513,8 @@
    "canale": "EN",
    "tipo": "lunghi",
    "viste": 34,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
   },
@@ -454,7 +522,9 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 25,
+   "viste": 27,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
   },
@@ -463,6 +533,8 @@
    "canale": "DE",
    "tipo": "lunghi",
    "viste": 21,
+   "mi_piace": 0,
+   "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
   },
@@ -471,6 +543,8 @@
    "canale": "BR",
    "tipo": "shorts",
    "viste": 18,
+   "mi_piace": 1,
+   "commenti": 0,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
   },
@@ -479,6 +553,8 @@
    "canale": "US",
    "tipo": "shorts",
    "viste": 17,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
   },
@@ -487,6 +563,8 @@
    "canale": "BR",
    "tipo": "shorts",
    "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
   },
@@ -495,6 +573,8 @@
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
   },
@@ -503,6 +583,8 @@
    "canale": "US",
    "tipo": "shorts",
    "viste": 15,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "When the Engineer Meets His Match on a Rotting Pier",
    "uscito": "2026-12-23T00:30:25Z"
   },
@@ -511,6 +593,8 @@
    "canale": "EN",
    "tipo": "shorts",
    "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
   },
@@ -519,30 +603,38 @@
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
    "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
    "viste": 13,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 13,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
    "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
   },
@@ -551,6 +643,8 @@
    "canale": "FR",
    "tipo": "lunghi",
    "viste": 11,
+   "mi_piace": 1,
+   "commenti": 0,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
   },
@@ -559,6 +653,8 @@
    "canale": "US",
    "tipo": "shorts",
    "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
    "uscito": "2026-12-30T00:30:27Z"
   },
@@ -567,6 +663,8 @@
    "canale": "DE",
    "tipo": "lunghi",
    "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
   },
@@ -575,6 +673,8 @@
    "canale": "IT",
    "tipo": "lunghi",
    "viste": 8,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
   },
@@ -583,6 +683,8 @@
    "canale": "FR",
    "tipo": "shorts",
    "viste": 8,
+   "mi_piace": 1,
+   "commenti": 0,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
   },
@@ -591,6 +693,8 @@
    "canale": "US",
    "tipo": "lunghi",
    "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
   },
@@ -599,6 +703,8 @@
    "canale": "US",
    "tipo": "shorts",
    "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
   },
@@ -607,24 +713,30 @@
    "canale": "IT",
    "tipo": "shorts",
    "viste": 6,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 6,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
    "viste": 5,
+   "mi_piace": 0,
+   "commenti": 0,
    "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
    "uscito": "2026-12-25T00:30:27Z"
-  },
-  {
-   "id": "pbKOPglUD9k",
-   "canale": "ES",
-   "tipo": "shorts",
-   "viste": 5,
-   "titolo": "No Estaba Borracho. Mira Detrás del Telón | El Abrigo Añil",
-   "uscito": "2026-12-26T18:30:04Z"
   }
  ]
 }
