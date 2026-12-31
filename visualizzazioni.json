@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798738262830,
+ "aggiornato": 1798739184096,
  "totale": {
-  "shorts": 1584,
-  "lunghi": 356,
+  "shorts": 1582,
+  "lunghi": 357,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 267,
+   "shorts": 266,
    "lunghi": 42,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -31,8 +31,8 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 104,
-   "lunghi": 8,
+   "shorts": 103,
+   "lunghi": 9,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -298,12 +298,12 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1584,
-   "lunghi": 356,
+   "shorts": 1582,
+   "lunghi": 357,
    "iscritti": 4,
    "canali": {
     "IT": [
-     267,
+     266,
      42
     ],
     "EN": [
@@ -311,8 +311,8 @@
      35
     ],
     "US": [
-     104,
-     8
+     103,
+     9
     ],
     "ES": [
      477,
@@ -502,7 +502,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 40,
+   "viste": 39,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -639,16 +639,6 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -669,6 +659,16 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -679,6 +679,16 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 8,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -687,16 +697,6 @@
    "commenti": 0,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "LvUQyle7_Yg",
