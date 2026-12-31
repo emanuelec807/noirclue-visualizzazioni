@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798707732269,
+ "aggiornato": 1798708677530,
  "totale": {
   "shorts": 1562,
-  "lunghi": 340,
+  "lunghi": 348,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 259,
-   "lunghi": 35,
+   "lunghi": 37,
    "iscritti": 0
   },
   {
@@ -52,14 +52,14 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
-   "lunghi": 61,
+   "lunghi": 66,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 60,
+   "lunghi": 61,
    "iscritti": 0
   }
  ],
@@ -267,12 +267,12 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1562,
-   "lunghi": 340,
+   "lunghi": 348,
    "iscritti": 4,
    "canali": {
     "IT": [
      259,
-     35
+     37
     ],
     "EN": [
      49,
@@ -296,11 +296,11 @@
     ],
     "BR": [
      52,
-     61
+     66
     ],
     "HI": [
      4,
-     60
+     61
     ]
    }
   }
@@ -371,20 +371,20 @@
    "uscito": "2026-12-27T18:30:38Z"
   },
   {
-   "id": "KD1EiI5cFeY",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 58,
-   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 58,
+   "viste": 63,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
+   "id": "KD1EiI5cFeY",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 59,
+   "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2026-12-29T14:30:08Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -523,6 +523,14 @@
    "uscito": "2026-12-28T22:30:33Z"
   },
   {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 13,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -537,14 +545,6 @@
    "viste": 11,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 11,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "tUCNJ0dG6y0",
