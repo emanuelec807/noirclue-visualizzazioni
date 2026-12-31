@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798714239328,
+ "aggiornato": 1798715163468,
  "totale": {
-  "shorts": 1563,
+  "shorts": 1564,
   "lunghi": 348,
   "iscritti": 4
  },
@@ -16,7 +16,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 49,
+   "shorts": 50,
    "lunghi": 35,
    "iscritti": 0
   },
@@ -266,7 +266,7 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1563,
+   "shorts": 1564,
    "lunghi": 348,
    "iscritti": 4,
    "canali": {
@@ -275,7 +275,7 @@
      37
     ],
     "EN": [
-     49,
+     50,
      35
     ],
     "US": [
@@ -454,7 +454,7 @@
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 25,
+   "viste": 26,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
   },
