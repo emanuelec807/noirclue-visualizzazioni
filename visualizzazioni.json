@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798697490119,
+ "aggiornato": 1798698414998,
  "totale": {
   "shorts": 1554,
-  "lunghi": 333,
+  "lunghi": 338,
   "iscritti": 4
  },
  "canali": [
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 52,
-   "lunghi": 55,
+   "lunghi": 60,
    "iscritti": 1
   },
   {
@@ -267,7 +267,7 @@
   {
    "giorno": "2026-12-31",
    "shorts": 1554,
-   "lunghi": 333,
+   "lunghi": 338,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -296,7 +296,7 @@
     ],
     "BR": [
      52,
-     55
+     60
     ],
     "HI": [
      4,
@@ -382,7 +382,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 52,
+   "viste": 57,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
