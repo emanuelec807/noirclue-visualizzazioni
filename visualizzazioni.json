@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798688162985,
+ "aggiornato": 1798689103334,
  "totale": {
-  "shorts": 1546,
-  "lunghi": 332,
+  "shorts": 1540,
+  "lunghi": 320,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 258,
-   "lunghi": 34,
+   "lunghi": 31,
    "iscritti": 0
   },
   {
@@ -30,36 +30,36 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 475,
+   "shorts": 474,
    "lunghi": 4,
    "iscritti": 1
   },
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 372,
+   "shorts": 373,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 241,
+   "shorts": 236,
    "lunghi": 104,
    "iscritti": 2
   },
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 52,
-   "lunghi": 55,
+   "shorts": 51,
+   "lunghi": 48,
    "iscritti": 1
   },
   {
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 59,
+   "lunghi": 57,
    "iscritti": 0
   }
  ],
@@ -266,13 +266,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1546,
-   "lunghi": 332,
+   "shorts": 1540,
+   "lunghi": 320,
    "iscritti": 4,
    "canali": {
     "IT": [
      258,
-     34
+     31
     ],
     "EN": [
      48,
@@ -283,24 +283,24 @@
      8
     ],
     "ES": [
-     475,
+     474,
      4
     ],
     "DE": [
-     372,
+     373,
      33
     ],
     "FR": [
-     241,
+     236,
      104
     ],
     "BR": [
-     52,
-     55
+     51,
+     48
     ],
     "HI": [
      4,
-     59
+     57
     ]
    }
   }
@@ -310,7 +310,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 321,
+   "viste": 320,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
    "uscito": "2026-12-28T18:30:08Z"
   },
@@ -374,17 +374,9 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 57,
+   "viste": 55,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
-  },
-  {
-   "id": "ewUv3p7DYHE",
-   "canale": "BR",
-   "tipo": "lunghi",
-   "viste": 52,
-   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
-   "uscito": "2026-12-27T23:00:32Z"
   },
   {
    "id": "042Y_A9hC14",
@@ -419,6 +411,14 @@
    "uscito": "2026-12-28T18:30:11Z"
   },
   {
+   "id": "ewUv3p7DYHE",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 45,
+   "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
+   "uscito": "2026-12-27T23:00:32Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -430,7 +430,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 43,
+   "viste": 42,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -491,14 +491,6 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 16,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -515,20 +507,20 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 14,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
-   "viste": 13,
+   "viste": 12,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 12,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -550,7 +542,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 9,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
    "uscito": "2026-12-29T19:00:27Z"
   },
@@ -569,6 +561,14 @@
    "viste": 8,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "oU7ecGC5yFw",
