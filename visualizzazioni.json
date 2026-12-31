@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798709603866,
+ "aggiornato": 1798710532939,
  "totale": {
-  "shorts": 1562,
+  "shorts": 1563,
   "lunghi": 348,
   "iscritti": 4
  },
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 243,
+   "shorts": 244,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -266,7 +266,7 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1562,
+   "shorts": 1563,
    "lunghi": 348,
    "iscritti": 4,
    "canali": {
@@ -291,7 +291,7 @@
      33
     ],
     "FR": [
-     243,
+     244,
      104
     ],
     "BR": [
@@ -534,7 +534,7 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 12,
+   "viste": 13,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
   },
