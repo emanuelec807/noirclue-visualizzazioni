@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798679748231,
+ "aggiornato": 1798680678731,
  "totale": {
-  "shorts": 1519,
-  "lunghi": 313,
+  "shorts": 1515,
+  "lunghi": 319,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 250,
-   "lunghi": 24,
+   "shorts": 252,
+   "lunghi": 29,
    "iscritti": 0
   },
   {
@@ -37,14 +37,14 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 364,
+   "shorts": 366,
    "lunghi": 33,
    "iscritti": 0
   },
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 234,
+   "shorts": 226,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -52,7 +52,7 @@
    "sigla": "BR",
    "nome": "Brasiliano",
    "shorts": 51,
-   "lunghi": 48,
+   "lunghi": 49,
    "iscritti": 1
   },
   {
@@ -266,13 +266,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1519,
-   "lunghi": 313,
+   "shorts": 1515,
+   "lunghi": 319,
    "iscritti": 4,
    "canali": {
     "IT": [
-     250,
-     24
+     252,
+     29
     ],
     "EN": [
      46,
@@ -287,16 +287,16 @@
      4
     ],
     "DE": [
-     364,
+     366,
      33
     ],
     "FR": [
-     234,
+     226,
      104
     ],
     "BR": [
      51,
-     48
+     49
     ],
     "HI": [
      4,
@@ -318,7 +318,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 198,
+   "viste": 200,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
    "uscito": "2026-12-28T18:30:37Z"
   },
@@ -366,7 +366,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 71,
+   "viste": 72,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
    "uscito": "2026-12-27T18:30:38Z"
   },
@@ -406,7 +406,7 @@
    "id": "ewUv3p7DYHE",
    "canale": "BR",
    "tipo": "lunghi",
-   "viste": 45,
+   "viste": 46,
    "titolo": "O Madeiro da Medula | Audiolivro de Mistério Completo",
    "uscito": "2026-12-27T23:00:32Z"
   },
@@ -430,7 +430,7 @@
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 42,
+   "viste": 40,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
   },
@@ -507,6 +507,14 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 13,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -531,12 +539,12 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "vOOlZzV-iXQ",
+   "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 11,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
+   "viste": 9,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -579,22 +587,6 @@
    "uscito": "2026-12-27T00:30:16Z"
   },
   {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 6,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "Xp65nqv25RQ",
    "canale": "US",
    "tipo": "shorts",
@@ -625,6 +617,14 @@
    "viste": 4,
    "titolo": "The Pulse Beneath the Floor",
    "uscito": "2026-12-25T00:30:02Z"
+  },
+  {
+   "id": "hP8MYWfyR3Y",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 4,
+   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
+   "uscito": "2026-12-29T19:00:25Z"
   }
  ]
 }
