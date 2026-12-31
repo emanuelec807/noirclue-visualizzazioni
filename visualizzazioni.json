@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798743830606,
+ "aggiornato": 1798744757391,
  "totale": {
-  "shorts": 1589,
-  "lunghi": 358,
+  "shorts": 1590,
+  "lunghi": 364,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 272,
-   "lunghi": 43,
+   "lunghi": 47,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 383,
+   "shorts": 384,
    "lunghi": 34,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 61,
+   "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -298,13 +298,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1589,
-   "lunghi": 358,
+   "shorts": 1590,
+   "lunghi": 364,
    "iscritti": 4,
    "canali": {
     "IT": [
      272,
-     43
+     47
     ],
     "EN": [
      51,
@@ -319,7 +319,7 @@
      5
     ],
     "DE": [
-     383,
+     384,
      34
     ],
     "FR": [
@@ -332,7 +332,7 @@
     ],
     "HI": [
      4,
-     61
+     63
     ]
    }
   }
@@ -432,7 +432,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 59,
+   "viste": 61,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
@@ -539,6 +539,16 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 21,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
@@ -547,16 +557,6 @@
    "commenti": 0,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
-  },
-  {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 17,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -689,6 +689,16 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 8,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -707,16 +717,6 @@
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
-  },
-  {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "lCti3SisgLo",
