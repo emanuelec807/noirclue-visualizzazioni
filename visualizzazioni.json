@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798682573492,
+ "aggiornato": 1798683513048,
  "totale": {
-  "shorts": 1520,
-  "lunghi": 314,
+  "shorts": 1521,
+  "lunghi": 315,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 251,
-   "lunghi": 25,
+   "lunghi": 26,
    "iscritti": 0
   },
   {
@@ -44,7 +44,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 234,
+   "shorts": 235,
    "lunghi": 104,
    "iscritti": 2
   },
@@ -266,13 +266,13 @@
   },
   {
    "giorno": "2026-12-31",
-   "shorts": 1520,
-   "lunghi": 314,
+   "shorts": 1521,
+   "lunghi": 315,
    "iscritti": 4,
    "canali": {
     "IT": [
      251,
-     25
+     26
     ],
     "EN": [
      46,
@@ -291,7 +291,7 @@
      33
     ],
     "FR": [
-     234,
+     235,
      104
     ],
     "BR": [
@@ -547,6 +547,22 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
+   "id": "LiUXIvj3Ydk",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 8,
+   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
+   "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -563,28 +579,12 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "LiUXIvj3Ydk",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 7,
-   "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
-   "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
    "id": "lCti3SisgLo",
    "canale": "US",
    "tipo": "shorts",
    "viste": 7,
    "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
    "uscito": "2026-12-27T00:30:16Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 7,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "mgFXdZN-K9I",
