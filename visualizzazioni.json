@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798769755568,
+ "aggiornato": 1798770085406,
  "totale": {
-  "shorts": 1648,
-  "lunghi": 376,
+  "shorts": 1649,
+  "lunghi": 377,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 287,
-   "lunghi": 53,
+   "lunghi": 54,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 53,
+   "shorts": 54,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,16 +338,16 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1648,
-   "lunghi": 376,
+   "shorts": 1649,
+   "lunghi": 377,
    "iscritti": 4,
    "canali": {
     "IT": [
      287,
-     53
+     54
     ],
     "EN": [
-     53,
+     54,
      35
     ],
     "US": [
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 52,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 27,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -709,16 +709,6 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -727,6 +717,16 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "LvUQyle7_Yg",
@@ -824,7 +824,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 27,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
