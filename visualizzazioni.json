@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798763269346,
+ "aggiornato": 1798764207204,
  "totale": {
-  "shorts": 1639,
+  "shorts": 1635,
   "lunghi": 377,
   "iscritti": 4
  },
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 478,
+   "shorts": 481,
    "lunghi": 7,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 396,
+   "shorts": 389,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,7 +338,7 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1639,
+   "shorts": 1635,
    "lunghi": 377,
    "iscritti": 4,
    "canali": {
@@ -355,11 +355,11 @@
      10
     ],
     "ES": [
-     478,
+     481,
      7
     ],
     "DE": [
-     396,
+     389,
      35
     ],
     "FR": [
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 324,
+   "viste": 325,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -392,7 +392,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 213,
+   "viste": 212,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -689,16 +689,6 @@
    "uscito": "2026-12-30T00:30:27Z"
   },
   {
-   "id": "f6qvcN4rZ6M",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Erfroren in den Birken",
-   "uscito": "2026-12-31T18:30:37Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -777,6 +767,16 @@
    "commenti": 0,
    "titolo": "Fußspuren im Arktischen Schnee",
    "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
+   "id": "oU7ecGC5yFw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
   }
  ],
  "lunghi_tutti": [
