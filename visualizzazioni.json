@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798815580782,
+ "aggiornato": 1798816508980,
  "totale": {
-  "shorts": 1701,
-  "lunghi": 398,
+  "shorts": 1707,
+  "lunghi": 400,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 294,
-   "lunghi": 65,
+   "shorts": 301,
+   "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 413,
+   "shorts": 412,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,13 +338,13 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1701,
-   "lunghi": 398,
+   "shorts": 1707,
+   "lunghi": 400,
    "iscritti": 4,
    "canali": {
     "IT": [
-     294,
-     65
+     301,
+     67
     ],
     "EN": [
      69,
@@ -359,7 +359,7 @@
      10
     ],
     "DE": [
-     413,
+     412,
      35
     ],
     "FR": [
@@ -432,7 +432,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 90,
+   "viste": 91,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 52,
+   "viste": 53,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -519,6 +519,16 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
+   "id": "ETyKZP1whhY",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 46,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Battito Sotto il Pavimento",
+   "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
    "id": "rxXZPpQy_YM",
    "canale": "FR",
    "tipo": "shorts",
@@ -527,16 +537,6 @@
    "commenti": 0,
    "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
    "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
-   "id": "ETyKZP1whhY",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 44,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Battito Sotto il Pavimento",
-   "uscito": "2026-12-20T13:23:16Z"
   },
   {
    "id": "WBUkets2qB4",
@@ -552,7 +552,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 38,
+   "viste": 40,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -582,7 +582,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 27,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -647,6 +647,16 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "DQ0VbYvTR5g",
@@ -717,16 +727,6 @@
    "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 13,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -814,7 +814,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 38,
+   "viste": 40,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
