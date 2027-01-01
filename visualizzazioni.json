@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798825756495,
+ "aggiornato": 1798826676409,
  "totale": {
-  "shorts": 1717,
-  "lunghi": 400,
+  "shorts": 1715,
+  "lunghi": 401,
   "iscritti": 4
  },
  "canali": [
@@ -21,7 +21,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 69,
-   "lunghi": 35,
+   "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 485,
+   "shorts": 487,
    "lunghi": 9,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 418,
+   "shorts": 414,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,8 +338,8 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1717,
-   "lunghi": 400,
+   "shorts": 1715,
+   "lunghi": 401,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -348,18 +348,18 @@
     ],
     "EN": [
      69,
-     35
+     36
     ],
     "US": [
      110,
      12
     ],
     "ES": [
-     485,
+     487,
      9
     ],
     "DE": [
-     418,
+     414,
      35
     ],
     "FR": [
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 328,
+   "viste": 329,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -569,16 +569,6 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "f6qvcN4rZ6M",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 32,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Erfroren in den Birken",
-   "uscito": "2026-12-31T18:30:37Z"
-  },
-  {
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
@@ -587,6 +577,16 @@
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
+  },
+  {
+   "id": "f6qvcN4rZ6M",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 28,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Erfroren in den Birken",
+   "uscito": "2026-12-31T18:30:37Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -941,6 +941,16 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "S0_Xx0FvcDk",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The White Meridian | Full Mystery Audiobook",
+   "uscito": "2026-12-30T01:00:02Z"
+  },
+  {
    "id": "qtVyE2zYQgQ",
    "canale": "US",
    "tipo": "lunghi",
@@ -969,16 +979,6 @@
    "commenti": 0,
    "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-22T14:30:04Z"
-  },
-  {
-   "id": "S0_Xx0FvcDk",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "The White Meridian | Full Mystery Audiobook",
-   "uscito": "2026-12-30T01:00:02Z"
   },
   {
    "id": "_d5UcMN49Is",
