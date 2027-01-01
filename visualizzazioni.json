@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798773451180,
+ "aggiornato": 1798800833546,
  "totale": {
-  "shorts": 1652,
-  "lunghi": 377,
+  "shorts": 1690,
+  "lunghi": 393,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 288,
-   "lunghi": 54,
+   "shorts": 292,
+   "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 55,
+   "shorts": 65,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -31,8 +31,8 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 106,
-   "lunghi": 10,
+   "shorts": 109,
+   "lunghi": 11,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -42,8 +42,8 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 480,
-   "lunghi": 7,
+   "shorts": 484,
+   "lunghi": 9,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 400,
+   "shorts": 412,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 266,
-   "lunghi": 106,
+   "shorts": 271,
+   "lunghi": 109,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 63,
+   "lunghi": 64,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -338,33 +338,33 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1652,
-   "lunghi": 377,
+   "shorts": 1690,
+   "lunghi": 393,
    "iscritti": 4,
    "canali": {
     "IT": [
-     288,
-     54
+     292,
+     63
     ],
     "EN": [
-     55,
+     65,
      35
     ],
     "US": [
-     106,
-     10
+     109,
+     11
     ],
     "ES": [
-     480,
-     7
+     484,
+     9
     ],
     "DE": [
-     400,
+     412,
      35
     ],
     "FR": [
-     266,
-     106
+     271,
+     109
     ],
     "BR": [
      53,
@@ -372,7 +372,7 @@
     ],
     "HI": [
      4,
-     63
+     64
     ]
    }
   }
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 324,
+   "viste": 327,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -422,7 +422,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 90,
+   "viste": 93,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -432,7 +432,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 89,
+   "viste": 90,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -472,7 +472,7 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 61,
+   "viste": 62,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
@@ -542,11 +542,21 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 41,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
    "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 36,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -569,14 +579,14 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 27,
+   "id": "f6qvcN4rZ6M",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
+   "titolo": "Erfroren in den Birken",
+   "uscito": "2026-12-31T18:30:37Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -592,7 +602,7 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 19,
+   "viste": 20,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
@@ -612,7 +622,7 @@
    "id": "rd8sySez2DU",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 17,
+   "viste": 18,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
@@ -649,14 +659,14 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "f6qvcN4rZ6M",
-   "canale": "DE",
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
    "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
+   "viste": 14,
+   "mi_piace": 1,
    "commenti": 0,
-   "titolo": "Erfroren in den Birken",
-   "uscito": "2026-12-31T18:30:37Z"
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "PzrocbLxVS0",
@@ -699,6 +709,26 @@
    "uscito": "2026-12-30T00:30:27Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 13,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
+  },
+  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -707,26 +737,6 @@
    "commenti": 0,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
-  },
-  {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 10,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "LiUXIvj3Ydk",
@@ -749,6 +759,16 @@
    "uscito": "2026-12-30T18:30:38Z"
   },
   {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -757,26 +777,6 @@
    "commenti": 0,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "s_sB6XuwSoY",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   }
  ],
  "lunghi_tutti": [
@@ -784,7 +784,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 90,
+   "viste": 93,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -804,11 +804,21 @@
    "id": "KD1EiI5cFeY",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 61,
+   "viste": 62,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "द सफेद मेरिडियन | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-29T14:30:08Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 36,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -819,16 +829,6 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 27,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -921,6 +921,16 @@
    "uscito": "2026-12-29T19:00:27Z"
   },
   {
+   "id": "Ar3j21OZV7o",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-25T19:00:31Z"
+  },
+  {
    "id": "PD5AcHhHeV0",
    "canale": "BR",
    "tipo": "lunghi",
@@ -929,6 +939,16 @@
    "commenti": 0,
    "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
    "uscito": "2026-12-26T23:00:02Z"
+  },
+  {
+   "id": "qtVyE2zYQgQ",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
+   "uscito": "2026-12-31T01:00:34Z"
   },
   {
    "id": "2iLSzDppXc4",
@@ -949,16 +969,6 @@
    "commenti": 0,
    "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-22T14:30:04Z"
-  },
-  {
-   "id": "Ar3j21OZV7o",
-   "canale": "ES",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
-   "uscito": "2026-12-25T19:00:31Z"
   },
   {
    "id": "S0_Xx0FvcDk",
@@ -989,16 +999,6 @@
    "commenti": 0,
    "titolo": "इंडिगो कोट | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-25T14:30:09Z"
-  },
-  {
-   "id": "qtVyE2zYQgQ",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
-   "uscito": "2026-12-31T01:00:34Z"
   },
   {
    "id": "-MMeXpChfJY",
