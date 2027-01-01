@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798829428219,
+ "aggiornato": 1798830347364,
  "totale": {
-  "shorts": 1718,
+  "shorts": 1719,
   "lunghi": 401,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 304,
+   "shorts": 305,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1718,
+   "shorts": 1719,
    "lunghi": 401,
    "iscritti": 4,
    "canali": {
     "IT": [
-     304,
+     305,
      67
     ],
     "EN": [
@@ -442,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 81,
+   "viste": 82,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -639,16 +639,6 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 17,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
@@ -657,6 +647,16 @@
    "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "Q6mg1amDV9A",
@@ -1021,6 +1021,16 @@
    "uscito": "2026-12-23T01:00:02Z"
   },
   {
+   "id": "WgYff0n2r7o",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "La Quatrième Lampe | Livre Audio Policier Complet",
+   "uscito": "2027-01-01T19:00:24Z"
+  },
+  {
    "id": "XcbHCedYUi0",
    "canale": "HI",
    "tipo": "lunghi",
@@ -1041,6 +1051,16 @@
    "uscito": "2026-12-26T01:00:35Z"
   },
   {
+   "id": "jdEaWVMbDBw",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "La Quarta Lampada | Audiolibro Giallo Completo",
+   "uscito": "2027-01-01T19:00:30Z"
+  },
+  {
    "id": "oYiG_uJAcsU",
    "canale": "BR",
    "tipo": "lunghi",
@@ -1049,6 +1069,26 @@
    "commenti": 0,
    "titolo": "O Meridiano Branco | Audiolivro de Mistério Completo",
    "uscito": "2026-12-29T23:00:34Z"
+  },
+  {
+   "id": "sta8p3FGVDY",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "La Cuarta Lámpara | Audiolibro de Misterio Completo",
+   "uscito": "2027-01-01T19:00:13Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   }
  ]
 }
