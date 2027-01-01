@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798824825870,
+ "aggiornato": 1798825756495,
  "totale": {
-  "shorts": 1707,
+  "shorts": 1717,
   "lunghi": 400,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 300,
+   "shorts": 304,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -42,8 +42,8 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 486,
-   "lunghi": 10,
+   "shorts": 485,
+   "lunghi": 9,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 413,
+   "shorts": 418,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 272,
-   "lunghi": 110,
+   "shorts": 274,
+   "lunghi": 111,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1707,
+   "shorts": 1717,
    "lunghi": 400,
    "iscritti": 4,
    "canali": {
     "IT": [
-     300,
+     304,
      67
     ],
     "EN": [
@@ -355,16 +355,16 @@
      12
     ],
     "ES": [
-     486,
-     10
+     485,
+     9
     ],
     "DE": [
-     413,
+     418,
      35
     ],
     "FR": [
-     272,
-     110
+     274,
+     111
     ],
     "BR": [
      53,
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 329,
+   "viste": 328,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -422,7 +422,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 94,
+   "viste": 95,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -432,7 +432,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 91,
+   "viste": 92,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -442,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 81,
+   "viste": 82,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -522,7 +522,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 45,
+   "viste": 46,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -569,6 +569,16 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "f6qvcN4rZ6M",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 32,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Erfroren in den Birken",
+   "uscito": "2026-12-31T18:30:37Z"
+  },
+  {
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
@@ -577,16 +587,6 @@
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
-   "id": "f6qvcN4rZ6M",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 27,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Erfroren in den Birken",
-   "uscito": "2026-12-31T18:30:37Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -629,6 +629,16 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 18,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
@@ -639,6 +649,16 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -647,26 +667,6 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -784,7 +784,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 94,
+   "viste": 95,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -911,16 +911,6 @@
    "uscito": "2026-12-29T19:00:25Z"
   },
   {
-   "id": "Ar3j21OZV7o",
-   "canale": "ES",
-   "tipo": "lunghi",
-   "viste": 4,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
-   "uscito": "2026-12-25T19:00:31Z"
-  },
-  {
    "id": "NSepkdjJ97o",
    "canale": "DE",
    "tipo": "lunghi",
@@ -929,6 +919,16 @@
    "commenti": 0,
    "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
+   "id": "Ar3j21OZV7o",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-25T19:00:31Z"
   },
   {
    "id": "PD5AcHhHeV0",
