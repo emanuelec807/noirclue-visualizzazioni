@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798830347364,
+ "aggiornato": 1798831271437,
  "totale": {
-  "shorts": 1719,
-  "lunghi": 401,
+  "shorts": 1725,
+  "lunghi": 402,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 305,
+   "shorts": 306,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 418,
+   "shorts": 419,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 274,
-   "lunghi": 111,
+   "shorts": 278,
+   "lunghi": 112,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1719,
-   "lunghi": 401,
+   "shorts": 1725,
+   "lunghi": 402,
    "iscritti": 4,
    "canali": {
     "IT": [
-     305,
+     306,
      67
     ],
     "EN": [
@@ -359,12 +359,12 @@
      9
     ],
     "DE": [
-     418,
+     419,
      35
     ],
     "FR": [
-     274,
-     111
+     278,
+     112
     ],
     "BR": [
      53,
@@ -442,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 82,
+   "viste": 83,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -482,7 +482,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 53,
+   "viste": 54,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
@@ -572,7 +572,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 32,
+   "viste": 33,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -607,6 +607,16 @@
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 18,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -647,16 +657,6 @@
    "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "Q6mg1amDV9A",
@@ -732,7 +732,7 @@
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 11,
+   "viste": 12,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
@@ -854,7 +854,7 @@
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 11,
+   "viste": 12,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
