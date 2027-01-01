@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798846085519,
+ "aggiornato": 1798847003264,
  "totale": {
-  "shorts": 1752,
-  "lunghi": 404,
+  "shorts": 1750,
+  "lunghi": 405,
   "iscritti": 4
  },
  "canali": [
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 71,
+   "shorts": 69,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 487,
-   "lunghi": 9,
+   "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -378,8 +378,8 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1752,
-   "lunghi": 404,
+   "shorts": 1750,
+   "lunghi": 405,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -387,7 +387,7 @@
      67
     ],
     "EN": [
-     71,
+     69,
      36
     ],
     "US": [
@@ -396,7 +396,7 @@
     ],
     "ES": [
      487,
-     9
+     10
     ],
     "DE": [
      431,
@@ -709,16 +709,6 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -729,14 +719,14 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "dqCEvB1OIko",
+   "id": "n1_C0_ZuSnQ",
    "canale": "EN",
    "tipo": "shorts",
    "viste": 15,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "PzrocbLxVS0",
@@ -747,6 +737,16 @@
    "commenti": 0,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "tKD-mrPkOp4",
@@ -934,7 +934,7 @@
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
-   "viste": 5,
+   "viste": 6,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
