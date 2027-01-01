@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798834984250,
+ "aggiornato": 1798835904554,
  "totale": {
-  "shorts": 1719,
+  "shorts": 1721,
   "lunghi": 401,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 304,
+   "shorts": 305,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 418,
+   "shorts": 419,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1719,
+   "shorts": 1721,
    "lunghi": 401,
    "iscritti": 4,
    "canali": {
     "IT": [
-     304,
+     305,
      67
     ],
     "EN": [
@@ -359,7 +359,7 @@
      9
     ],
     "DE": [
-     418,
+     419,
      35
     ],
     "FR": [
@@ -442,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 83,
+   "viste": 82,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -572,7 +572,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 32,
+   "viste": 33,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
