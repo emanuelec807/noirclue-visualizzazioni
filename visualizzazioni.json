@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798806362803,
+ "aggiornato": 1798806918614,
  "totale": {
-  "shorts": 1694,
-  "lunghi": 396,
+  "shorts": 1693,
+  "lunghi": 395,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 294,
-   "lunghi": 66,
+   "lunghi": 65,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 485,
+   "shorts": 484,
    "lunghi": 9,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -338,13 +338,13 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1694,
-   "lunghi": 396,
+   "shorts": 1693,
+   "lunghi": 395,
    "iscritti": 4,
    "canali": {
     "IT": [
      294,
-     66
+     65
     ],
     "EN": [
      65,
@@ -355,7 +355,7 @@
      11
     ],
     "ES": [
-     485,
+     484,
      9
     ],
     "DE": [
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 328,
+   "viste": 327,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -552,7 +552,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 39,
+   "viste": 38,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -814,7 +814,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 39,
+   "viste": 38,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
