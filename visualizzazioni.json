@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798767918916,
+ "aggiornato": 1798768837122,
  "totale": {
-  "shorts": 1631,
-  "lunghi": 375,
+  "shorts": 1644,
+  "lunghi": 376,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 288,
+   "shorts": 287,
    "lunghi": 54,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 54,
+   "shorts": 53,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 479,
+   "shorts": 481,
    "lunghi": 7,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 391,
+   "shorts": 400,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 256,
-   "lunghi": 104,
+   "shorts": 261,
+   "lunghi": 105,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 53,
+   "shorts": 52,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -338,16 +338,16 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1631,
-   "lunghi": 375,
+   "shorts": 1644,
+   "lunghi": 376,
    "iscritti": 4,
    "canali": {
     "IT": [
-     288,
+     287,
      54
     ],
     "EN": [
-     54,
+     53,
      35
     ],
     "US": [
@@ -355,19 +355,19 @@
      10
     ],
     "ES": [
-     479,
+     481,
      7
     ],
     "DE": [
-     391,
+     400,
      35
     ],
     "FR": [
-     256,
-     104
+     261,
+     105
     ],
     "BR": [
-     53,
+     52,
      67
     ],
     "HI": [
@@ -649,14 +649,14 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
+   "id": "f6qvcN4rZ6M",
+   "canale": "DE",
    "tipo": "shorts",
-   "viste": 14,
+   "viste": 15,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
+   "titolo": "Erfroren in den Birken",
+   "uscito": "2026-12-31T18:30:37Z"
   },
   {
    "id": "dqCEvB1OIko",
@@ -667,6 +667,16 @@
    "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 13,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -699,16 +709,6 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -719,6 +719,26 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
@@ -727,16 +747,6 @@
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
-  },
-  {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -759,24 +769,14 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "oU7ecGC5yFw",
-   "canale": "FR",
+   "id": "PnhAexbxusM",
+   "canale": "DE",
    "tipo": "shorts",
    "viste": 8,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Les Arbres qui chantent tous seuls",
-   "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "lCti3SisgLo",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 7,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
-   "uscito": "2026-12-27T00:30:16Z"
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
   }
  ],
  "lunghi_tutti": [
@@ -901,6 +901,16 @@
    "uscito": "2026-12-22T19:00:12Z"
   },
   {
+   "id": "hP8MYWfyR3Y",
+   "canale": "FR",
+   "tipo": "lunghi",
+   "viste": 5,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
+   "uscito": "2026-12-29T19:00:25Z"
+  },
+  {
    "id": "NSepkdjJ97o",
    "canale": "DE",
    "tipo": "lunghi",
@@ -909,16 +919,6 @@
    "commenti": 0,
    "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
-   "id": "hP8MYWfyR3Y",
-   "canale": "FR",
-   "tipo": "lunghi",
-   "viste": 4,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
-   "uscito": "2026-12-29T19:00:25Z"
   },
   {
    "id": "PD5AcHhHeV0",
