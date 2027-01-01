@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798803588796,
+ "aggiornato": 1798804521553,
  "totale": {
-  "shorts": 1692,
+  "shorts": 1690,
   "lunghi": 393,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 294,
+   "shorts": 292,
    "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1692,
+   "shorts": 1690,
    "lunghi": 393,
    "iscritti": 4,
    "canali": {
     "IT": [
-     294,
+     292,
      63
     ],
     "EN": [
@@ -529,16 +529,6 @@
    "uscito": "2026-12-28T18:31:01Z"
   },
   {
-   "id": "ETyKZP1whhY",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 44,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Battito Sotto il Pavimento",
-   "uscito": "2026-12-20T13:23:16Z"
-  },
-  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -547,6 +537,16 @@
    "commenti": 0,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
+  },
+  {
+   "id": "ETyKZP1whhY",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 42,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Battito Sotto il Pavimento",
+   "uscito": "2026-12-20T13:23:16Z"
   },
   {
    "id": "mgFXdZN-K9I",
