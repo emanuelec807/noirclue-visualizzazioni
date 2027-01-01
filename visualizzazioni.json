@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798829285095,
+ "aggiornato": 1798829428219,
  "totale": {
-  "shorts": 1719,
-  "lunghi": 400,
+  "shorts": 1718,
+  "lunghi": 401,
   "iscritti": 4
  },
  "canali": [
@@ -21,7 +21,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 69,
-   "lunghi": 35,
+   "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 419,
+   "shorts": 418,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,8 +338,8 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1719,
-   "lunghi": 400,
+   "shorts": 1718,
+   "lunghi": 401,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -348,7 +348,7 @@
     ],
     "EN": [
      69,
-     35
+     36
     ],
     "US": [
      110,
@@ -359,7 +359,7 @@
      9
     ],
     "DE": [
-     419,
+     418,
      35
     ],
     "FR": [
@@ -442,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 82,
+   "viste": 81,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -572,7 +572,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 33,
+   "viste": 32,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -639,6 +639,16 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 17,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
@@ -647,16 +657,6 @@
    "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "Q6mg1amDV9A",
@@ -941,6 +941,16 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "S0_Xx0FvcDk",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The White Meridian | Full Mystery Audiobook",
+   "uscito": "2026-12-30T01:00:02Z"
+  },
+  {
    "id": "qtVyE2zYQgQ",
    "canale": "US",
    "tipo": "lunghi",
@@ -969,16 +979,6 @@
    "commenti": 0,
    "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-22T14:30:04Z"
-  },
-  {
-   "id": "S0_Xx0FvcDk",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "The White Meridian | Full Mystery Audiobook",
-   "uscito": "2026-12-30T01:00:02Z"
   },
   {
    "id": "_d5UcMN49Is",
