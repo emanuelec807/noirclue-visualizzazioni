@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798802669384,
+ "aggiornato": 1798803588796,
  "totale": {
-  "shorts": 1693,
+  "shorts": 1692,
   "lunghi": 393,
   "iscritti": 4
  },
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 65,
+   "shorts": 64,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -338,7 +338,7 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1693,
+   "shorts": 1692,
    "lunghi": 393,
    "iscritti": 4,
    "canali": {
@@ -347,7 +347,7 @@
      63
     ],
     "EN": [
-     65,
+     64,
      35
     ],
     "US": [
@@ -719,16 +719,6 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -747,6 +737,16 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "LvUQyle7_Yg",
