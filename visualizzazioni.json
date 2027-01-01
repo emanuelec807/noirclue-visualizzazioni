@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798844244461,
+ "aggiornato": 1798845163073,
  "totale": {
-  "shorts": 1748,
+  "shorts": 1746,
   "lunghi": 405,
   "iscritti": 4
  },
@@ -9,8 +9,8 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 313,
-   "lunghi": 68,
+   "shorts": 311,
+   "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 487,
-   "lunghi": 9,
+   "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -375,6 +375,46 @@
      64
     ]
    }
+  },
+  {
+   "giorno": "2027-01-02",
+   "shorts": 1746,
+   "lunghi": 405,
+   "iscritti": 4,
+   "canali": {
+    "IT": [
+     311,
+     67
+    ],
+    "EN": [
+     69,
+     36
+    ],
+    "US": [
+     111,
+     12
+    ],
+    "ES": [
+     487,
+     10
+    ],
+    "DE": [
+     431,
+     37
+    ],
+    "FR": [
+     280,
+     112
+    ],
+    "BR": [
+     53,
+     67
+    ],
+    "HI": [
+     4,
+     64
+    ]
+   }
   }
  ],
  "video": [
@@ -452,7 +492,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 74,
+   "viste": 73,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -609,16 +649,6 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 19,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
@@ -647,6 +677,16 @@
    "commenti": 0,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
+  },
+  {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 18,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -742,7 +782,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 11,
+   "viste": 10,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
@@ -864,7 +904,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 11,
+   "viste": 10,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
@@ -894,7 +934,7 @@
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
-   "viste": 5,
+   "viste": 6,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
@@ -1029,6 +1069,16 @@
    "commenti": 0,
    "titolo": "The Marrow Timber | Full Mystery Audiobook",
    "uscito": "2026-12-23T01:00:02Z"
+  },
+  {
+   "id": "WYGqYxXbCAs",
+   "canale": "BR",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "A Quarta Lâmpada | Audiolivro de Mistério Completo",
+   "uscito": "2027-01-01T23:00:22Z"
   },
   {
    "id": "WgYff0n2r7o",
