@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798768837122,
+ "aggiornato": 1798769755568,
  "totale": {
-  "shorts": 1644,
+  "shorts": 1648,
   "lunghi": 376,
   "iscritti": 4
  },
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 287,
-   "lunghi": 54,
+   "lunghi": 53,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 106,
+   "shorts": 107,
    "lunghi": 10,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 261,
-   "lunghi": 105,
+   "shorts": 263,
+   "lunghi": 106,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 52,
+   "shorts": 53,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -338,20 +338,20 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1644,
+   "shorts": 1648,
    "lunghi": 376,
    "iscritti": 4,
    "canali": {
     "IT": [
      287,
-     54
+     53
     ],
     "EN": [
      53,
      35
     ],
     "US": [
-     106,
+     107,
      10
     ],
     "ES": [
@@ -363,11 +363,11 @@
      35
     ],
     "FR": [
-     261,
-     105
+     263,
+     106
     ],
     "BR": [
-     52,
+     53,
      67
     ],
     "HI": [
@@ -422,7 +422,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 89,
+   "viste": 90,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 52,
+   "viste": 51,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 27,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -597,6 +597,16 @@
    "commenti": 0,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
+  },
+  {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 18,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -629,16 +639,6 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -659,6 +659,16 @@
    "uscito": "2026-12-31T18:30:37Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -667,16 +677,6 @@
    "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 13,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "UiOYeGdpJJ4",
@@ -709,6 +709,16 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -717,26 +727,6 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 10,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 9,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "LvUQyle7_Yg",
@@ -749,6 +739,16 @@
    "uscito": "2026-12-30T18:30:38Z"
   },
   {
+   "id": "oU7ecGC5yFw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -759,6 +759,16 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 8,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "HSjAmd8bELo",
    "canale": "US",
    "tipo": "lunghi",
@@ -767,16 +777,6 @@
    "commenti": 0,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
   }
  ],
  "lunghi_tutti": [
@@ -784,7 +784,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 89,
+   "viste": 90,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -824,7 +824,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 27,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
