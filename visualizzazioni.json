@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798765133725,
+ "aggiornato": 1798766064072,
  "totale": {
-  "shorts": 1616,
-  "lunghi": 374,
+  "shorts": 1613,
+  "lunghi": 373,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 279,
-   "lunghi": 53,
+   "shorts": 275,
+   "lunghi": 52,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 104,
+   "shorts": 106,
    "lunghi": 10,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 479,
+   "shorts": 478,
    "lunghi": 7,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 255,
+   "shorts": 256,
    "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 53,
+   "shorts": 52,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -338,24 +338,24 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1616,
-   "lunghi": 374,
+   "shorts": 1613,
+   "lunghi": 373,
    "iscritti": 4,
    "canali": {
     "IT": [
-     279,
-     53
+     275,
+     52
     ],
     "EN": [
      53,
      35
     ],
     "US": [
-     104,
+     106,
      10
     ],
     "ES": [
-     479,
+     478,
      7
     ],
     "DE": [
@@ -363,11 +363,11 @@
      35
     ],
     "FR": [
-     255,
+     256,
      104
     ],
     "BR": [
-     53,
+     52,
      67
     ],
     "HI": [
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 325,
+   "viste": 324,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -452,7 +452,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 73,
+   "viste": 72,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 50,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -519,6 +519,16 @@
    "uscito": "2026-12-27T18:30:07Z"
   },
   {
+   "id": "rxXZPpQy_YM",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 45,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
+   "uscito": "2026-12-28T18:31:01Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -529,20 +539,10 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "rxXZPpQy_YM",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 44,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermée vivante sous le plancher de la taverne | Mystère victorien",
-   "uscito": "2026-12-28T18:31:01Z"
-  },
-  {
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 41,
+   "viste": 40,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 25,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -649,16 +649,6 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -669,24 +659,34 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "UiOYeGdpJJ4",
-   "canale": "IT",
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
    "tipo": "shorts",
    "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Gli Alberi Che Cantano da Soli",
-   "uscito": "2026-12-23T18:30:35Z"
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "tKD-mrPkOp4",
    "canale": "US",
    "tipo": "shorts",
-   "viste": 11,
+   "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
    "uscito": "2026-12-30T00:30:27Z"
+  },
+  {
+   "id": "UiOYeGdpJJ4",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Gli Alberi Che Cantano da Soli",
+   "uscito": "2026-12-23T18:30:35Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -709,6 +709,16 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "LvUQyle7_Yg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Impronte nella Neve Artica",
+   "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -727,16 +737,6 @@
    "commenti": 0,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
-   "id": "LvUQyle7_Yg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Impronte nella Neve Artica",
-   "uscito": "2026-12-30T18:30:38Z"
   },
   {
    "id": "PnhAexbxusM",
@@ -824,7 +824,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 25,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
