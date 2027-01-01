@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798814662836,
+ "aggiornato": 1798815580782,
  "totale": {
-  "shorts": 1694,
-  "lunghi": 396,
+  "shorts": 1701,
+  "lunghi": 398,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 294,
-   "lunghi": 66,
+   "lunghi": 65,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 65,
+   "shorts": 69,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -32,7 +32,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 110,
-   "lunghi": 11,
+   "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -42,8 +42,8 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 485,
-   "lunghi": 9,
+   "shorts": 486,
+   "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 412,
+   "shorts": 413,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 271,
-   "lunghi": 109,
+   "shorts": 272,
+   "lunghi": 110,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -338,33 +338,33 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1694,
-   "lunghi": 396,
+   "shorts": 1701,
+   "lunghi": 398,
    "iscritti": 4,
    "canali": {
     "IT": [
      294,
-     66
+     65
     ],
     "EN": [
-     65,
+     69,
      35
     ],
     "US": [
      110,
-     11
+     12
     ],
     "ES": [
-     485,
-     9
+     486,
+     10
     ],
     "DE": [
-     412,
+     413,
      35
     ],
     "FR": [
-     271,
-     109
+     272,
+     110
     ],
     "BR": [
      53,
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 328,
+   "viste": 329,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -422,7 +422,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 93,
+   "viste": 94,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -552,7 +552,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 39,
+   "viste": 38,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -582,7 +582,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 26,
+   "viste": 27,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -649,6 +649,16 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 15,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -659,14 +669,14 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
    "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 1,
+   "viste": 15,
+   "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "PzrocbLxVS0",
@@ -719,16 +729,6 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -749,6 +749,16 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
@@ -767,16 +777,6 @@
    "commenti": 0,
    "titolo": "Fußspuren im Arktischen Schnee",
    "uscito": "2026-12-30T18:30:04Z"
-  },
-  {
-   "id": "oU7ecGC5yFw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 9,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Les Arbres qui chantent tous seuls",
-   "uscito": "2026-12-23T18:30:15Z"
   }
  ],
  "lunghi_tutti": [
@@ -784,7 +784,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 93,
+   "viste": 94,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -814,7 +814,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 39,
+   "viste": 38,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -871,6 +871,16 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -879,16 +889,6 @@
    "commenti": 0,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "cXuIpUgS18o",
@@ -911,6 +911,16 @@
    "uscito": "2026-12-29T19:00:25Z"
   },
   {
+   "id": "Ar3j21OZV7o",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 4,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
+   "uscito": "2026-12-25T19:00:31Z"
+  },
+  {
    "id": "NSepkdjJ97o",
    "canale": "DE",
    "tipo": "lunghi",
@@ -919,16 +929,6 @@
    "commenti": 0,
    "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
-   "id": "Ar3j21OZV7o",
-   "canale": "ES",
-   "tipo": "lunghi",
-   "viste": 3,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "El Abrigo Añil | Audiolibro de Misterio Completo",
-   "uscito": "2026-12-25T19:00:31Z"
   },
   {
    "id": "PD5AcHhHeV0",
