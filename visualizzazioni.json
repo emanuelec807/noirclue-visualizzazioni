@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798807280607,
+ "aggiornato": 1798808197432,
  "totale": {
-  "shorts": 1692,
-  "lunghi": 394,
+  "shorts": 1693,
+  "lunghi": 393,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 292,
+   "shorts": 294,
    "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -31,8 +31,8 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 110,
-   "lunghi": 12,
+   "shorts": 109,
+   "lunghi": 11,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1692,
-   "lunghi": 394,
+   "shorts": 1693,
+   "lunghi": 393,
    "iscritti": 4,
    "canali": {
     "IT": [
-     292,
+     294,
      63
     ],
     "EN": [
@@ -351,8 +351,8 @@
      35
     ],
     "US": [
-     110,
-     12
+     109,
+     11
     ],
     "ES": [
      485,
@@ -529,6 +529,16 @@
    "uscito": "2026-12-28T18:31:01Z"
   },
   {
+   "id": "ETyKZP1whhY",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 44,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Battito Sotto il Pavimento",
+   "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -537,16 +547,6 @@
    "commenti": 0,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
-  },
-  {
-   "id": "ETyKZP1whhY",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 42,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Battito Sotto il Pavimento",
-   "uscito": "2026-12-20T13:23:16Z"
   },
   {
    "id": "mgFXdZN-K9I",
@@ -689,16 +689,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "tKD-mrPkOp4",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
-   "uscito": "2026-12-30T00:30:27Z"
-  },
-  {
    "id": "UiOYeGdpJJ4",
    "canale": "IT",
    "tipo": "shorts",
@@ -707,6 +697,16 @@
    "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "tKD-mrPkOp4",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 13,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "No More Chalk Lines Between Them | Heron Key Ep. 4",
+   "uscito": "2026-12-30T00:30:27Z"
   },
   {
    "id": "zjsUdxghssg",
@@ -749,16 +749,6 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
@@ -777,6 +767,16 @@
    "commenti": 0,
    "titolo": "Fußspuren im Arktischen Schnee",
    "uscito": "2026-12-30T18:30:04Z"
+  },
+  {
+   "id": "oU7ecGC5yFw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Les Arbres qui chantent tous seuls",
+   "uscito": "2026-12-23T18:30:15Z"
   }
  ],
  "lunghi_tutti": [
@@ -871,16 +871,6 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -889,6 +879,16 @@
    "commenti": 0,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 8,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "cXuIpUgS18o",
