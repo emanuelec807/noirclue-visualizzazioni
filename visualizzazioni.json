@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798822048353,
+ "aggiornato": 1798822969124,
  "totale": {
-  "shorts": 1713,
-  "lunghi": 402,
+  "shorts": 1708,
+  "lunghi": 400,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 302,
+   "shorts": 301,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -21,7 +21,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 69,
-   "lunghi": 36,
+   "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 415,
+   "shorts": 413,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 274,
-   "lunghi": 111,
+   "shorts": 272,
+   "lunghi": 110,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -338,17 +338,17 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1713,
-   "lunghi": 402,
+   "shorts": 1708,
+   "lunghi": 400,
    "iscritti": 4,
    "canali": {
     "IT": [
-     302,
+     301,
      67
     ],
     "EN": [
      69,
-     36
+     35
     ],
     "US": [
      110,
@@ -359,12 +359,12 @@
      10
     ],
     "DE": [
-     415,
+     413,
      35
     ],
     "FR": [
-     274,
-     111
+     272,
+     110
     ],
     "BR": [
      53,
@@ -422,7 +422,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 95,
+   "viste": 94,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -442,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 82,
+   "viste": 81,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -569,16 +569,6 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
-   "id": "f6qvcN4rZ6M",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 29,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Erfroren in den Birken",
-   "uscito": "2026-12-31T18:30:37Z"
-  },
-  {
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
@@ -587,6 +577,16 @@
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
+  },
+  {
+   "id": "f6qvcN4rZ6M",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 27,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Erfroren in den Birken",
+   "uscito": "2026-12-31T18:30:37Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -639,10 +639,20 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "Q6mg1amDV9A",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
+   "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
    "id": "zjsUdxghssg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 17,
+   "viste": 16,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
@@ -652,21 +662,11 @@
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 16,
+   "viste": 15,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
    "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
-   "id": "Q6mg1amDV9A",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
-   "uscito": "2026-12-27T22:30:29Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -784,7 +784,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 95,
+   "viste": 94,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -941,16 +941,6 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
-   "id": "S0_Xx0FvcDk",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "The White Meridian | Full Mystery Audiobook",
-   "uscito": "2026-12-30T01:00:02Z"
-  },
-  {
    "id": "qtVyE2zYQgQ",
    "canale": "US",
    "tipo": "lunghi",
@@ -979,6 +969,16 @@
    "commenti": 0,
    "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-22T14:30:04Z"
+  },
+  {
+   "id": "S0_Xx0FvcDk",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The White Meridian | Full Mystery Audiobook",
+   "uscito": "2026-12-30T01:00:02Z"
   },
   {
    "id": "_d5UcMN49Is",
