@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798822969124,
+ "aggiornato": 1798824825870,
  "totale": {
-  "shorts": 1708,
+  "shorts": 1707,
   "lunghi": 400,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 301,
+   "shorts": 300,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1708,
+   "shorts": 1707,
    "lunghi": 400,
    "iscritti": 4,
    "canali": {
     "IT": [
-     301,
+     300,
      67
     ],
     "EN": [
@@ -522,7 +522,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 46,
+   "viste": 45,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
