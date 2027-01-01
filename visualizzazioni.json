@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798843326515,
+ "aggiornato": 1798844244461,
  "totale": {
-  "shorts": 1732,
-  "lunghi": 402,
+  "shorts": 1748,
+  "lunghi": 405,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 306,
-   "lunghi": 67,
+   "shorts": 313,
+   "lunghi": 68,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 486,
+   "shorts": 487,
    "lunghi": 9,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 419,
-   "lunghi": 35,
+   "shorts": 431,
+   "lunghi": 37,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 284,
+   "shorts": 280,
    "lunghi": 112,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -338,13 +338,13 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1732,
-   "lunghi": 402,
+   "shorts": 1748,
+   "lunghi": 405,
    "iscritti": 4,
    "canali": {
     "IT": [
-     306,
-     67
+     313,
+     68
     ],
     "EN": [
      69,
@@ -355,15 +355,15 @@
      12
     ],
     "ES": [
-     486,
+     487,
      9
     ],
     "DE": [
-     419,
-     35
+     431,
+     37
     ],
     "FR": [
-     284,
+     280,
      112
     ],
     "BR": [
@@ -392,7 +392,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 213,
+   "viste": 214,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -452,7 +452,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 73,
+   "viste": 74,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -549,6 +549,16 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
+   "id": "f6qvcN4rZ6M",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 41,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Erfroren in den Birken",
+   "uscito": "2026-12-31T18:30:37Z"
+  },
+  {
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
@@ -567,16 +577,6 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "f6qvcN4rZ6M",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 33,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Erfroren in den Birken",
-   "uscito": "2026-12-31T18:30:37Z"
   },
   {
    "id": "miYaixsGD-c",
@@ -609,6 +609,16 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 19,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
@@ -637,16 +647,6 @@
    "commenti": 0,
    "titolo": "You Crossed the Line, Rhys | Heron Key Ep. 2",
    "uscito": "2026-12-26T00:30:29Z"
-  },
-  {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 18,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -742,7 +742,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 11,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
@@ -759,6 +759,16 @@
    "uscito": "2026-12-30T18:30:38Z"
   },
   {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
+  },
+  {
    "id": "HSjAmd8bELo",
    "canale": "US",
    "tipo": "lunghi",
@@ -767,16 +777,6 @@
    "commenti": 0,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
   }
  ],
  "lunghi_tutti": [
@@ -864,11 +864,21 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 11,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "s_sB6XuwSoY",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-22T19:00:21Z"
   },
   {
    "id": "HSjAmd8bELo",
@@ -879,16 +889,6 @@
    "commenti": 0,
    "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
    "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
-   "id": "s_sB6XuwSoY",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-22T19:00:21Z"
   },
   {
    "id": "cXuIpUgS18o",
@@ -1001,6 +1001,16 @@
    "uscito": "2026-12-25T14:30:09Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 1,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "-MMeXpChfJY",
    "canale": "US",
    "tipo": "lunghi",
@@ -1079,16 +1089,6 @@
    "commenti": 0,
    "titolo": "La Cuarta Lámpara | Audiolibro de Misterio Completo",
    "uscito": "2027-01-01T19:00:13Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 0,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   }
  ]
 }
