@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798772533992,
+ "aggiornato": 1798773451180,
  "totale": {
-  "shorts": 1651,
+  "shorts": 1652,
   "lunghi": 377,
   "iscritti": 4
  },
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 52,
+   "shorts": 53,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -338,7 +338,7 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1651,
+   "shorts": 1652,
    "lunghi": 377,
    "iscritti": 4,
    "canali": {
@@ -367,7 +367,7 @@
      106
     ],
     "BR": [
-     52,
+     53,
      67
     ],
     "HI": [
@@ -659,6 +659,16 @@
    "uscito": "2026-12-31T18:30:37Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -667,16 +677,6 @@
    "commenti": 0,
    "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
    "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
-   "tipo": "shorts",
-   "viste": 13,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
   },
   {
    "id": "UiOYeGdpJJ4",
