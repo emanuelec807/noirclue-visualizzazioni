@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798766064072,
+ "aggiornato": 1798766999722,
  "totale": {
-  "shorts": 1613,
-  "lunghi": 373,
+  "shorts": 1631,
+  "lunghi": 375,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 275,
-   "lunghi": 52,
+   "shorts": 287,
+   "lunghi": 53,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 256,
-   "lunghi": 104,
+   "shorts": 261,
+   "lunghi": 105,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 52,
+   "shorts": 53,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -338,13 +338,13 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1613,
-   "lunghi": 373,
+   "shorts": 1631,
+   "lunghi": 375,
    "iscritti": 4,
    "canali": {
     "IT": [
-     275,
-     52
+     287,
+     53
     ],
     "EN": [
      53,
@@ -363,11 +363,11 @@
      35
     ],
     "FR": [
-     256,
-     104
+     261,
+     105
     ],
     "BR": [
-     52,
+     53,
      67
     ],
     "HI": [
@@ -422,7 +422,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 89,
+   "viste": 90,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -452,7 +452,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 72,
+   "viste": 73,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 50,
+   "viste": 51,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -542,7 +542,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 40,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 25,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -649,6 +649,16 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
+   "id": "PzrocbLxVS0",
+   "canale": "BR",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
+   "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
    "id": "dqCEvB1OIko",
    "canale": "EN",
    "tipo": "shorts",
@@ -659,14 +669,14 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "PzrocbLxVS0",
-   "canale": "BR",
+   "id": "UiOYeGdpJJ4",
+   "canale": "IT",
    "tipo": "shorts",
    "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
-   "uscito": "2026-12-28T22:30:33Z"
+   "titolo": "Gli Alberi Che Cantano da Soli",
+   "uscito": "2026-12-23T18:30:35Z"
   },
   {
    "id": "tKD-mrPkOp4",
@@ -679,16 +689,6 @@
    "uscito": "2026-12-30T00:30:27Z"
   },
   {
-   "id": "UiOYeGdpJJ4",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Gli Alberi Che Cantano da Soli",
-   "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -699,6 +699,16 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -707,6 +717,16 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "LvUQyle7_Yg",
@@ -757,26 +777,6 @@
    "commenti": 0,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
-  },
-  {
-   "id": "lCti3SisgLo",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
-   "uscito": "2026-12-27T00:30:16Z"
-  },
-  {
-   "id": "Xp65nqv25RQ",
-   "canale": "US",
-   "tipo": "shorts",
-   "viste": 5,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Claiming the Woodstove in a Turf War | Heron Key",
-   "uscito": "2026-12-25T00:30:27Z"
   }
  ],
  "lunghi_tutti": [
@@ -784,7 +784,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 89,
+   "viste": 90,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -824,7 +824,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 25,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
