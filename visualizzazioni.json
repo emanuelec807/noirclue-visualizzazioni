@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798800833546,
+ "aggiornato": 1798801751206,
  "totale": {
-  "shorts": 1690,
+  "shorts": 1692,
   "lunghi": 393,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 292,
+   "shorts": 294,
    "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 65,
+   "shorts": 64,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 484,
+   "shorts": 485,
    "lunghi": 9,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -338,16 +338,16 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1690,
+   "shorts": 1692,
    "lunghi": 393,
    "iscritti": 4,
    "canali": {
     "IT": [
-     292,
+     294,
      63
     ],
     "EN": [
-     65,
+     64,
      35
     ],
     "US": [
@@ -355,7 +355,7 @@
      11
     ],
     "ES": [
-     484,
+     485,
      9
     ],
     "DE": [
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 327,
+   "viste": 328,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -529,6 +529,16 @@
    "uscito": "2026-12-28T18:31:01Z"
   },
   {
+   "id": "ETyKZP1whhY",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 44,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Battito Sotto il Pavimento",
+   "uscito": "2026-12-20T13:23:16Z"
+  },
+  {
    "id": "WBUkets2qB4",
    "canale": "US",
    "tipo": "shorts",
@@ -537,16 +547,6 @@
    "commenti": 0,
    "titolo": "He Called It Physics. She Called It Seasoning.",
    "uscito": "2026-12-24T00:30:01Z"
-  },
-  {
-   "id": "ETyKZP1whhY",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 42,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Battito Sotto il Pavimento",
-   "uscito": "2026-12-20T13:23:16Z"
   },
   {
    "id": "mgFXdZN-K9I",
@@ -719,16 +719,6 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -747,6 +737,16 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "LvUQyle7_Yg",
