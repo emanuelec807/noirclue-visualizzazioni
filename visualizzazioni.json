@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798817427335,
+ "aggiornato": 1798818347025,
  "totale": {
-  "shorts": 1706,
-  "lunghi": 399,
+  "shorts": 1708,
+  "lunghi": 400,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 300,
+   "shorts": 302,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -21,7 +21,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 69,
-   "lunghi": 35,
+   "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -338,17 +338,17 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1706,
-   "lunghi": 399,
+   "shorts": 1708,
+   "lunghi": 400,
    "iscritti": 4,
    "canali": {
     "IT": [
-     300,
+     302,
      67
     ],
     "EN": [
      69,
-     35
+     36
     ],
     "US": [
      110,
@@ -522,7 +522,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 45,
+   "viste": 46,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -639,6 +639,16 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 17,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -647,16 +657,6 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "DQ0VbYvTR5g",
@@ -941,6 +941,16 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "S0_Xx0FvcDk",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The White Meridian | Full Mystery Audiobook",
+   "uscito": "2026-12-30T01:00:02Z"
+  },
+  {
    "id": "qtVyE2zYQgQ",
    "canale": "US",
    "tipo": "lunghi",
@@ -969,16 +979,6 @@
    "commenti": 0,
    "titolo": "मज्जा काष्ठ | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-22T14:30:04Z"
-  },
-  {
-   "id": "S0_Xx0FvcDk",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "The White Meridian | Full Mystery Audiobook",
-   "uscito": "2026-12-30T01:00:02Z"
   },
   {
    "id": "_d5UcMN49Is",
