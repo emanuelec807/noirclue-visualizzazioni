@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798766999722,
+ "aggiornato": 1798767918916,
  "totale": {
   "shorts": 1631,
   "lunghi": 375,
@@ -9,8 +9,8 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 287,
-   "lunghi": 53,
+   "shorts": 288,
+   "lunghi": 54,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 53,
+   "shorts": 54,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 478,
+   "shorts": 479,
    "lunghi": 7,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 389,
+   "shorts": 391,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 261,
-   "lunghi": 105,
+   "shorts": 256,
+   "lunghi": 104,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -343,11 +343,11 @@
    "iscritti": 4,
    "canali": {
     "IT": [
-     287,
-     53
+     288,
+     54
     ],
     "EN": [
-     53,
+     54,
      35
     ],
     "US": [
@@ -355,16 +355,16 @@
      10
     ],
     "ES": [
-     478,
+     479,
      7
     ],
     "DE": [
-     389,
+     391,
      35
     ],
     "FR": [
-     261,
-     105
+     256,
+     104
     ],
     "BR": [
      53,
@@ -382,7 +382,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 324,
+   "viste": 325,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -392,7 +392,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 212,
+   "viste": 213,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -422,7 +422,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 90,
+   "viste": 89,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -492,7 +492,7 @@
    "id": "1aBPODggLCk",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 51,
+   "viste": 52,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Sigillata Viva Sotto il Pavimento della Taverna | Mistero Vittoriano",
@@ -572,7 +572,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 27,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -719,16 +719,6 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 9,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
    "id": "LvUQyle7_Yg",
    "canale": "IT",
    "tipo": "shorts",
@@ -737,6 +727,16 @@
    "commenti": 0,
    "titolo": "Impronte nella Neve Artica",
    "uscito": "2026-12-30T18:30:38Z"
+  },
+  {
+   "id": "PnhAexbxusM",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 9,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Fußspuren im Arktischen Schnee",
+   "uscito": "2026-12-30T18:30:04Z"
   },
   {
    "id": "s_sB6XuwSoY",
@@ -759,16 +759,6 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "PnhAexbxusM",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 8,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Fußspuren im Arktischen Schnee",
-   "uscito": "2026-12-30T18:30:04Z"
-  },
-  {
    "id": "oU7ecGC5yFw",
    "canale": "FR",
    "tipo": "shorts",
@@ -777,6 +767,16 @@
    "commenti": 0,
    "titolo": "Les Arbres qui chantent tous seuls",
    "uscito": "2026-12-23T18:30:15Z"
+  },
+  {
+   "id": "lCti3SisgLo",
+   "canale": "US",
+   "tipo": "shorts",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sneaking Out Past Mr. Safety Code | Heron Key Ep. 3",
+   "uscito": "2026-12-27T00:30:16Z"
   }
  ],
  "lunghi_tutti": [
@@ -784,7 +784,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 90,
+   "viste": 89,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -824,7 +824,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 27,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
