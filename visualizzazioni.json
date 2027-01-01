@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798828510166,
+ "aggiornato": 1798829285095,
  "totale": {
-  "shorts": 1711,
+  "shorts": 1719,
   "lunghi": 400,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 303,
+   "shorts": 304,
    "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 414,
+   "shorts": 419,
    "lunghi": 35,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 272,
+   "shorts": 274,
    "lunghi": 111,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -338,12 +338,12 @@
   },
   {
    "giorno": "2027-01-01",
-   "shorts": 1711,
+   "shorts": 1719,
    "lunghi": 400,
    "iscritti": 4,
    "canali": {
     "IT": [
-     303,
+     304,
      67
     ],
     "EN": [
@@ -359,11 +359,11 @@
      9
     ],
     "DE": [
-     414,
+     419,
      35
     ],
     "FR": [
-     272,
+     274,
      111
     ],
     "BR": [
@@ -432,7 +432,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 91,
+   "viste": 92,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -442,7 +442,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 81,
+   "viste": 82,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -569,6 +569,16 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "f6qvcN4rZ6M",
+   "canale": "DE",
+   "tipo": "shorts",
+   "viste": 33,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Erfroren in den Birken",
+   "uscito": "2026-12-31T18:30:37Z"
+  },
+  {
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
@@ -577,16 +587,6 @@
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
-   "id": "f6qvcN4rZ6M",
-   "canale": "DE",
-   "tipo": "shorts",
-   "viste": 28,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Erfroren in den Birken",
-   "uscito": "2026-12-31T18:30:37Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -649,6 +649,16 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -657,16 +667,6 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "cnxXxXY-DX4",
