@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798888620235,
+ "aggiornato": 1798889557520,
  "totale": {
-  "shorts": 1827,
+  "shorts": 1830,
   "lunghi": 476,
   "iscritti": 5
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 331,
+   "shorts": 333,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 78,
+   "shorts": 77,
    "lunghi": 60,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 307,
+   "shorts": 309,
    "lunghi": 114,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1827,
+   "shorts": 1830,
    "lunghi": 476,
    "iscritti": 5,
    "canali": {
     "IT": [
-     331,
+     333,
      71
     ],
     "EN": [
-     78,
+     77,
      60
     ],
     "US": [
@@ -403,7 +403,7 @@
      70
     ],
     "FR": [
-     307,
+     309,
      114
     ],
     "BR": [
@@ -669,6 +669,16 @@
    "uscito": "2027-01-02T01:00:30Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 24,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -679,20 +689,10 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
    "id": "n1_C0_ZuSnQ",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Frozen in the Birches",
@@ -769,6 +769,16 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
+  },
+  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -797,16 +807,6 @@
    "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
-  },
-  {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 12,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
   },
   {
    "id": "tUCNJ0dG6y0",
