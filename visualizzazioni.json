@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798895074901,
+ "aggiornato": 1798895995398,
  "totale": {
-  "shorts": 1836,
-  "lunghi": 484,
+  "shorts": 1835,
+  "lunghi": 488,
   "iscritti": 5
  },
  "canali": [
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 79,
+   "shorts": 78,
    "lunghi": 60,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -32,7 +32,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 117,
-   "lunghi": 14,
+   "lunghi": 13,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 71,
+   "lunghi": 76,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,8 +378,8 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1836,
-   "lunghi": 484,
+   "shorts": 1835,
+   "lunghi": 488,
    "iscritti": 5,
    "canali": {
     "IT": [
@@ -387,12 +387,12 @@
      72
     ],
     "EN": [
-     79,
+     78,
      60
     ],
     "US": [
      117,
-     14
+     13
     ],
     "ES": [
      495,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     71
+     76
     ]
    }
   }
@@ -809,14 +809,14 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
    "tipo": "lunghi",
    "viste": 12,
-   "mi_piace": 1,
+   "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
   }
  ],
  "lunghi_tutti": [
@@ -911,6 +911,16 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -931,16 +941,6 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 10,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -951,14 +951,14 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
+   "id": "HSjAmd8bELo",
+   "canale": "US",
    "tipo": "lunghi",
-   "viste": 7,
+   "viste": 9,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "cXuIpUgS18o",
