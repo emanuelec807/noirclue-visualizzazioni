@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798894157070,
+ "aggiornato": 1798895074901,
  "totale": {
-  "shorts": 1830,
-  "lunghi": 482,
+  "shorts": 1836,
+  "lunghi": 484,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 331,
-   "lunghi": 71,
+   "shorts": 336,
+   "lunghi": 72,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -32,7 +32,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 117,
-   "lunghi": 13,
+   "lunghi": 14,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 441,
+   "shorts": 440,
    "lunghi": 74,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 307,
+   "shorts": 309,
    "lunghi": 114,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -378,13 +378,13 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1830,
-   "lunghi": 482,
+   "shorts": 1836,
+   "lunghi": 484,
    "iscritti": 5,
    "canali": {
     "IT": [
-     331,
-     71
+     336,
+     72
     ],
     "EN": [
      79,
@@ -392,18 +392,18 @@
     ],
     "US": [
      117,
-     13
+     14
     ],
     "ES": [
      495,
      12
     ],
     "DE": [
-     441,
+     440,
      74
     ],
     "FR": [
-     307,
+     309,
      114
     ],
     "BR": [
@@ -492,7 +492,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 75,
+   "viste": 76,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -602,7 +602,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 42,
+   "viste": 43,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -672,7 +672,7 @@
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 23,
+   "viste": 24,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
@@ -729,6 +729,26 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
+  },
+  {
+   "id": "OaCPraPPizw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermé dans la Chambre Noire",
+   "uscito": "2027-01-01T18:30:14Z"
+  },
+  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -737,16 +757,6 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "OaCPraPPizw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermé dans la Chambre Noire",
-   "uscito": "2027-01-01T18:30:14Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -799,16 +809,6 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 12,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -854,7 +854,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 42,
+   "viste": 43,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -931,6 +931,16 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
+   "id": "HSjAmd8bELo",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
+  },
+  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -939,16 +949,6 @@
    "commenti": 0,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "XcbHCedYUi0",
