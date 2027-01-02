@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798884923809,
+ "aggiornato": 1798885849732,
  "totale": {
-  "shorts": 1825,
-  "lunghi": 446,
+  "shorts": 1824,
+  "lunghi": 451,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 331,
+   "shorts": 329,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -32,7 +32,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 117,
-   "lunghi": 12,
+   "lunghi": 13,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 495,
-   "lunghi": 12,
+   "lunghi": 11,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 439,
-   "lunghi": 67,
+   "shorts": 440,
+   "lunghi": 69,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 67,
+   "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,12 +378,12 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1825,
-   "lunghi": 446,
+   "shorts": 1824,
+   "lunghi": 451,
    "iscritti": 5,
    "canali": {
     "IT": [
-     331,
+     329,
      71
     ],
     "EN": [
@@ -392,15 +392,15 @@
     ],
     "US": [
      117,
-     12
+     13
     ],
     "ES": [
      495,
-     12
+     11
     ],
     "DE": [
-     439,
-     67
+     440,
+     69
     ],
     "FR": [
      306,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     67
+     70
     ]
    }
   }
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 95,
+   "viste": 94,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -562,7 +562,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 47,
+   "viste": 46,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -619,6 +619,16 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 31,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
@@ -627,16 +637,6 @@
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 29,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "oDBbU_gkNDc",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 29,
+   "viste": 31,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -941,10 +941,20 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 6,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
-   "viste": 7,
+   "viste": 6,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
@@ -991,14 +1001,14 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
+   "id": "qtVyE2zYQgQ",
+   "canale": "US",
    "tipo": "lunghi",
    "viste": 3,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
+   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
+   "uscito": "2026-12-31T01:00:34Z"
   },
   {
    "id": "S0_Xx0FvcDk",
@@ -1009,16 +1019,6 @@
    "commenti": 0,
    "titolo": "The White Meridian | Full Mystery Audiobook",
    "uscito": "2026-12-30T01:00:02Z"
-  },
-  {
-   "id": "qtVyE2zYQgQ",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
-   "uscito": "2026-12-31T01:00:34Z"
   },
   {
    "id": "2iLSzDppXc4",
