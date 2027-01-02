@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798885849732,
+ "aggiornato": 1798886767375,
  "totale": {
-  "shorts": 1824,
-  "lunghi": 451,
+  "shorts": 1827,
+  "lunghi": 456,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 329,
+   "shorts": 331,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -21,7 +21,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 78,
-   "lunghi": 36,
+   "lunghi": 39,
    "iscritti": 1,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -43,7 +43,7 @@
    "sigla": "ES",
    "nome": "Spagnolo",
    "shorts": 495,
-   "lunghi": 11,
+   "lunghi": 12,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 306,
+   "shorts": 307,
    "lunghi": 114,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 70,
+   "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,17 +378,17 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1824,
-   "lunghi": 451,
+   "shorts": 1827,
+   "lunghi": 456,
    "iscritti": 5,
    "canali": {
     "IT": [
-     329,
+     331,
      71
     ],
     "EN": [
      78,
-     36
+     39
     ],
     "US": [
      117,
@@ -396,14 +396,14 @@
     ],
     "ES": [
      495,
-     11
+     12
     ],
     "DE": [
      440,
      69
     ],
     "FR": [
-     306,
+     307,
      114
     ],
     "BR": [
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     70
+     71
     ]
    }
   }
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 94,
+   "viste": 95,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -562,7 +562,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 46,
+   "viste": 47,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -659,6 +659,16 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 23,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -667,16 +677,6 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -944,7 +944,7 @@
    "id": "XcbHCedYUi0",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 6,
+   "viste": 7,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
@@ -954,7 +954,7 @@
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
-   "viste": 6,
+   "viste": 7,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
@@ -979,6 +979,16 @@
    "commenti": 0,
    "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
    "uscito": "2026-12-29T19:00:25Z"
+  },
+  {
+   "id": "ALC8w5p5klY",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The Fourth Lamp | Full Mystery Audiobook",
+   "uscito": "2027-01-02T01:00:30Z"
   },
   {
    "id": "Ar3j21OZV7o",
@@ -1079,16 +1089,6 @@
    "commenti": 0,
    "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
    "uscito": "2026-12-22T01:00:29Z"
-  },
-  {
-   "id": "ALC8w5p5klY",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 0,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "The Fourth Lamp | Full Mystery Audiobook",
-   "uscito": "2027-01-02T01:00:30Z"
   },
   {
    "id": "Fv_MCAUmjys",
