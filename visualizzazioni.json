@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798886767375,
+ "aggiornato": 1798887689628,
  "totale": {
   "shorts": 1827,
-  "lunghi": 456,
+  "lunghi": 452,
   "iscritti": 5
  },
  "canali": [
@@ -21,7 +21,7 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 78,
-   "lunghi": 39,
+   "lunghi": 36,
    "iscritti": 1,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 71,
+   "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -379,7 +379,7 @@
   {
    "giorno": "2027-01-02",
    "shorts": 1827,
-   "lunghi": 456,
+   "lunghi": 452,
    "iscritti": 5,
    "canali": {
     "IT": [
@@ -388,7 +388,7 @@
     ],
     "EN": [
      78,
-     39
+     36
     ],
     "US": [
      117,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     71
+     70
     ]
    }
   }
@@ -941,16 +941,6 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 7,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
-  },
-  {
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
@@ -959,6 +949,16 @@
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
+  },
+  {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 6,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "NSepkdjJ97o",
@@ -979,16 +979,6 @@
    "commenti": 0,
    "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
    "uscito": "2026-12-29T19:00:25Z"
-  },
-  {
-   "id": "ALC8w5p5klY",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 3,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "The Fourth Lamp | Full Mystery Audiobook",
-   "uscito": "2027-01-02T01:00:30Z"
   },
   {
    "id": "Ar3j21OZV7o",
@@ -1089,6 +1079,16 @@
    "commenti": 0,
    "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
    "uscito": "2026-12-22T01:00:29Z"
+  },
+  {
+   "id": "ALC8w5p5klY",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The Fourth Lamp | Full Mystery Audiobook",
+   "uscito": "2027-01-02T01:00:30Z"
   },
   {
    "id": "Fv_MCAUmjys",
