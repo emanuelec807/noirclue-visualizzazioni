@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798876625938,
+ "aggiornato": 1798877541462,
  "totale": {
-  "shorts": 1818,
-  "lunghi": 441,
+  "shorts": 1820,
+  "lunghi": 440,
   "iscritti": 4
  },
  "canali": [
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 76,
+   "shorts": 77,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,8 +42,8 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 494,
-   "lunghi": 11,
+   "shorts": 495,
+   "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -378,8 +378,8 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1818,
-   "lunghi": 441,
+   "shorts": 1820,
+   "lunghi": 440,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -387,7 +387,7 @@
      71
     ],
     "EN": [
-     76,
+     77,
      36
     ],
     "US": [
@@ -395,8 +395,8 @@
      12
     ],
     "ES": [
-     494,
-     11
+     495,
+     10
     ],
     "DE": [
      438,
@@ -422,7 +422,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 330,
+   "viste": 331,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -682,7 +682,7 @@
    "id": "n1_C0_ZuSnQ",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 20,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Frozen in the Birches",
@@ -1061,16 +1061,6 @@
    "uscito": "2026-12-25T14:30:09Z"
   },
   {
-   "id": "sta8p3FGVDY",
-   "canale": "ES",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "La Cuarta Lámpara | Audiolibro de Misterio Completo",
-   "uscito": "2027-01-01T19:00:13Z"
-  },
-  {
    "id": "-MMeXpChfJY",
    "canale": "US",
    "tipo": "lunghi",
@@ -1149,6 +1139,16 @@
    "commenti": 0,
    "titolo": "O Meridiano Branco | Audiolivro de Mistério Completo",
    "uscito": "2026-12-29T23:00:34Z"
+  },
+  {
+   "id": "sta8p3FGVDY",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "La Cuarta Lámpara | Audiolibro de Misterio Completo",
+   "uscito": "2027-01-01T19:00:13Z"
   },
   {
    "id": "uZjFr1QqDMQ",
