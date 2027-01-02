@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798895995398,
+ "aggiornato": 1798896913746,
  "totale": {
-  "shorts": 1835,
-  "lunghi": 488,
+  "shorts": 1834,
+  "lunghi": 484,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 336,
-   "lunghi": 72,
+   "shorts": 333,
+   "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 78,
+   "shorts": 81,
    "lunghi": 60,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 440,
-   "lunghi": 74,
+   "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 56,
+   "shorts": 55,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 76,
+   "lunghi": 77,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1835,
-   "lunghi": 488,
+   "shorts": 1834,
+   "lunghi": 484,
    "iscritti": 5,
    "canali": {
     "IT": [
-     336,
-     72
+     333,
+     71
     ],
     "EN": [
-     78,
+     81,
      60
     ],
     "US": [
@@ -400,19 +400,19 @@
     ],
     "DE": [
      440,
-     74
+     70
     ],
     "FR": [
      309,
      114
     ],
     "BR": [
-     56,
+     55,
      67
     ],
     "HI": [
      4,
-     76
+     77
     ]
    }
   }
@@ -492,7 +492,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 75,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -602,21 +602,11 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 43,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
    "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 36,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -627,6 +617,16 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 32,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "miYaixsGD-c",
@@ -679,6 +679,16 @@
    "uscito": "2026-12-31T18:30:06Z"
   },
   {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 24,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -687,16 +697,6 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -727,16 +727,6 @@
    "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
    "uscito": "2026-12-25T19:00:12Z"
-  },
-  {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
   },
   {
    "id": "OaCPraPPizw",
@@ -779,6 +769,16 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
+  },
+  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -812,7 +812,7 @@
    "id": "XcbHCedYUi0",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 12,
+   "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
@@ -854,21 +854,11 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 43,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
    "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 36,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -879,6 +869,16 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 32,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "ALC8w5p5klY",
@@ -914,7 +914,7 @@
    "id": "XcbHCedYUi0",
    "canale": "HI",
    "tipo": "lunghi",
-   "viste": 12,
+   "viste": 13,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
