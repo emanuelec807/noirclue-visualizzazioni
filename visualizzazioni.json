@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798883076114,
+ "aggiornato": 1798884007388,
  "totale": {
-  "shorts": 1822,
+  "shorts": 1823,
   "lunghi": 447,
   "iscritti": 5
  },
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 78,
+   "shorts": 77,
    "lunghi": 36,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 438,
+   "shorts": 440,
    "lunghi": 69,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -378,7 +378,7 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1822,
+   "shorts": 1823,
    "lunghi": 447,
    "iscritti": 5,
    "canali": {
@@ -387,7 +387,7 @@
      71
     ],
     "EN": [
-     78,
+     77,
      36
     ],
     "US": [
@@ -399,7 +399,7 @@
      11
     ],
     "DE": [
-     438,
+     440,
      69
     ],
     "FR": [
@@ -432,7 +432,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 214,
+   "viste": 215,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -682,7 +682,7 @@
    "id": "n1_C0_ZuSnQ",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Frozen in the Birches",
