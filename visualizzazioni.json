@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798881238564,
+ "aggiornato": 1798882155568,
  "totale": {
-  "shorts": 1824,
-  "lunghi": 446,
-  "iscritti": 4
+  "shorts": 1827,
+  "lunghi": 452,
+  "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 330,
+   "shorts": 331,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -21,8 +21,8 @@
    "sigla": "EN",
    "nome": "Inglese",
    "shorts": 78,
-   "lunghi": 36,
-   "iscritti": 0,
+   "lunghi": 39,
+   "iscritti": 1,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
    "commenti_shorts": 0,
@@ -32,7 +32,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 117,
-   "lunghi": 12,
+   "lunghi": 13,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 438,
-   "lunghi": 66,
+   "shorts": 440,
+   "lunghi": 69,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 68,
+   "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,29 +378,29 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1824,
-   "lunghi": 446,
-   "iscritti": 4,
+   "shorts": 1827,
+   "lunghi": 452,
+   "iscritti": 5,
    "canali": {
     "IT": [
-     330,
+     331,
      71
     ],
     "EN": [
      78,
-     36
+     39
     ],
     "US": [
      117,
-     12
+     13
     ],
     "ES": [
      495,
      12
     ],
     "DE": [
-     438,
-     66
+     440,
+     69
     ],
     "FR": [
      307,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     68
+     67
     ]
    }
   }
@@ -432,7 +432,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 214,
+   "viste": 215,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 94,
+   "viste": 95,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -619,6 +619,16 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 31,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "miYaixsGD-c",
    "canale": "EN",
    "tipo": "shorts",
@@ -627,16 +637,6 @@
    "commenti": 0,
    "titolo": "Sealed Alive Beneath the Tavern Floor | Victorian Mystery",
    "uscito": "2026-12-29T00:30:05Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 28,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "oDBbU_gkNDc",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 28,
+   "viste": 31,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -971,14 +971,14 @@
    "uscito": "2026-12-29T19:00:25Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
+   "id": "ALC8w5p5klY",
+   "canale": "EN",
    "tipo": "lunghi",
-   "viste": 4,
+   "viste": 3,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
+   "titolo": "The Fourth Lamp | Full Mystery Audiobook",
+   "uscito": "2027-01-02T01:00:30Z"
   },
   {
    "id": "Ar3j21OZV7o",
@@ -1001,6 +1001,26 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
+   "id": "qtVyE2zYQgQ",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
+   "uscito": "2026-12-31T01:00:34Z"
+  },
+  {
    "id": "S0_Xx0FvcDk",
    "canale": "EN",
    "tipo": "lunghi",
@@ -1009,16 +1029,6 @@
    "commenti": 0,
    "titolo": "The White Meridian | Full Mystery Audiobook",
    "uscito": "2026-12-30T01:00:02Z"
-  },
-  {
-   "id": "qtVyE2zYQgQ",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
-   "uscito": "2026-12-31T01:00:34Z"
   },
   {
    "id": "2iLSzDppXc4",
@@ -1079,16 +1089,6 @@
    "commenti": 0,
    "titolo": "Stranded with the Enemy: A Stormy Romance Begins | The Keepers of Heron Key Ep.1",
    "uscito": "2026-12-22T01:00:29Z"
-  },
-  {
-   "id": "ALC8w5p5klY",
-   "canale": "EN",
-   "tipo": "lunghi",
-   "viste": 0,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "The Fourth Lamp | Full Mystery Audiobook",
-   "uscito": "2027-01-02T01:00:30Z"
   },
   {
    "id": "Fv_MCAUmjys",
