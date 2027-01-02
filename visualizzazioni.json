@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798856238757,
+ "aggiornato": 1798857177440,
  "totale": {
-  "shorts": 1773,
+  "shorts": 1780,
   "lunghi": 411,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 318,
+   "shorts": 322,
    "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 75,
+   "shorts": 73,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 488,
+   "shorts": 489,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,7 +53,7 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 432,
+   "shorts": 435,
    "lunghi": 37,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 54,
+   "shorts": 55,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1773,
+   "shorts": 1780,
    "lunghi": 411,
    "iscritti": 4,
    "canali": {
     "IT": [
-     318,
+     322,
      70
     ],
     "EN": [
-     75,
+     73,
      36
     ],
     "US": [
@@ -395,11 +395,11 @@
      12
     ],
     "ES": [
-     488,
+     489,
      10
     ],
     "DE": [
-     432,
+     435,
      37
     ],
     "FR": [
@@ -407,7 +407,7 @@
      113
     ],
     "BR": [
-     54,
+     55,
      67
     ],
     "HI": [
@@ -669,16 +669,6 @@
    "uscito": "2026-12-31T18:30:06Z"
   },
   {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 20,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
-  },
-  {
    "id": "GlG5ssPBQbc",
    "canale": "BR",
    "tipo": "shorts",
@@ -687,6 +677,16 @@
    "commenti": 0,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
+  },
+  {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 18,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -779,6 +779,16 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
+  },
+  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -807,16 +817,6 @@
    "commenti": 0,
    "titolo": "Das Markholz | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-22T19:00:21Z"
-  },
-  {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 9,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
   }
  ],
  "lunghi_tutti": [
