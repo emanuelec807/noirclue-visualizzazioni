@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798868299992,
+ "aggiornato": 1798869233032,
  "totale": {
-  "shorts": 1809,
-  "lunghi": 440,
+  "shorts": 1812,
+  "lunghi": 443,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 328,
+   "shorts": 327,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 114,
+   "shorts": 116,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 436,
-   "lunghi": 63,
+   "shorts": 438,
+   "lunghi": 66,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,12 +378,12 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1809,
-   "lunghi": 440,
+   "shorts": 1812,
+   "lunghi": 443,
    "iscritti": 4,
    "canali": {
     "IT": [
-     328,
+     327,
      71
     ],
     "EN": [
@@ -391,7 +391,7 @@
      36
     ],
     "US": [
-     114,
+     116,
      12
     ],
     "ES": [
@@ -399,8 +399,8 @@
      10
     ],
     "DE": [
-     436,
-     63
+     438,
+     66
     ],
     "FR": [
      306,
@@ -629,6 +629,16 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 28,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -639,24 +649,24 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 26,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
-  },
-  {
    "id": "zjsUdxghssg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 26,
+   "viste": 25,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
    "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 23,
+   "mi_piace": 0,
+   "commenti": 1,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "DQ0VbYvTR5g",
@@ -667,16 +677,6 @@
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
    "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 22,
-   "mi_piace": 0,
-   "commenti": 1,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 28,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -884,7 +884,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 22,
+   "viste": 23,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
