@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798861801627,
+ "aggiornato": 1798862720433,
  "totale": {
-  "shorts": 1795,
-  "lunghi": 434,
+  "shorts": 1806,
+  "lunghi": 435,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 322,
+   "shorts": 327,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 113,
+   "shorts": 112,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 489,
+   "shorts": 490,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 435,
-   "lunghi": 58,
+   "shorts": 437,
+   "lunghi": 60,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 301,
+   "shorts": 305,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 67,
+   "lunghi": 66,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,12 +378,12 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1795,
-   "lunghi": 434,
+   "shorts": 1806,
+   "lunghi": 435,
    "iscritti": 4,
    "canali": {
     "IT": [
-     322,
+     327,
      71
     ],
     "EN": [
@@ -391,19 +391,19 @@
      36
     ],
     "US": [
-     113,
+     112,
      12
     ],
     "ES": [
-     489,
+     490,
      10
     ],
     "DE": [
-     435,
-     58
+     437,
+     60
     ],
     "FR": [
-     301,
+     305,
      113
     ],
     "BR": [
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     67
+     66
     ]
    }
   }
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 92,
+   "viste": 94,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -592,7 +592,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 42,
+   "viste": 43,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -629,6 +629,36 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 26,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 25,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 23,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
@@ -647,36 +677,6 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 21,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -871,6 +871,16 @@
    "uscito": "2026-12-26T01:00:34Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 23,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -879,16 +889,6 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 21,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "vOOlZzV-iXQ",
@@ -991,16 +991,6 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 3,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
-  },
-  {
    "id": "S0_Xx0FvcDk",
    "canale": "EN",
    "tipo": "lunghi",
@@ -1009,6 +999,16 @@
    "commenti": 0,
    "titolo": "The White Meridian | Full Mystery Audiobook",
    "uscito": "2026-12-30T01:00:02Z"
+  },
+  {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "qtVyE2zYQgQ",
