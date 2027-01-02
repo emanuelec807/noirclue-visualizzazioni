@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798862720433,
+ "aggiornato": 1798863639966,
  "totale": {
-  "shorts": 1806,
+  "shorts": 1797,
   "lunghi": 435,
   "iscritti": 4
  },
@@ -9,8 +9,8 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 327,
-   "lunghi": 71,
+   "shorts": 322,
+   "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 490,
+   "shorts": 489,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 305,
+   "shorts": 302,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 66,
+   "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,13 +378,13 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1806,
+   "shorts": 1797,
    "lunghi": 435,
    "iscritti": 4,
    "canali": {
     "IT": [
-     327,
-     71
+     322,
+     70
     ],
     "EN": [
      76,
@@ -395,7 +395,7 @@
      12
     ],
     "ES": [
-     490,
+     489,
      10
     ],
     "DE": [
@@ -403,7 +403,7 @@
      60
     ],
     "FR": [
-     305,
+     302,
      113
     ],
     "BR": [
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     66
+     67
     ]
    }
   }
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 94,
+   "viste": 93,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -522,7 +522,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 55,
+   "viste": 54,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
@@ -602,7 +602,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 42,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -639,16 +639,6 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 25,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
@@ -677,6 +667,16 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 21,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -749,16 +749,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "OaCPraPPizw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermé dans la Chambre Noire",
-   "uscito": "2027-01-01T18:30:14Z"
-  },
-  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -787,6 +777,16 @@
    "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "OaCPraPPizw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermé dans la Chambre Noire",
+   "uscito": "2027-01-01T18:30:14Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -854,7 +854,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 42,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -991,6 +991,16 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "S0_Xx0FvcDk",
    "canale": "EN",
    "tipo": "lunghi",
@@ -999,16 +1009,6 @@
    "commenti": 0,
    "titolo": "The White Meridian | Full Mystery Audiobook",
    "uscito": "2026-12-30T01:00:02Z"
-  },
-  {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "qtVyE2zYQgQ",
