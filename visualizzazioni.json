@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798854368314,
+ "aggiornato": 1798855303288,
  "totale": {
-  "shorts": 1760,
-  "lunghi": 410,
+  "shorts": 1768,
+  "lunghi": 409,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 316,
+   "shorts": 317,
    "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 71,
+   "shorts": 75,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 284,
-   "lunghi": 112,
+   "shorts": 287,
+   "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 66,
+   "lunghi": 64,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1760,
-   "lunghi": 410,
+   "shorts": 1768,
+   "lunghi": 409,
    "iscritti": 4,
    "canali": {
     "IT": [
-     316,
+     317,
      70
     ],
     "EN": [
-     71,
+     75,
      36
     ],
     "US": [
@@ -403,8 +403,8 @@
      37
     ],
     "FR": [
-     284,
-     112
+     287,
+     113
     ],
     "BR": [
      54,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     66
+     64
     ]
    }
   }
@@ -462,7 +462,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 95,
+   "viste": 96,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 92,
+   "viste": 93,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -642,7 +642,7 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
@@ -662,11 +662,21 @@
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 18,
+   "viste": 20,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
    "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 20,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -707,16 +717,6 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
-  },
-  {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -824,7 +824,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 95,
+   "viste": 96,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -991,16 +991,6 @@
    "uscito": "2026-12-30T01:00:02Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
-  },
-  {
    "id": "qtVyE2zYQgQ",
    "canale": "US",
    "tipo": "lunghi",
@@ -1109,6 +1099,16 @@
    "commenti": 0,
    "titolo": "La Quatrième Lampe | Livre Audio Policier Complet",
    "uscito": "2027-01-01T19:00:24Z"
+  },
+  {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "Yd_5GKsAIY4",
