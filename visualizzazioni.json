@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798879374014,
+ "aggiornato": 1798880313674,
  "totale": {
-  "shorts": 1822,
-  "lunghi": 445,
+  "shorts": 1820,
+  "lunghi": 442,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 330,
+   "shorts": 329,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 77,
+   "shorts": 76,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 438,
-   "lunghi": 66,
+   "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1822,
-   "lunghi": 445,
+   "shorts": 1820,
+   "lunghi": 442,
    "iscritti": 4,
    "canali": {
     "IT": [
-     330,
+     329,
      71
     ],
     "EN": [
-     77,
+     76,
      36
     ],
     "US": [
@@ -400,7 +400,7 @@
     ],
     "DE": [
      438,
-     66
+     63
     ],
     "FR": [
      306,
@@ -562,7 +562,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 47,
+   "viste": 46,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -629,16 +629,6 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 29,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
-  },
-  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -647,6 +637,16 @@
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 26,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "zjsUdxghssg",
@@ -682,7 +682,7 @@
    "id": "n1_C0_ZuSnQ",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 21,
+   "viste": 20,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Frozen in the Birches",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 29,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
