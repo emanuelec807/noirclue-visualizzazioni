@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798896913746,
+ "aggiornato": 1798897832561,
  "totale": {
-  "shorts": 1834,
-  "lunghi": 484,
+  "shorts": 1836,
+  "lunghi": 493,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 333,
-   "lunghi": 71,
+   "shorts": 331,
+   "lunghi": 72,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 81,
+   "shorts": 82,
    "lunghi": 60,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 440,
-   "lunghi": 70,
+   "shorts": 443,
+   "lunghi": 78,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1834,
-   "lunghi": 484,
+   "shorts": 1836,
+   "lunghi": 493,
    "iscritti": 5,
    "canali": {
     "IT": [
-     333,
-     71
+     331,
+     72
     ],
     "EN": [
-     81,
+     82,
      60
     ],
     "US": [
@@ -399,8 +399,8 @@
      12
     ],
     "DE": [
-     440,
-     70
+     443,
+     78
     ],
     "FR": [
      309,
@@ -602,11 +602,21 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 42,
+   "viste": 43,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
    "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 40,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -617,16 +627,6 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 32,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "miYaixsGD-c",
@@ -659,6 +659,16 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 25,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
+  },
+  {
    "id": "ALC8w5p5klY",
    "canale": "EN",
    "tipo": "lunghi",
@@ -677,16 +687,6 @@
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
    "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 24,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -769,16 +769,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
-  },
-  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -817,6 +807,16 @@
    "commenti": 0,
    "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
   }
  ],
  "lunghi_tutti": [
@@ -854,11 +854,21 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 42,
+   "viste": 43,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
    "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 40,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -869,16 +879,6 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 32,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "ALC8w5p5klY",
