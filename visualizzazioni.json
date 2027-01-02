@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798852532858,
+ "aggiornato": 1798853451437,
  "totale": {
-  "shorts": 1761,
-  "lunghi": 408,
+  "shorts": 1759,
+  "lunghi": 410,
   "iscritti": 4
  },
  "canali": [
@@ -10,7 +10,7 @@
    "sigla": "IT",
    "nome": "Italiano",
    "shorts": 313,
-   "lunghi": 69,
+   "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 70,
+   "shorts": 71,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 112,
+   "shorts": 111,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 487,
+   "shorts": 488,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 290,
-   "lunghi": 113,
+   "shorts": 287,
+   "lunghi": 112,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 64,
+   "lunghi": 66,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,24 +378,24 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1761,
-   "lunghi": 408,
+   "shorts": 1759,
+   "lunghi": 410,
    "iscritti": 4,
    "canali": {
     "IT": [
      313,
-     69
+     70
     ],
     "EN": [
-     70,
+     71,
      36
     ],
     "US": [
-     112,
+     111,
      12
     ],
     "ES": [
-     487,
+     488,
      10
     ],
     "DE": [
@@ -403,8 +403,8 @@
      37
     ],
     "FR": [
-     290,
-     113
+     287,
+     112
     ],
     "BR": [
      54,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     64
+     66
     ]
    }
   }
@@ -422,7 +422,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 329,
+   "viste": 330,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -432,7 +432,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 213,
+   "viste": 214,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -462,7 +462,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 96,
+   "viste": 95,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -649,16 +649,6 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 20,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
    "id": "zjsUdxghssg",
    "canale": "IT",
    "tipo": "shorts",
@@ -667,6 +657,16 @@
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
    "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 18,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -692,7 +692,7 @@
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 17,
+   "viste": 18,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
@@ -729,6 +729,16 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 15,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -737,16 +747,6 @@
    "commenti": 0,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "tKD-mrPkOp4",
@@ -824,7 +824,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 96,
+   "viste": 95,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -884,7 +884,7 @@
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 17,
+   "viste": 18,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
@@ -989,6 +989,16 @@
    "commenti": 0,
    "titolo": "The White Meridian | Full Mystery Audiobook",
    "uscito": "2026-12-30T01:00:02Z"
+  },
+  {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "qtVyE2zYQgQ",
@@ -1099,16 +1109,6 @@
    "commenti": 0,
    "titolo": "La Quatrième Lampe | Livre Audio Policier Complet",
    "uscito": "2027-01-01T19:00:24Z"
-  },
-  {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 0,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "Yd_5GKsAIY4",
