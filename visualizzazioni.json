@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798889557520,
+ "aggiornato": 1798890474097,
  "totale": {
-  "shorts": 1830,
-  "lunghi": 476,
+  "shorts": 1834,
+  "lunghi": 477,
   "iscritti": 5
  },
  "canali": [
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 77,
+   "shorts": 81,
    "lunghi": 60,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -32,7 +32,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 117,
-   "lunghi": 12,
+   "lunghi": 13,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,8 +378,8 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1830,
-   "lunghi": 476,
+   "shorts": 1834,
+   "lunghi": 477,
    "iscritti": 5,
    "canali": {
     "IT": [
@@ -387,12 +387,12 @@
      71
     ],
     "EN": [
-     77,
+     81,
      60
     ],
     "US": [
      117,
-     12
+     13
     ],
     "ES": [
      495,
@@ -679,6 +679,16 @@
    "uscito": "2026-12-31T18:30:06Z"
   },
   {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 24,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -687,16 +697,6 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 21,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -1011,6 +1011,16 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "qtVyE2zYQgQ",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
+   "uscito": "2026-12-31T01:00:34Z"
+  },
+  {
    "id": "S0_Xx0FvcDk",
    "canale": "EN",
    "tipo": "lunghi",
@@ -1019,16 +1029,6 @@
    "commenti": 0,
    "titolo": "The White Meridian | Full Mystery Audiobook",
    "uscito": "2026-12-30T01:00:02Z"
-  },
-  {
-   "id": "qtVyE2zYQgQ",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
-   "uscito": "2026-12-31T01:00:34Z"
   },
   {
    "id": "2iLSzDppXc4",
