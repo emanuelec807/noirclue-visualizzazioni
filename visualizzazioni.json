@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798858110624,
+ "aggiornato": 1798859027787,
  "totale": {
-  "shorts": 1783,
+  "shorts": 1789,
   "lunghi": 426,
   "iscritti": 4
  },
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 488,
+   "shorts": 490,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 293,
+   "shorts": 296,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 54,
+   "shorts": 55,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -378,7 +378,7 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1783,
+   "shorts": 1789,
    "lunghi": 426,
    "iscritti": 4,
    "canali": {
@@ -395,7 +395,7 @@
      12
     ],
     "ES": [
-     488,
+     490,
      10
     ],
     "DE": [
@@ -403,11 +403,11 @@
      52
     ],
     "FR": [
-     293,
+     296,
      113
     ],
     "BR": [
-     54,
+     55,
      67
     ],
     "HI": [
@@ -629,6 +629,16 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 22,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -657,16 +667,6 @@
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
    "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 20,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -779,6 +779,16 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "OaCPraPPizw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermé dans la Chambre Noire",
+   "uscito": "2027-01-01T18:30:14Z"
+  },
+  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -807,16 +817,6 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "OaCPraPPizw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermé dans la Chambre Noire",
-   "uscito": "2027-01-01T18:30:14Z"
   }
  ],
  "lunghi_tutti": [
