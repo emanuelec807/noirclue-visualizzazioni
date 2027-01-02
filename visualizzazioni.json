@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798880313674,
+ "aggiornato": 1798881238564,
  "totale": {
-  "shorts": 1820,
-  "lunghi": 442,
+  "shorts": 1824,
+  "lunghi": 446,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 329,
+   "shorts": 330,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 76,
+   "shorts": 78,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 438,
-   "lunghi": 63,
+   "lunghi": 66,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 306,
+   "shorts": 307,
    "lunghi": 114,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 67,
+   "lunghi": 68,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1820,
-   "lunghi": 442,
+   "shorts": 1824,
+   "lunghi": 446,
    "iscritti": 4,
    "canali": {
     "IT": [
-     329,
+     330,
      71
     ],
     "EN": [
-     76,
+     78,
      36
     ],
     "US": [
@@ -400,10 +400,10 @@
     ],
     "DE": [
      438,
-     63
+     66
     ],
     "FR": [
-     306,
+     307,
      114
     ],
     "BR": [
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     67
+     68
     ]
    }
   }
@@ -562,7 +562,7 @@
    "id": "ETyKZP1whhY",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 46,
+   "viste": 47,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Battito Sotto il Pavimento",
@@ -629,6 +629,16 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 28,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -637,16 +647,6 @@
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 26,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "zjsUdxghssg",
@@ -662,7 +662,7 @@
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 23,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
@@ -672,7 +672,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 22,
+   "viste": 23,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -682,7 +682,7 @@
    "id": "n1_C0_ZuSnQ",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 20,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Frozen in the Birches",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 26,
+   "viste": 28,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -884,7 +884,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 22,
+   "viste": 23,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -971,6 +971,16 @@
    "uscito": "2026-12-29T19:00:25Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 4,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "Ar3j21OZV7o",
    "canale": "ES",
    "tipo": "lunghi",
@@ -989,16 +999,6 @@
    "commenti": 0,
    "titolo": "O Casaco Índigo | Audiolivro de Mistério Completo",
    "uscito": "2026-12-26T23:00:02Z"
-  },
-  {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 3,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "S0_Xx0FvcDk",
