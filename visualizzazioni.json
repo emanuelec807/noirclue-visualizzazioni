@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798871091654,
+ "aggiornato": 1798872008755,
  "totale": {
-  "shorts": 1817,
-  "lunghi": 444,
+  "shorts": 1813,
+  "lunghi": 443,
   "iscritti": 4
  },
  "canali": [
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 76,
+   "shorts": 77,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 117,
+   "shorts": 115,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 492,
+   "shorts": 489,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 438,
-   "lunghi": 67,
+   "lunghi": 66,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,8 +378,8 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1817,
-   "lunghi": 444,
+   "shorts": 1813,
+   "lunghi": 443,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -387,20 +387,20 @@
      71
     ],
     "EN": [
-     76,
+     77,
      36
     ],
     "US": [
-     117,
+     115,
      12
     ],
     "ES": [
-     492,
+     489,
      10
     ],
     "DE": [
      438,
-     67
+     66
     ],
     "FR": [
      306,
@@ -632,7 +632,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 29,
+   "viste": 28,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -682,7 +682,7 @@
    "id": "n1_C0_ZuSnQ",
    "canale": "EN",
    "tipo": "shorts",
-   "viste": 20,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Frozen in the Birches",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 29,
+   "viste": 28,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
