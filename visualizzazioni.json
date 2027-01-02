@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798847923039,
+ "aggiornato": 1798848841766,
  "totale": {
-  "shorts": 1750,
-  "lunghi": 407,
+  "shorts": 1770,
+  "lunghi": 412,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 312,
-   "lunghi": 68,
+   "shorts": 318,
+   "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 70,
+   "shorts": 72,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 487,
+   "shorts": 488,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 424,
-   "lunghi": 37,
+   "shorts": 433,
+   "lunghi": 38,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 289,
+   "shorts": 291,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 64,
+   "lunghi": 66,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1750,
-   "lunghi": 407,
+   "shorts": 1770,
+   "lunghi": 412,
    "iscritti": 4,
    "canali": {
     "IT": [
-     312,
-     68
+     318,
+     70
     ],
     "EN": [
-     70,
+     72,
      36
     ],
     "US": [
@@ -395,15 +395,15 @@
      12
     ],
     "ES": [
-     487,
+     488,
      10
     ],
     "DE": [
-     424,
-     37
+     433,
+     38
     ],
     "FR": [
-     289,
+     291,
      113
     ],
     "BR": [
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     64
+     66
     ]
    }
   }
@@ -422,7 +422,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 329,
+   "viste": 330,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -432,7 +432,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 213,
+   "viste": 214,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -492,7 +492,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 73,
+   "viste": 75,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -589,24 +589,24 @@
    "uscito": "2026-12-24T00:30:01Z"
   },
   {
-   "id": "mgFXdZN-K9I",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 40,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-29T19:00:27Z"
-  },
-  {
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 35,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
    "uscito": "2026-12-31T18:30:37Z"
+  },
+  {
+   "id": "mgFXdZN-K9I",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 41,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "bUuymeCeAb4",
@@ -642,11 +642,21 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 21,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "DQ0VbYvTR5g",
@@ -689,14 +699,14 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
    "tipo": "shorts",
-   "viste": 18,
+   "viste": 17,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "Q6mg1amDV9A",
@@ -709,16 +719,6 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
-  },
-  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -729,6 +729,16 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 15,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
+  },
+  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -737,16 +747,6 @@
    "commenti": 0,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
-  },
-  {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "tKD-mrPkOp4",
@@ -782,7 +782,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 11,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
@@ -854,7 +854,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 40,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -904,7 +904,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 11,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
@@ -991,6 +991,16 @@
    "uscito": "2026-12-30T01:00:02Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "qtVyE2zYQgQ",
    "canale": "US",
    "tipo": "lunghi",
@@ -999,6 +1009,16 @@
    "commenti": 0,
    "titolo": "Trapped by the Freeze, He Kept Her Fire Lit | The Keepers of Heron Key Ep. 5",
    "uscito": "2026-12-31T01:00:34Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 2,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "2iLSzDppXc4",
@@ -1041,16 +1061,6 @@
    "uscito": "2026-12-25T14:30:09Z"
   },
   {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
-  },
-  {
    "id": "-MMeXpChfJY",
    "canale": "US",
    "tipo": "lunghi",
@@ -1089,16 +1099,6 @@
    "commenti": 0,
    "titolo": "La Quatrième Lampe | Livre Audio Policier Complet",
    "uscito": "2027-01-01T19:00:24Z"
-  },
-  {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 0,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "Yd_5GKsAIY4",
