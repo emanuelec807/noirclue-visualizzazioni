@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798898751069,
+ "aggiornato": 1798898791756,
  "totale": {
-  "shorts": 1840,
-  "lunghi": 484,
+  "shorts": 1843,
+  "lunghi": 493,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 336,
+   "shorts": 335,
    "lunghi": 72,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 82,
+   "shorts": 84,
    "lunghi": 60,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -32,7 +32,7 @@
    "sigla": "US",
    "nome": "Romance",
    "shorts": 117,
-   "lunghi": 14,
+   "lunghi": 13,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 441,
-   "lunghi": 74,
+   "shorts": 443,
+   "lunghi": 79,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 71,
+   "lunghi": 76,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,29 +378,29 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1840,
-   "lunghi": 484,
+   "shorts": 1843,
+   "lunghi": 493,
    "iscritti": 5,
    "canali": {
     "IT": [
-     336,
+     335,
      72
     ],
     "EN": [
-     82,
+     84,
      60
     ],
     "US": [
      117,
-     14
+     13
     ],
     "ES": [
      495,
      12
     ],
     "DE": [
-     441,
-     74
+     443,
+     79
     ],
     "FR": [
      309,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     71
+     76
     ]
    }
   }
@@ -492,7 +492,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 76,
+   "viste": 75,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -612,7 +612,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 36,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -639,6 +639,16 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 27,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
+  },
+  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -657,16 +667,6 @@
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
    "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 25,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "ALC8w5p5klY",
@@ -809,14 +809,14 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "tUCNJ0dG6y0",
-   "canale": "FR",
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
    "tipo": "lunghi",
    "viste": 12,
-   "mi_piace": 1,
+   "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
-   "uscito": "2026-12-22T19:00:00Z"
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
   }
  ],
  "lunghi_tutti": [
@@ -864,7 +864,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 36,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -911,6 +911,16 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -931,16 +941,6 @@
    "uscito": "2026-12-22T19:00:38Z"
   },
   {
-   "id": "HSjAmd8bELo",
-   "canale": "US",
-   "tipo": "lunghi",
-   "viste": 10,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
-   "uscito": "2026-12-29T01:00:03Z"
-  },
-  {
    "id": "s_sB6XuwSoY",
    "canale": "DE",
    "tipo": "lunghi",
@@ -951,14 +951,14 @@
    "uscito": "2026-12-22T19:00:21Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
+   "id": "HSjAmd8bELo",
+   "canale": "US",
    "tipo": "lunghi",
-   "viste": 7,
+   "viste": 9,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
+   "titolo": "Secrets Beneath the Tide | The Keepers of Heron Key Ep. 4 (Romance Audiobook)",
+   "uscito": "2026-12-29T01:00:03Z"
   },
   {
    "id": "cXuIpUgS18o",
