@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798853451437,
+ "aggiornato": 1798854368314,
  "totale": {
-  "shorts": 1759,
+  "shorts": 1760,
   "lunghi": 410,
   "iscritti": 4
  },
@@ -9,7 +9,7 @@
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 313,
+   "shorts": 316,
    "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 111,
+   "shorts": 112,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 287,
+   "shorts": 284,
    "lunghi": 112,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -378,12 +378,12 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1759,
+   "shorts": 1760,
    "lunghi": 410,
    "iscritti": 4,
    "canali": {
     "IT": [
-     313,
+     316,
      70
     ],
     "EN": [
@@ -391,7 +391,7 @@
      36
     ],
     "US": [
-     111,
+     112,
      12
     ],
     "ES": [
@@ -403,7 +403,7 @@
      37
     ],
     "FR": [
-     287,
+     284,
      112
     ],
     "BR": [
@@ -492,7 +492,7 @@
    "id": "GYaGBRgLRJs",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 74,
+   "viste": 75,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Qualcuno Aspettava Oltre il Cancello di Ferro | Noir 1851",
@@ -592,7 +592,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 42,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -642,7 +642,7 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 22,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
@@ -652,7 +652,7 @@
    "id": "zjsUdxghssg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 19,
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
