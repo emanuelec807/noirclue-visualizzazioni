@@ -1,7 +1,7 @@
 {
- "aggiornato": 1798864557910,
+ "aggiornato": 1798865490092,
  "totale": {
-  "shorts": 1802,
+  "shorts": 1789,
   "lunghi": 428,
   "iscritti": 4
  },
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 76,
+   "shorts": 75,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 112,
+   "shorts": 114,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 491,
+   "shorts": 490,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 305,
+   "shorts": 293,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 55,
+   "shorts": 54,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -378,7 +378,7 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1802,
+   "shorts": 1789,
    "lunghi": 428,
    "iscritti": 4,
    "canali": {
@@ -387,15 +387,15 @@
      71
     ],
     "EN": [
-     76,
+     75,
      36
     ],
     "US": [
-     112,
+     114,
      12
     ],
     "ES": [
-     491,
+     490,
      10
     ],
     "DE": [
@@ -403,11 +403,11 @@
      52
     ],
     "FR": [
-     305,
+     293,
      113
     ],
     "BR": [
-     55,
+     54,
      67
     ],
     "HI": [
@@ -482,7 +482,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 85,
+   "viste": 83,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -522,7 +522,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 55,
+   "viste": 54,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
@@ -629,16 +629,6 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "oDBbU_gkNDc",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 26,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Des Empreintes dans la Neige Arctique",
-   "uscito": "2026-12-30T18:30:01Z"
-  },
-  {
    "id": "zjsUdxghssg",
    "canale": "IT",
    "tipo": "shorts",
@@ -649,16 +639,6 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
-  },
-  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -667,6 +647,26 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
+  },
+  {
+   "id": "oDBbU_gkNDc",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 22,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Des Empreintes dans la Neige Arctique",
+   "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 20,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -749,16 +749,6 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
-   "id": "OaCPraPPizw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 14,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermé dans la Chambre Noire",
-   "uscito": "2027-01-01T18:30:14Z"
-  },
-  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -807,6 +797,16 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "OaCPraPPizw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermé dans la Chambre Noire",
+   "uscito": "2027-01-01T18:30:14Z"
   },
   {
    "id": "6_o727p3aIQ",
