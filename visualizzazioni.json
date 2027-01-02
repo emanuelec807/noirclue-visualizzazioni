@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798893238886,
+ "aggiornato": 1798894157070,
  "totale": {
-  "shorts": 1831,
-  "lunghi": 476,
+  "shorts": 1830,
+  "lunghi": 482,
   "iscritti": 5
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 335,
+   "shorts": 331,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 78,
+   "shorts": 79,
    "lunghi": 60,
    "iscritti": 1,
    "mi_piace_shorts": 0,
@@ -53,8 +53,8 @@
   {
    "sigla": "DE",
    "nome": "Tedesco",
-   "shorts": 440,
-   "lunghi": 69,
+   "shorts": 441,
+   "lunghi": 74,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -75,7 +75,7 @@
   {
    "sigla": "BR",
    "nome": "Brasiliano",
-   "shorts": 55,
+   "shorts": 56,
    "lunghi": 67,
    "iscritti": 1,
    "mi_piace_shorts": 1,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 70,
+   "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,16 +378,16 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1831,
-   "lunghi": 476,
+   "shorts": 1830,
+   "lunghi": 482,
    "iscritti": 5,
    "canali": {
     "IT": [
-     335,
+     331,
      71
     ],
     "EN": [
-     78,
+     79,
      60
     ],
     "US": [
@@ -399,20 +399,20 @@
      12
     ],
     "DE": [
-     440,
-     69
+     441,
+     74
     ],
     "FR": [
      307,
      114
     ],
     "BR": [
-     55,
+     56,
      67
     ],
     "HI": [
      4,
-     70
+     71
     ]
    }
   }
@@ -609,6 +609,16 @@
    "uscito": "2026-12-29T19:00:27Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 36,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -617,16 +627,6 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 31,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "miYaixsGD-c",
@@ -669,6 +669,16 @@
    "uscito": "2027-01-02T01:00:30Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 23,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -677,16 +687,6 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -729,26 +729,6 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
-  },
-  {
-   "id": "OaCPraPPizw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermé dans la Chambre Noire",
-   "uscito": "2027-01-01T18:30:14Z"
-  },
-  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -757,6 +737,16 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
+   "id": "OaCPraPPizw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 15,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermé dans la Chambre Noire",
+   "uscito": "2027-01-01T18:30:14Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -807,6 +797,16 @@
    "commenti": 0,
    "titolo": "Gli Alberi Che Cantano da Soli",
    "uscito": "2026-12-23T18:30:35Z"
+  },
+  {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
   },
   {
    "id": "tUCNJ0dG6y0",
@@ -861,6 +861,16 @@
    "uscito": "2026-12-29T19:00:27Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 36,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "bUuymeCeAb4",
    "canale": "EN",
    "tipo": "lunghi",
@@ -869,16 +879,6 @@
    "commenti": 0,
    "titolo": "The Indigo Coat | Full Mystery Audiobook",
    "uscito": "2026-12-26T01:00:34Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 31,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "ALC8w5p5klY",
@@ -951,6 +951,16 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
@@ -959,16 +969,6 @@
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
-  },
-  {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 6,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "NSepkdjJ97o",
