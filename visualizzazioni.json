@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798860884534,
+ "aggiornato": 1798861801627,
  "totale": {
-  "shorts": 1782,
-  "lunghi": 432,
+  "shorts": 1795,
+  "lunghi": 434,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 324,
-   "lunghi": 70,
+   "shorts": 322,
+   "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -20,7 +20,7 @@
   {
    "sigla": "EN",
    "nome": "Inglese",
-   "shorts": 73,
+   "shorts": 76,
    "lunghi": 36,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 112,
+   "shorts": 113,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 290,
+   "shorts": 301,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 66,
+   "lunghi": 67,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,20 +378,20 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1782,
-   "lunghi": 432,
+   "shorts": 1795,
+   "lunghi": 434,
    "iscritti": 4,
    "canali": {
     "IT": [
-     324,
-     70
+     322,
+     71
     ],
     "EN": [
-     73,
+     76,
      36
     ],
     "US": [
-     112,
+     113,
      12
     ],
     "ES": [
@@ -403,7 +403,7 @@
      58
     ],
     "FR": [
-     290,
+     301,
      113
     ],
     "BR": [
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     66
+     67
     ]
    }
   }
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 94,
+   "viste": 92,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -482,7 +482,7 @@
    "id": "QhhHdfDIorI",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 83,
+   "viste": 85,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Quelqu'un attendait au-delà de la grille de fer | Thriller noir 1851",
@@ -522,7 +522,7 @@
    "id": "042Y_A9hC14",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 54,
+   "viste": 55,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Le Pouls sous le plancher",
@@ -602,7 +602,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 41,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -629,14 +629,14 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
    "tipo": "shorts",
-   "viste": 23,
-   "mi_piace": 0,
+   "viste": 22,
+   "mi_piace": 1,
    "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -659,6 +659,16 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
+   "id": "zjsUdxghssg",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 22,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
+  },
+  {
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
@@ -669,14 +679,14 @@
    "uscito": "2027-01-01T19:00:15Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
    "tipo": "shorts",
    "viste": 20,
-   "mi_piace": 1,
+   "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -687,16 +697,6 @@
    "commenti": 0,
    "titolo": "Ele Não Estava Bêbado. Olhe Atrás da Cortina | O Casaco Índigo",
    "uscito": "2026-12-26T22:30:10Z"
-  },
-  {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 18,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
   },
   {
    "id": "rd8sySez2DU",
@@ -749,6 +749,16 @@
    "uscito": "2026-12-28T00:30:13Z"
   },
   {
+   "id": "OaCPraPPizw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermé dans la Chambre Noire",
+   "uscito": "2027-01-01T18:30:14Z"
+  },
+  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -789,6 +799,16 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 11,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
+  },
+  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -797,26 +817,6 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
-  },
-  {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 10,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
-  },
-  {
-   "id": "LvUQyle7_Yg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 10,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Impronte nella Neve Artica",
-   "uscito": "2026-12-30T18:30:38Z"
   }
  ],
  "lunghi_tutti": [
@@ -854,7 +854,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 41,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -991,6 +991,16 @@
    "uscito": "2026-12-26T23:00:02Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 3,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "S0_Xx0FvcDk",
    "canale": "EN",
    "tipo": "lunghi",
@@ -999,16 +1009,6 @@
    "commenti": 0,
    "titolo": "The White Meridian | Full Mystery Audiobook",
    "uscito": "2026-12-30T01:00:02Z"
-  },
-  {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "qtVyE2zYQgQ",
