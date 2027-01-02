@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798891390979,
+ "aggiornato": 1798892320088,
  "totale": {
   "shorts": 1827,
   "lunghi": 477,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 440,
-   "lunghi": 70,
+   "lunghi": 69,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 70,
+   "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -400,7 +400,7 @@
     ],
     "DE": [
      440,
-     70
+     69
     ],
     "FR": [
      307,
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     70
+     71
     ]
    }
   }
@@ -622,7 +622,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 32,
+   "viste": 31,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -669,6 +669,16 @@
    "uscito": "2027-01-02T01:00:30Z"
   },
   {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 23,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
@@ -677,16 +687,6 @@
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
    "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 1,
-   "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -729,16 +729,6 @@
    "uscito": "2026-12-25T19:00:12Z"
   },
   {
-   "id": "OaCPraPPizw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 16,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermé dans la Chambre Noire",
-   "uscito": "2027-01-01T18:30:14Z"
-  },
-  {
    "id": "Q6mg1amDV9A",
    "canale": "BR",
    "tipo": "shorts",
@@ -747,6 +737,16 @@
    "commenti": 0,
    "titolo": "Alguém Esperava Além do Portão de Ferro | Thriller Noir 1851",
    "uscito": "2026-12-27T22:30:29Z"
+  },
+  {
+   "id": "OaCPraPPizw",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 15,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Enfermé dans la Chambre Noire",
+   "uscito": "2027-01-01T18:30:14Z"
   },
   {
    "id": "cnxXxXY-DX4",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 32,
+   "viste": 31,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -951,6 +951,16 @@
    "uscito": "2026-12-29T01:00:03Z"
   },
   {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 7,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
+  },
+  {
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
@@ -959,16 +969,6 @@
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
    "uscito": "2026-12-22T19:00:12Z"
-  },
-  {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 6,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "NSepkdjJ97o",
