@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798859947301,
+ "aggiornato": 1798860884534,
  "totale": {
-  "shorts": 1787,
-  "lunghi": 411,
+  "shorts": 1782,
+  "lunghi": 432,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 322,
+   "shorts": 324,
    "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 113,
+   "shorts": 112,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 435,
-   "lunghi": 37,
+   "lunghi": 58,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 296,
+   "shorts": 290,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -378,12 +378,12 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1787,
-   "lunghi": 411,
+   "shorts": 1782,
+   "lunghi": 432,
    "iscritti": 4,
    "canali": {
     "IT": [
-     322,
+     324,
      70
     ],
     "EN": [
@@ -391,7 +391,7 @@
      36
     ],
     "US": [
-     113,
+     112,
      12
     ],
     "ES": [
@@ -400,10 +400,10 @@
     ],
     "DE": [
      435,
-     37
+     58
     ],
     "FR": [
-     296,
+     290,
      113
     ],
     "BR": [
@@ -472,7 +472,7 @@
    "id": "rC4YbxVwXek",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 92,
+   "viste": 94,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Non Era Ubriaco. Guarda Dietro la Tenda | Il Cappotto Indaco",
@@ -629,14 +629,14 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "DQ0VbYvTR5g",
-   "canale": "FR",
+   "id": "zjsUdxghssg",
+   "canale": "IT",
    "tipo": "shorts",
-   "viste": 22,
-   "mi_piace": 1,
+   "viste": 23,
+   "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Gelé dans les Bouleaux",
-   "uscito": "2026-12-31T18:30:06Z"
+   "titolo": "Ghiacciato tra le Betulle",
+   "uscito": "2026-12-31T18:30:28Z"
   },
   {
    "id": "SoxTQJEL9hs",
@@ -659,14 +659,24 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
-   "id": "zjsUdxghssg",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 22,
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 21,
    "mi_piace": 0,
    "commenti": 0,
-   "titolo": "Ghiacciato tra le Betulle",
-   "uscito": "2026-12-31T18:30:28Z"
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
+   "id": "DQ0VbYvTR5g",
+   "canale": "FR",
+   "tipo": "shorts",
+   "viste": 20,
+   "mi_piace": 1,
+   "commenti": 0,
+   "titolo": "Gelé dans les Bouleaux",
+   "uscito": "2026-12-31T18:30:06Z"
   },
   {
    "id": "GlG5ssPBQbc",
@@ -769,16 +779,6 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
-   "id": "OaCPraPPizw",
-   "canale": "FR",
-   "tipo": "shorts",
-   "viste": 12,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Enfermé dans la Chambre Noire",
-   "uscito": "2027-01-01T18:30:14Z"
-  },
-  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -789,16 +789,6 @@
    "uscito": "2026-12-22T19:00:00Z"
   },
   {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
-  },
-  {
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
@@ -807,6 +797,16 @@
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
    "uscito": "2026-12-22T19:00:38Z"
+  },
+  {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 10,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
   },
   {
    "id": "LvUQyle7_Yg",
@@ -881,6 +881,16 @@
    "uscito": "2026-12-25T19:00:24Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 21,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
@@ -941,6 +951,16 @@
    "uscito": "2026-12-22T19:00:12Z"
   },
   {
+   "id": "NSepkdjJ97o",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 5,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-29T19:00:27Z"
+  },
+  {
    "id": "hP8MYWfyR3Y",
    "canale": "FR",
    "tipo": "lunghi",
@@ -949,16 +969,6 @@
    "commenti": 0,
    "titolo": "Le Méridien Blanc | Livre Audio Policier Complet",
    "uscito": "2026-12-29T19:00:25Z"
-  },
-  {
-   "id": "NSepkdjJ97o",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 4,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Der Weiße Meridian | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-29T19:00:27Z"
   },
   {
    "id": "Ar3j21OZV7o",
@@ -1049,16 +1059,6 @@
    "commenti": 0,
    "titolo": "इंडिगो कोट | पूरी मिस्ट्री ऑडियोबुक",
    "uscito": "2026-12-25T14:30:09Z"
-  },
-  {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "-MMeXpChfJY",
