@@ -1,15 +1,15 @@
 {
- "aggiornato": 1798874774504,
+ "aggiornato": 1798875692782,
  "totale": {
-  "shorts": 1817,
-  "lunghi": 444,
+  "shorts": 1819,
+  "lunghi": 440,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 328,
+   "shorts": 329,
    "lunghi": 71,
    "iscritti": 0,
    "mi_piace_shorts": 2,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 117,
+   "shorts": 116,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,8 +42,8 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 493,
-   "lunghi": 11,
+   "shorts": 495,
+   "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 438,
-   "lunghi": 66,
+   "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,12 +378,12 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1817,
-   "lunghi": 444,
+   "shorts": 1819,
+   "lunghi": 440,
    "iscritti": 4,
    "canali": {
     "IT": [
-     328,
+     329,
      71
     ],
     "EN": [
@@ -391,16 +391,16 @@
      36
     ],
     "US": [
-     117,
+     116,
      12
     ],
     "ES": [
-     493,
-     11
+     495,
+     10
     ],
     "DE": [
      438,
-     66
+     63
     ],
     "FR": [
      306,
@@ -422,7 +422,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 330,
+   "viste": 331,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -629,16 +629,6 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 28,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
-  },
-  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -647,6 +637,16 @@
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
    "uscito": "2026-12-30T18:30:01Z"
+  },
+  {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 26,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
   },
   {
    "id": "zjsUdxghssg",
@@ -659,16 +659,6 @@
    "uscito": "2026-12-31T18:30:28Z"
   },
   {
-   "id": "SoxTQJEL9hs",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 23,
-   "mi_piace": 0,
-   "commenti": 1,
-   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
-   "uscito": "2026-12-25T19:00:24Z"
-  },
-  {
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
@@ -677,6 +667,16 @@
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
    "uscito": "2026-12-31T18:30:06Z"
+  },
+  {
+   "id": "SoxTQJEL9hs",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 22,
+   "mi_piace": 0,
+   "commenti": 1,
+   "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
+   "uscito": "2026-12-25T19:00:24Z"
   },
   {
    "id": "n1_C0_ZuSnQ",
@@ -789,6 +789,16 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
+  },
+  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -797,16 +807,6 @@
    "commenti": 0,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
-  },
-  {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
   },
   {
    "id": "LiUXIvj3Ydk",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 28,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
@@ -884,7 +884,7 @@
    "id": "SoxTQJEL9hs",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 23,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 1,
    "titolo": "Der Indigofrack | Krimi-Hörbuch Komplett",
@@ -1061,16 +1061,6 @@
    "uscito": "2026-12-25T14:30:09Z"
   },
   {
-   "id": "sta8p3FGVDY",
-   "canale": "ES",
-   "tipo": "lunghi",
-   "viste": 1,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "La Cuarta Lámpara | Audiolibro de Misterio Completo",
-   "uscito": "2027-01-01T19:00:13Z"
-  },
-  {
    "id": "-MMeXpChfJY",
    "canale": "US",
    "tipo": "lunghi",
@@ -1149,6 +1139,16 @@
    "commenti": 0,
    "titolo": "O Meridiano Branco | Audiolivro de Mistério Completo",
    "uscito": "2026-12-29T23:00:34Z"
+  },
+  {
+   "id": "sta8p3FGVDY",
+   "canale": "ES",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "La Cuarta Lámpara | Audiolibro de Misterio Completo",
+   "uscito": "2027-01-01T19:00:13Z"
   },
   {
    "id": "uZjFr1QqDMQ",
