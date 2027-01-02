@@ -1,16 +1,16 @@
 {
- "aggiornato": 1798849003933,
+ "aggiornato": 1798849778603,
  "totale": {
-  "shorts": 1751,
-  "lunghi": 404,
+  "shorts": 1759,
+  "lunghi": 409,
   "iscritti": 4
  },
  "canali": [
   {
    "sigla": "IT",
    "nome": "Italiano",
-   "shorts": 311,
-   "lunghi": 67,
+   "shorts": 312,
+   "lunghi": 70,
    "iscritti": 0,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 0,
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 111,
+   "shorts": 112,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,8 +42,8 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 487,
-   "lunghi": 9,
+   "shorts": 488,
+   "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
    "mi_piace_lunghi": 0,
@@ -64,8 +64,8 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 284,
-   "lunghi": 112,
+   "shorts": 289,
+   "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
    "mi_piace_lunghi": 2,
@@ -378,33 +378,33 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1751,
-   "lunghi": 404,
+   "shorts": 1759,
+   "lunghi": 409,
    "iscritti": 4,
    "canali": {
     "IT": [
-     311,
-     67
+     312,
+     70
     ],
     "EN": [
      70,
      36
     ],
     "US": [
-     111,
+     112,
      12
     ],
     "ES": [
-     487,
-     9
+     488,
+     10
     ],
     "DE": [
      431,
      37
     ],
     "FR": [
-     284,
-     112
+     289,
+     113
     ],
     "BR": [
      53,
@@ -422,7 +422,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 329,
+   "viste": 330,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -462,7 +462,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 95,
+   "viste": 96,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -592,7 +592,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 41,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -602,7 +602,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 40,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -652,7 +652,7 @@
    "id": "DQ0VbYvTR5g",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 18,
+   "viste": 20,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Gelé dans les Bouleaux",
@@ -679,6 +679,16 @@
    "uscito": "2026-12-26T00:30:29Z"
   },
   {
+   "id": "vOOlZzV-iXQ",
+   "canale": "IT",
+   "tipo": "lunghi",
+   "viste": 18,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
+   "uscito": "2026-12-25T19:00:12Z"
+  },
+  {
    "id": "zjsUdxghssg",
    "canale": "IT",
    "tipo": "shorts",
@@ -687,16 +697,6 @@
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
    "uscito": "2026-12-31T18:30:28Z"
-  },
-  {
-   "id": "vOOlZzV-iXQ",
-   "canale": "IT",
-   "tipo": "lunghi",
-   "viste": 17,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
-   "uscito": "2026-12-25T19:00:12Z"
   },
   {
    "id": "Q6mg1amDV9A",
@@ -782,7 +782,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 11,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
@@ -824,7 +824,7 @@
    "id": "jqECQdhR6mQ",
    "canale": "FR",
    "tipo": "lunghi",
-   "viste": 95,
+   "viste": 96,
    "mi_piace": 1,
    "commenti": 0,
    "titolo": "Le Manteau indigo | Livre Audio Policier Complet",
@@ -854,7 +854,7 @@
    "id": "mgFXdZN-K9I",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 40,
+   "viste": 41,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Meridiano Bianco | Audiolibro Giallo Completo",
@@ -884,7 +884,7 @@
    "id": "vOOlZzV-iXQ",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 17,
+   "viste": 18,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Cappotto Indaco | Audiolibro Giallo Completo",
@@ -904,7 +904,7 @@
    "id": "LiUXIvj3Ydk",
    "canale": "IT",
    "tipo": "lunghi",
-   "viste": 10,
+   "viste": 11,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Il Legno di Midollo | Audiolibro Giallo Completo",
@@ -934,7 +934,7 @@
    "id": "cXuIpUgS18o",
    "canale": "ES",
    "tipo": "lunghi",
-   "viste": 5,
+   "viste": 6,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "La Madera de Tuétano | Audiolibro de Misterio Completo",
