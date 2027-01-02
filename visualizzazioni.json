@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798851615439,
+ "aggiornato": 1798852532858,
  "totale": {
-  "shorts": 1759,
-  "lunghi": 410,
+  "shorts": 1761,
+  "lunghi": 408,
   "iscritti": 4
  },
  "canali": [
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 111,
+   "shorts": 112,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -64,7 +64,7 @@
   {
    "sigla": "FR",
    "nome": "Francese",
-   "shorts": 289,
+   "shorts": 290,
    "lunghi": 113,
    "iscritti": 2,
    "mi_piace_shorts": 2,
@@ -87,7 +87,7 @@
    "sigla": "HI",
    "nome": "Hindi",
    "shorts": 4,
-   "lunghi": 66,
+   "lunghi": 64,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,8 +378,8 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1759,
-   "lunghi": 410,
+   "shorts": 1761,
+   "lunghi": 408,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -391,7 +391,7 @@
      36
     ],
     "US": [
-     111,
+     112,
      12
     ],
     "ES": [
@@ -403,7 +403,7 @@
      37
     ],
     "FR": [
-     289,
+     290,
      113
     ],
     "BR": [
@@ -412,7 +412,7 @@
     ],
     "HI": [
      4,
-     66
+     64
     ]
    }
   }
@@ -432,7 +432,7 @@
    "id": "jv5hZ5_kqhM",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 214,
+   "viste": 213,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Lebendig versiegelt unter dem Kneipenboden | Viktorianisches Mystery",
@@ -592,7 +592,7 @@
    "id": "f6qvcN4rZ6M",
    "canale": "DE",
    "tipo": "shorts",
-   "viste": 41,
+   "viste": 42,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Erfroren in den Birken",
@@ -642,7 +642,7 @@
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
-   "viste": 21,
+   "viste": 22,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Des Empreintes dans la Neige Arctique",
@@ -709,6 +709,16 @@
    "uscito": "2026-12-27T22:30:29Z"
   },
   {
+   "id": "n1_C0_ZuSnQ",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 16,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Frozen in the Birches",
+   "uscito": "2027-01-01T00:30:07Z"
+  },
+  {
    "id": "cnxXxXY-DX4",
    "canale": "US",
    "tipo": "shorts",
@@ -719,26 +729,6 @@
    "uscito": "2026-12-23T00:30:25Z"
   },
   {
-   "id": "dqCEvB1OIko",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
-   "uscito": "2026-12-28T00:30:13Z"
-  },
-  {
-   "id": "n1_C0_ZuSnQ",
-   "canale": "EN",
-   "tipo": "shorts",
-   "viste": 15,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Frozen in the Birches",
-   "uscito": "2027-01-01T00:30:07Z"
-  },
-  {
    "id": "PzrocbLxVS0",
    "canale": "BR",
    "tipo": "shorts",
@@ -747,6 +737,16 @@
    "commenti": 0,
    "titolo": "Selada Viva Sob o Chão da Taverna | Mistério Vitoriano",
    "uscito": "2026-12-28T22:30:33Z"
+  },
+  {
+   "id": "dqCEvB1OIko",
+   "canale": "EN",
+   "tipo": "shorts",
+   "viste": 14,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Someone Was Waiting Beyond the Iron Gate | 1851 Noir Thriller",
+   "uscito": "2026-12-28T00:30:13Z"
   },
   {
    "id": "tKD-mrPkOp4",
@@ -991,16 +991,6 @@
    "uscito": "2026-12-30T01:00:02Z"
   },
   {
-   "id": "XcbHCedYUi0",
-   "canale": "HI",
-   "tipo": "lunghi",
-   "viste": 2,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
-   "uscito": "2027-01-01T14:30:06Z"
-  },
-  {
    "id": "qtVyE2zYQgQ",
    "canale": "US",
    "tipo": "lunghi",
@@ -1071,6 +1061,16 @@
    "uscito": "2026-12-22T01:00:29Z"
   },
   {
+   "id": "ALC8w5p5klY",
+   "canale": "EN",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "The Fourth Lamp | Full Mystery Audiobook",
+   "uscito": "2027-01-02T01:00:30Z"
+  },
+  {
    "id": "Fv_MCAUmjys",
    "canale": "EN",
    "tipo": "lunghi",
@@ -1099,6 +1099,16 @@
    "commenti": 0,
    "titolo": "La Quatrième Lampe | Livre Audio Policier Complet",
    "uscito": "2027-01-01T19:00:24Z"
+  },
+  {
+   "id": "XcbHCedYUi0",
+   "canale": "HI",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "चौथा लैम्प | पूरी मिस्ट्री ऑडियोबुक",
+   "uscito": "2027-01-01T14:30:06Z"
   },
   {
    "id": "Yd_5GKsAIY4",
@@ -1139,6 +1149,16 @@
    "commenti": 0,
    "titolo": "La Cuarta Lámpara | Audiolibro de Misterio Completo",
    "uscito": "2027-01-01T19:00:13Z"
+  },
+  {
+   "id": "uZjFr1QqDMQ",
+   "canale": "US",
+   "tipo": "lunghi",
+   "viste": 0,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Ice-Class Threats & Snowbound Sparks | The Keepers of Heron Key, Episode 6",
+   "uscito": "2027-01-02T01:00:34Z"
   }
  ]
 }
