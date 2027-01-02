@@ -1,8 +1,8 @@
 {
- "aggiornato": 1798872938498,
+ "aggiornato": 1798873855907,
  "totale": {
-  "shorts": 1818,
-  "lunghi": 443,
+  "shorts": 1819,
+  "lunghi": 440,
   "iscritti": 4
  },
  "canali": [
@@ -31,7 +31,7 @@
   {
    "sigla": "US",
    "nome": "Romance",
-   "shorts": 117,
+   "shorts": 116,
    "lunghi": 12,
    "iscritti": 0,
    "mi_piace_shorts": 0,
@@ -42,7 +42,7 @@
   {
    "sigla": "ES",
    "nome": "Spagnolo",
-   "shorts": 493,
+   "shorts": 495,
    "lunghi": 10,
    "iscritti": 1,
    "mi_piace_shorts": 8,
@@ -54,7 +54,7 @@
    "sigla": "DE",
    "nome": "Tedesco",
    "shorts": 438,
-   "lunghi": 66,
+   "lunghi": 63,
    "iscritti": 0,
    "mi_piace_shorts": 0,
    "mi_piace_lunghi": 0,
@@ -378,8 +378,8 @@
   },
   {
    "giorno": "2027-01-02",
-   "shorts": 1818,
-   "lunghi": 443,
+   "shorts": 1819,
+   "lunghi": 440,
    "iscritti": 4,
    "canali": {
     "IT": [
@@ -391,16 +391,16 @@
      36
     ],
     "US": [
-     117,
+     116,
      12
     ],
     "ES": [
-     493,
+     495,
      10
     ],
     "DE": [
      438,
-     66
+     63
     ],
     "FR": [
      306,
@@ -422,7 +422,7 @@
    "id": "sUY7rx6BnNs",
    "canale": "ES",
    "tipo": "shorts",
-   "viste": 330,
+   "viste": 331,
    "mi_piace": 4,
    "commenti": 0,
    "titolo": "Sellada Viva Bajo el Suelo de la Taberna | Misterio Victoriano",
@@ -629,16 +629,6 @@
    "uscito": "2026-12-29T00:30:05Z"
   },
   {
-   "id": "z7RZfVOvmwA",
-   "canale": "DE",
-   "tipo": "lunghi",
-   "viste": 29,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
-   "uscito": "2027-01-01T19:00:15Z"
-  },
-  {
    "id": "oDBbU_gkNDc",
    "canale": "FR",
    "tipo": "shorts",
@@ -649,10 +639,20 @@
    "uscito": "2026-12-30T18:30:01Z"
   },
   {
+   "id": "z7RZfVOvmwA",
+   "canale": "DE",
+   "tipo": "lunghi",
+   "viste": 26,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
+   "uscito": "2027-01-01T19:00:15Z"
+  },
+  {
    "id": "zjsUdxghssg",
    "canale": "IT",
    "tipo": "shorts",
-   "viste": 26,
+   "viste": 25,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Ghiacciato tra le Betulle",
@@ -789,6 +789,16 @@
    "uscito": "2026-12-23T18:30:35Z"
   },
   {
+   "id": "6_o727p3aIQ",
+   "canale": "IT",
+   "tipo": "shorts",
+   "viste": 12,
+   "mi_piace": 0,
+   "commenti": 0,
+   "titolo": "Sigillato nella Camera Oscura",
+   "uscito": "2027-01-01T18:30:26Z"
+  },
+  {
    "id": "tUCNJ0dG6y0",
    "canale": "FR",
    "tipo": "lunghi",
@@ -797,16 +807,6 @@
    "commenti": 0,
    "titolo": "Le Bois de Moelle | Livre Audio Policier Complet",
    "uscito": "2026-12-22T19:00:00Z"
-  },
-  {
-   "id": "6_o727p3aIQ",
-   "canale": "IT",
-   "tipo": "shorts",
-   "viste": 11,
-   "mi_piace": 0,
-   "commenti": 0,
-   "titolo": "Sigillato nella Camera Oscura",
-   "uscito": "2027-01-01T18:30:26Z"
   },
   {
    "id": "LiUXIvj3Ydk",
@@ -874,7 +874,7 @@
    "id": "z7RZfVOvmwA",
    "canale": "DE",
    "tipo": "lunghi",
-   "viste": 29,
+   "viste": 26,
    "mi_piace": 0,
    "commenti": 0,
    "titolo": "Die Vierte Lampe | Krimi-Hörbuch Komplett",
